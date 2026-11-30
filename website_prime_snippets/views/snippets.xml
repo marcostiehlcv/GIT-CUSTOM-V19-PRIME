@@ -1,0 +1,542 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- ===== Preços ===== -->
+    <template id="s_prime_pricing" name="Prime · Preços">
+        <section class="s_prime_pricing o_cc o_cc1 pt96 pb96" data-snippet="s_prime_pricing" data-name="Prime · Preços">
+            <div class="container">
+                <div class="row spx-head">
+                    <div class="col-lg-6">
+                        <p class="spx-eyebrow">PREÇOS</p>
+                        <h2 class="spx-title">Escolha o plano para o seu negócio.</h2>
+                    </div>
+                    <div class="col-lg-5 offset-lg-1">
+                        <p class="spx-intro">O plano Deluxe pode ser personalizado ao seu negócio. Por exemplo, Projetos, Agência de Viagens, Marketing, etc.</p>
+                    </div>
+                </div>
+                <div class="row spp-box">
+                    <div class="col-lg spp-plan">
+                        <p class="spp-label">APENAS O BÁSICO</p>
+                        <h3 class="spp-name">Basic</h3>
+                        <p class="spp-desc">Para quem só precisa de faturar.</p>
+                        <div class="spp-price"><span class="spp-amount">2.500</span><span class="spp-unit">CVE/mês</span></div>
+                        <a href="/contactus" class="btn spp-btn">Aderir agora</a>
+                        <p class="spp-inc">Inclui</p>
+                        <div class="row spp-list">
+                            <div class="col-12 spp-li spp-on"><p class="spp-t">Faturação e-Fatura.cv</p><p class="spp-s">Conforme a legislação cabo-verdiana</p></div>
+                            <div class="col-12 spp-li spp-off"><p class="spp-t">Gestão comercial</p><p class="spp-s">Vendas, compras e stocks</p></div>
+                            <div class="col-12 spp-li spp-off"><p class="spp-t">Gestão de projetos</p><p class="spp-s">Tarefas, prazos e custos</p></div>
+                            <div class="col-12 spp-li spp-off"><p class="spp-t">Adaptado ao seu setor</p><p class="spp-s">Projetos, Viagens, Marketing</p></div>
+                        </div>
+                    </div>
+                    <div class="col-lg spp-plan spp-featured">
+                        <p class="spp-label">O MAIS ESCOLHIDO</p>
+                        <h3 class="spp-name">Premium</h3>
+                        <p class="spp-desc">Para gerir vendas e stocks.</p>
+                        <div class="spp-price"><span class="spp-amount">3.500</span><span class="spp-unit">CVE/mês</span></div>
+                        <a href="/contactus" class="btn spp-btn">Aderir agora</a>
+                        <p class="spp-inc">Inclui</p>
+                        <div class="row spp-list">
+                            <div class="col-12 spp-li spp-on"><p class="spp-t">Faturação e-Fatura.cv</p><p class="spp-s">Conforme a legislação cabo-verdiana</p></div>
+                            <div class="col-12 spp-li spp-on"><p class="spp-t">Gestão comercial</p><p class="spp-s">Vendas, compras e stocks</p></div>
+                            <div class="col-12 spp-li spp-off"><p class="spp-t">Gestão de projetos</p><p class="spp-s">Tarefas, prazos e custos</p></div>
+                            <div class="col-12 spp-li spp-off"><p class="spp-t">Adaptado ao seu setor</p><p class="spp-s">Projetos, Viagens, Marketing</p></div>
+                        </div>
+                    </div>
+                    <div class="col-lg spp-plan spp-star">
+                        <p class="spp-label">O MAIS COMPLETO</p>
+                        <h3 class="spp-name">Deluxe</h3>
+                        <p class="spp-desc">Para empresas que trabalham por projeto.</p>
+                        <div class="spp-price"><span class="spp-amount">5.000</span><span class="spp-unit">CVE/mês</span></div>
+                        <a href="/contactus" class="btn spp-btn">Aderir agora</a>
+                        <p class="spp-inc">Inclui</p>
+                        <div class="row spp-list">
+                            <div class="col-12 spp-li spp-on"><p class="spp-t">Faturação e-Fatura.cv</p><p class="spp-s">Conforme a legislação cabo-verdiana</p></div>
+                            <div class="col-12 spp-li spp-on"><p class="spp-t">Gestão comercial</p><p class="spp-s">Vendas, compras e stocks</p></div>
+                            <div class="col-12 spp-li spp-on"><p class="spp-t">Gestão de projetos</p><p class="spp-s">Tarefas, prazos e custos</p></div>
+                            <div class="col-12 spp-li spp-on"><p class="spp-t">Adaptado ao seu setor</p><p class="spp-s">Projetos, Viagens, Marketing</p></div>
+                        </div>
+                    </div>
+                </div>
+                <p class="spp-note">Preços sem IVA. O certificado digital exigido pela DNRE e os serviços de configuração, formação e suporte dedicado são cobrados à parte.</p>
+            </div>
+        </section>
+    </template>
+
+    <!-- ===== FAQ ===== -->
+    <template id="s_prime_faq" name="Prime · Perguntas frequentes">
+        <section class="s_prime_faq o_cc o_cc2 pt96 pb96" data-snippet="s_prime_faq" data-name="Prime · FAQ">
+            <div class="container">
+                <div class="row spf-grid">
+                    <div class="col-lg-4">
+                        <div class="spf-side">
+                            <p class="spx-eyebrow">PERGUNTAS FREQUENTES</p>
+                            <h2 class="spx-title">Tem dúvidas?</h2>
+                            <div class="spf-contact">
+                                <p class="spf-c-title">Fale com a nossa equipa</p>
+                                <p class="spf-c-sub">Mindelo &amp; Praia</p>
+                                <p class="spf-c-link"><a href="mailto:info@prime.cv">info@prime.cv</a></p>
+                                <p class="spf-c-link"><a href="tel:+2382624040">+238 262 40 40</a></p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-8">
+                        <div class="row spf-list">
+                            <div class="col-12 spf-col">
+                                <div class="spf-item">
+                                    <div class="spf-q">
+                                        <span class="spf-n">01</span>
+                                        <h3 class="spf-t">O que é preciso para aderir?</h3>
+                                        <span class="spf-btn" role="button" tabindex="0" aria-label="Abrir resposta" contenteditable="false"></span>
+                                    </div>
+                                    <div class="spf-a">
+                                        <p>Escreva aqui a resposta.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-12 spf-col">
+                                <div class="spf-item">
+                                    <div class="spf-q">
+                                        <span class="spf-n">02</span>
+                                        <h3 class="spf-t">O que é preciso para aderir ao e-Fatura.cv?</h3>
+                                        <span class="spf-btn" role="button" tabindex="0" aria-label="Abrir resposta" contenteditable="false"></span>
+                                    </div>
+                                    <div class="spf-a">
+                                        <p>Escreva aqui a resposta.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-12 spf-col">
+                                <div class="spf-item">
+                                    <div class="spf-q">
+                                        <span class="spf-n">03</span>
+                                        <h3 class="spf-t">O que é preciso para pedir o certificado digital?</h3>
+                                        <span class="spf-btn" role="button" tabindex="0" aria-label="Abrir resposta" contenteditable="false"></span>
+                                    </div>
+                                    <div class="spf-a">
+                                        <p>Escreva aqui a resposta.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-12 spf-col">
+                                <div class="spf-item">
+                                    <div class="spf-q">
+                                        <span class="spf-n">04</span>
+                                        <h3 class="spf-t">Posso manter o meu atual software antes de decidir?</h3>
+                                        <span class="spf-btn" role="button" tabindex="0" aria-label="Abrir resposta" contenteditable="false"></span>
+                                    </div>
+                                    <div class="spf-a">
+                                        <p>Escreva aqui a resposta.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </template>
+
+    <!-- ===== Parceiros ===== -->
+    <template id="s_prime_partners" name="Prime · Parceiros">
+        <section class="s_prime_partners o_cc o_cc1 pt96 pb96" data-snippet="s_prime_partners" data-name="Prime · Parceiros">
+            <div class="container">
+                <div class="row spa-grid">
+                    <div class="col-lg-5">
+                        <p class="spx-eyebrow">PARCEIROS CERTIFICADOS</p>
+                        <h2 class="spx-title">Crescemos juntos</h2>
+                        <p class="spx-intro spa-intro">Para promover uma maior proximidade entre os clientes e utilizadores das nossas soluções, trabalhamos em conjunto com parceiros certificados.</p>
+                    </div>
+                    <div class="col-lg-7">
+                        <div class="row spa-list">
+                            <div class="col-12 spa-col">
+                                <div class="spa-row">
+                                    <div class="spa-logo-w"><img class="img img-fluid spa-logo" src="/website_prime_snippets/static/src/img/logo-placeholder.svg" alt="Parceiro 1" loading="lazy"/></div>
+                                    <div class="spa-info">
+                                        <p class="spa-name">Parceiro 1</p>
+                                        <p class="spa-role">Parceiro certificado · Praia</p>
+                                    </div>
+                                    <p class="spa-cta"><a href="/contactus">Contactar →</a></p>
+                                </div>
+                            </div>
+                            <div class="col-12 spa-col">
+                                <div class="spa-row">
+                                    <div class="spa-logo-w"><img class="img img-fluid spa-logo" src="/website_prime_snippets/static/src/img/logo-placeholder.svg" alt="Parceiro 2" loading="lazy"/></div>
+                                    <div class="spa-info">
+                                        <p class="spa-name">Parceiro 2</p>
+                                        <p class="spa-role">Parceiro certificado · Mindelo</p>
+                                    </div>
+                                    <p class="spa-cta"><a href="/contactus">Contactar →</a></p>
+                                </div>
+                            </div>
+                            <div class="col-12 spa-col">
+                                <div class="spa-row">
+                                    <div class="spa-logo-w"><img class="img img-fluid spa-logo" src="/website_prime_snippets/static/src/img/logo-placeholder.svg" alt="Parceiro 3" loading="lazy"/></div>
+                                    <div class="spa-info">
+                                        <p class="spa-name">Parceiro 3</p>
+                                        <p class="spa-role">Parceiro certificado</p>
+                                    </div>
+                                    <p class="spa-cta"><a href="/contactus">Contactar →</a></p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </template>
+
+    <!-- ===== Tags (inner content) ===== -->
+    <template id="s_prime_tags" name="Prime · Tags">
+        <div class="s_prime_tags s_badge spt-group" data-snippet="s_prime_tags" data-name="Prime · Tags">
+            <a href="#" class="spt-tag"><i class="fa fa-check spt-ic"></i><span>Projetos</span></a>
+            <a href="#" class="spt-tag spt-green"><i class="fa fa-plane spt-ic"></i><span>Agência de Viagens</span></a>
+            <a href="#" class="spt-tag spt-gold"><span>Marketing</span></a>
+        </div>
+    </template>
+
+    <!-- ===== Passos ===== -->
+    <template id="s_prime_steps" name="Prime · Passos">
+        <section class="s_prime_steps o_cc o_cc2 pt96 pb96" data-snippet="s_prime_steps" data-name="Prime · Passos">
+            <div class="container">
+                <div class="row spx-head">
+                    <div class="col-lg-7">
+                        <p class="spx-eyebrow">COMO ADERIR</p>
+                        <h2 class="spx-title">Três passos até à primeira fatura</h2>
+                    </div>
+                </div>
+                <div class="row spst-row">
+                    <div class="col-lg spst-col">
+                        <div class="spst-step">
+                            <span class="spst-dot" contenteditable="false">01</span>
+                            <div class="spst-card">
+                                <p class="spst-kicker">PASSO 1</p>
+                                <h3 class="spst-title">Escolha o plano</h3>
+                                <p class="spst-desc">Envie-nos os dados da empresa e ativamos o primeERP.</p>
+                                <ul class="spst-list">
+                                    <li>Número de contribuinte (NIF)</li>
+                                    <li>Endereço social</li>
+                                    <li>Email seguro do administrador</li>
+                                    <li>Logótipo e contactos (recomendado)</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg spst-col">
+                        <div class="spst-step">
+                            <span class="spst-dot" contenteditable="false">02</span>
+                            <div class="spst-card">
+                                <p class="spst-kicker">PASSO 2</p>
+                                <h3 class="spst-title">Adira ao e-Fatura.cv</h3>
+                                <p class="spst-desc">Diretamente no site oficial ou com a nossa ajuda.</p>
+                                <ul class="spst-list">
+                                    <li>Cadastro fiscal atualizado</li>
+                                    <li>Declaração de início de atividade</li>
+                                    <li>Certificado digital</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg spst-col">
+                        <div class="spst-step">
+                            <span class="spst-dot" contenteditable="false">03</span>
+                            <div class="spst-card">
+                                <p class="spst-kicker">PASSO 3</p>
+                                <h3 class="spst-title">Comece a faturar</h3>
+                                <p class="spst-desc">Configuramos o sistema, formamos a equipa e ficamos disponíveis no suporte.</p>
+                                <ul class="spst-list">
+                                    <li>Configuração inicial</li>
+                                    <li>Formação da equipa</li>
+                                    <li>Ambiente de testes</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </template>
+
+    <!-- ===== Funcionalidades ===== -->
+    <template id="s_prime_features" name="Prime · Funcionalidades">
+        <section class="s_prime_features o_cc o_cc1 pt96 pb96" data-snippet="s_prime_features" data-name="Prime · Funcionalidades">
+            <div class="container">
+                <div class="row spx-head">
+                    <div class="col-lg-7">
+                        <p class="spx-eyebrow">FUNCIONALIDADES</p>
+                        <h2 class="spx-title">Tudo o que precisa para gerir o seu alojamento.</h2>
+                    </div>
+                    <div class="col-lg-5">
+                        <p class="spx-intro">Quatro áreas que trabalham juntas: uma reserva atualiza o quarto, a fatura e a contabilidade.</p>
+                    </div>
+                </div>
+                <div class="row spft-row">
+                    <div class="col-lg-6 spft-col">
+                        <div class="spft-card">
+                            <div class="spft-head">
+                                <span class="spft-icon"><i class="fa fa-bed"></i></span>
+                                <h3 class="spft-title">Motor de reservas web</h3>
+                            </div>
+                            <p class="spft-desc">O seu site, com reservas ligadas ao back-end em tempo real.</p>
+                            <ul class="spft-list">
+                                <li>Reservas em tempo real</li>
+                                <li>Vários idiomas</li>
+                                <li>Compatível com dispositivos móveis</li>
+                            </ul>
+                            <p class="spft-more"><a href="#">Saber mais →</a></p>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 spft-col">
+                        <div class="spft-card">
+                            <div class="spft-head">
+                                <span class="spft-icon"><i class="fa fa-calendar"></i></span>
+                                <h3 class="spft-title">Gestor de reservas</h3>
+                            </div>
+                            <p class="spft-desc">Site, walk-in e portais de reservas num só lugar.</p>
+                            <ul class="spft-list">
+                                <li>Gestão fácil de reservas</li>
+                                <li>Check-in e check-out com um clique</li>
+                                <li>Consumos da estadia e faturação</li>
+                            </ul>
+                            <p class="spft-more"><a href="#">Saber mais →</a></p>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 spft-col">
+                        <div class="spft-card">
+                            <div class="spft-head">
+                                <span class="spft-icon"><i class="fa fa-file-text-o"></i></span>
+                                <h3 class="spft-title">Faturação e-Fatura.cv</h3>
+                            </div>
+                            <p class="spft-desc">Faturas ligadas às reservas e aos pagamentos.</p>
+                            <ul class="spft-list">
+                                <li>Faturas disponíveis de imediato</li>
+                                <li>Menos custos de papel e impressão</li>
+                                <li>Menos erros de inserção manual</li>
+                            </ul>
+                            <p class="spft-more"><a href="#">Saber mais →</a></p>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 spft-col">
+                        <div class="spft-card">
+                            <div class="spft-head">
+                                <span class="spft-icon"><i class="fa fa-line-chart"></i></span>
+                                <h3 class="spft-title">Contabilidade</h3>
+                            </div>
+                            <p class="spft-desc">Ferramentas para poupar tempo e crescer.</p>
+                            <ul class="spft-list">
+                                <li>Processos manuais automatizados</li>
+                                <li>Contas, pagamentos e salários</li>
+                                <li>Relatórios financeiros instantâneos</li>
+                            </ul>
+                            <p class="spft-more"><a href="#">Saber mais →</a></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </template>
+
+
+    <!-- ===== Projetos ===== -->
+    <template id="s_prime_projects" name="Prime · Projetos">
+        <section class="s_prime_projects o_cc o_cc1 pt96 pb96" data-snippet="s_prime_projects" data-name="Prime · Projetos">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-4 spj-intro">
+                        <p class="spj-eyebrow">PROJETOS</p>
+                        <h2>Resultados que falam por si</h2>
+                        <p class="spj-lead">Conhecimento, tecnologia e experiência aplicados a desafios reais.</p>
+                        <p><a href="/projetos" class="btn btn-primary btn-lg">Ver todos os projetos →</a></p>
+                        <p class="spj-contact">Tem um desafio parecido? <a href="/contactus">Fale connosco</a></p>
+                    </div>
+                    <div class="col-lg-8">
+                        <div class="spj-list">
+                        <div class="spj-item">
+                            <div class="spj-head" role="button" tabindex="0">
+                                <span class="spj-num">01</span>
+                                <div class="spj-titles"><span class="spj-client">IMPAR</span><span class="spj-title">App &amp; Portal de Seguros</span></div>
+                                <div class="spj-meta"><span class="spj-sector">Seguros</span><span class="spj-year">2026</span></div>
+                                <span class="spj-arrow">→</span>
+                            </div>
+                            <div class="spj-body">
+                                <div class="spj-shot"><img src="/website_prime_snippets/static/src/img/project-placeholder.svg" alt="App &amp; Portal de Seguros" class="img-fluid" loading="lazy"/></div>
+                                <div class="spj-text">
+                                    <p>Portal digital de serviços de seguros, baseado em Odoo, que centraliza a relação do cliente com a seguradora.</p>
+                                    <ul><li>Simulação e contratação online</li><li>Pagamento de prémios</li><li>Acompanhamento de contratos</li></ul>
+                                    <a href="/projetos" class="spj-more">Saiba mais →</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="spj-item">
+                            <div class="spj-head" role="button" tabindex="0">
+                                <span class="spj-num">02</span>
+                                <div class="spj-titles"><span class="spj-client">Ministério da Justiça</span><span class="spj-title">Empresa Online</span></div>
+                                <div class="spj-meta"><span class="spj-sector">Governo</span><span class="spj-year">2025</span></div>
+                                <span class="spj-arrow">→</span>
+                            </div>
+                            <div class="spj-body">
+                                <div class="spj-shot"><img src="/website_prime_snippets/static/src/img/project-placeholder.svg" alt="Empresa Online" class="img-fluid" loading="lazy"/></div>
+                                <div class="spj-text">
+                                    <p>Plataforma para criar e gerir empresas online, sem deslocações aos balcões.</p>
+                                    <ul><li>Constituição de empresas online</li><li>Pagamentos integrados</li><li>Acompanhamento do pedido</li></ul>
+                                    <a href="/projetos" class="spj-more">Saiba mais →</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="spj-item">
+                            <div class="spj-head" role="button" tabindex="0">
+                                <span class="spj-num">03</span>
+                                <div class="spj-titles"><span class="spj-client">Sociedade Caboverdeana de Música</span><span class="spj-title">Prime IP</span></div>
+                                <div class="spj-meta"><span class="spj-sector">Direitos de autor</span><span class="spj-year">2024</span></div>
+                                <span class="spj-arrow">→</span>
+                            </div>
+                            <div class="spj-body">
+                                <div class="spj-shot"><img src="/website_prime_snippets/static/src/img/project-placeholder.svg" alt="Prime IP" class="img-fluid" loading="lazy"/></div>
+                                <div class="spj-text">
+                                    <p>Gestão de obras, autores e distribuição de direitos num só sistema.</p>
+                                    <ul><li>Registo de obras e autores</li><li>Licenciamento</li><li>Distribuição de direitos</li></ul>
+                                    <a href="/projetos" class="spj-more">Saiba mais →</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="spj-item">
+                            <div class="spj-head" role="button" tabindex="0">
+                                <span class="spj-num">04</span>
+                                <div class="spj-titles"><span class="spj-client">Universidade Técnica do Atlântico</span><span class="spj-title">Prime EMS</span></div>
+                                <div class="spj-meta"><span class="spj-sector">Educação</span><span class="spj-year">2023</span></div>
+                                <span class="spj-arrow">→</span>
+                            </div>
+                            <div class="spj-body">
+                                <div class="spj-shot"><img src="/website_prime_snippets/static/src/img/project-placeholder.svg" alt="Prime EMS" class="img-fluid" loading="lazy"/></div>
+                                <div class="spj-text">
+                                    <p>Gestão académica de ponta a ponta, da candidatura ao diploma.</p>
+                                    <ul><li>Candidaturas e matrículas</li><li>Notas e avaliações</li><li>Portal do estudante</li></ul>
+                                    <a href="/projetos" class="spj-more">Saiba mais →</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="spj-item">
+                            <div class="spj-head" role="button" tabindex="0">
+                                <span class="spj-num">05</span>
+                                <div class="spj-titles"><span class="spj-client">ProGarante</span><span class="spj-title">Garantias Mobiliárias</span></div>
+                                <div class="spj-meta"><span class="spj-sector">Finanças</span><span class="spj-year">2022</span></div>
+                                <span class="spj-arrow">→</span>
+                            </div>
+                            <div class="spj-body">
+                                <div class="spj-shot"><img src="/website_prime_snippets/static/src/img/project-placeholder.svg" alt="Garantias Mobiliárias" class="img-fluid" loading="lazy"/></div>
+                                <div class="spj-text">
+                                    <p>Registo eletrónico de garantias mobiliárias com consulta pública.</p>
+                                    <ul><li>Registo e consulta online</li><li>Certidões digitais</li><li>Integração com entidades</li></ul>
+                                    <a href="/projetos" class="spj-more">Saiba mais →</a>
+                                </div>
+                            </div>
+                        </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </template>
+
+
+    <!-- ===== Catálogo de projetos ===== -->
+    <template id="s_prime_project_grid" name="Prime · Catálogo de projetos">
+        <section class="s_prime_project_grid o_cc o_cc1 pt64 pb96" data-snippet="s_prime_project_grid" data-name="Prime · Catálogo de projetos" data-all-label="Todos">
+            <div class="container">
+                <div class="spc-filters" aria-label="Filtrar projetos"></div>
+                <div class="row spc-grid">
+                    <div class="col-md-6 col-lg-4 spc-col">
+                        <div class="spc-card">
+                            <div class="spc-shot"><img src="/website_prime_snippets/static/src/img/project-placeholder.svg" alt="App &amp; Portal de Seguros" class="img-fluid" loading="lazy"/></div>
+                            <div class="spc-body">
+                                <div class="spc-top"><span class="spc-sector">Seguros</span><span class="spc-year">2026</span></div>
+                                <span class="spc-client">IMPAR</span>
+                                <h3 class="spc-title">App &amp; Portal de Seguros</h3>
+                                <p class="spc-desc">Portal digital de serviços de seguros que centraliza a relação do cliente com a seguradora.</p>
+                                <a href="/projetos" class="spc-more">Ver projeto <span class="spc-arr">→</span></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4 spc-col">
+                        <div class="spc-card">
+                            <div class="spc-shot"><img src="/website_prime_snippets/static/src/img/project-placeholder.svg" alt="Empresa Online" class="img-fluid" loading="lazy"/></div>
+                            <div class="spc-body">
+                                <div class="spc-top"><span class="spc-sector">Governo</span><span class="spc-year">2025</span></div>
+                                <span class="spc-client">Ministério da Justiça</span>
+                                <h3 class="spc-title">Empresa Online</h3>
+                                <p class="spc-desc">Plataforma para criar e gerir empresas online, sem deslocações aos balcões.</p>
+                                <a href="/projetos" class="spc-more">Ver projeto <span class="spc-arr">→</span></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4 spc-col">
+                        <div class="spc-card">
+                            <div class="spc-shot"><img src="/website_prime_snippets/static/src/img/project-placeholder.svg" alt="Prime IP" class="img-fluid" loading="lazy"/></div>
+                            <div class="spc-body">
+                                <div class="spc-top"><span class="spc-sector">Sistemas Registrais</span><span class="spc-year">2024</span></div>
+                                <span class="spc-client">Sociedade Caboverdeana de Música</span>
+                                <h3 class="spc-title">Prime IP</h3>
+                                <p class="spc-desc">Gestão de obras, autores e distribuição de direitos num só sistema.</p>
+                                <a href="/projetos" class="spc-more">Ver projeto <span class="spc-arr">→</span></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4 spc-col">
+                        <div class="spc-card">
+                            <div class="spc-shot"><img src="/website_prime_snippets/static/src/img/project-placeholder.svg" alt="Prime EMS" class="img-fluid" loading="lazy"/></div>
+                            <div class="spc-body">
+                                <div class="spc-top"><span class="spc-sector">Gestão Académica</span><span class="spc-year">2023</span></div>
+                                <span class="spc-client">Universidade Técnica do Atlântico</span>
+                                <h3 class="spc-title">Prime EMS</h3>
+                                <p class="spc-desc">Gestão académica de ponta a ponta, da candidatura ao diploma.</p>
+                                <a href="/projetos" class="spc-more">Ver projeto <span class="spc-arr">→</span></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4 spc-col">
+                        <div class="spc-card">
+                            <div class="spc-shot"><img src="/website_prime_snippets/static/src/img/project-placeholder.svg" alt="Garantias Mobiliárias" class="img-fluid" loading="lazy"/></div>
+                            <div class="spc-body">
+                                <div class="spc-top"><span class="spc-sector">Sistemas Registrais</span><span class="spc-year">2022</span></div>
+                                <span class="spc-client">ProGarante</span>
+                                <h3 class="spc-title">Garantias Mobiliárias</h3>
+                                <p class="spc-desc">Registo eletrónico de garantias mobiliárias com consulta pública.</p>
+                                <a href="/projetos" class="spc-more">Ver projeto <span class="spc-arr">→</span></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4 spc-col">
+                        <div class="spc-card">
+                            <div class="spc-shot"><img src="/website_prime_snippets/static/src/img/project-placeholder.svg" alt="primeHotel" class="img-fluid" loading="lazy"/></div>
+                            <div class="spc-body">
+                                <div class="spc-top"><span class="spc-sector">Gestão Global</span><span class="spc-year">2022</span></div>
+                                <span class="spc-client">Hotel parceiro</span>
+                                <h3 class="spc-title">primeHotel</h3>
+                                <p class="spc-desc">Reservas, planning de quartos e faturação fiscal integrada.</p>
+                                <a href="/projetos" class="spc-more">Ver projeto <span class="spc-arr">→</span></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </template>
+
+    <template id="prime_snippets_register" inherit_id="website.snippets" name="Prime · Snippets · registo">
+        <xpath expr="//snippets[@id='snippet_structure']" position="inside">
+            <t t-snippet="website_prime_snippets.s_prime_pricing" string="Prime · Preços" group="content" t-thumbnail="/website_prime_snippets/static/src/img/th-pricing.svg"/>
+            <t t-snippet="website_prime_snippets.s_prime_faq" string="Prime · FAQ" group="content" t-thumbnail="/website_prime_snippets/static/src/img/th-faq.svg"/>
+            <t t-snippet="website_prime_snippets.s_prime_partners" string="Prime · Parceiros" group="content" t-thumbnail="/website_prime_snippets/static/src/img/th-partners.svg"/>
+            <t t-snippet="website_prime_snippets.s_prime_features" string="Prime · Funcionalidades" group="content" t-thumbnail="/website_prime_snippets/static/src/img/th-features.svg"/>
+            <t t-snippet="website_prime_snippets.s_prime_steps" string="Prime · Passos" group="content" t-thumbnail="/website_prime_snippets/static/src/img/th-steps.svg"/>
+            <t t-snippet="website_prime_snippets.s_prime_projects" string="Prime · Projetos" group="content" t-thumbnail="/website_prime_snippets/static/src/img/th-projects.svg"/>
+            <t t-snippet="website_prime_snippets.s_prime_project_grid" string="Prime · Catálogo de projetos" group="content" t-thumbnail="/website_prime_snippets/static/src/img/th-project-grid.svg"/>
+        </xpath>
+    </template>
+
+    <template id="prime_snippets_register_inner" inherit_id="website.snippets" name="Prime · Inner content · registo">
+        <xpath expr="//snippets[@id='snippet_content']" position="inside">
+            <t t-snippet="website_prime_snippets.s_prime_tags" string="Prime · Tags" t-thumbnail="/website_prime_snippets/static/src/img/th-tags.svg"/>
+        </xpath>
+    </template>
+
+</odoo>

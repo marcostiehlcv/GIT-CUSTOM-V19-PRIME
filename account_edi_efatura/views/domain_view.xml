@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <data>
+
+		<!-- DOMAINS TYPES -->
+        <record id="view_efatura_domain_type_tree" model="ir.ui.view">
+            <field name="name">efatura.domain.type.tree</field>
+            <field name="model">efatura.domain.type</field>
+            <field name="priority" eval="8" />
+            <field name="arch" type="xml">
+                <list string="Domains Types">
+                    <field name="name" />
+                    <field name="code" />
+                </list>
+            </field>
+        </record>
+		
+        <record id="view_efatura_domain_type_form" model="ir.ui.view">
+            <field name="name">efatura.domain.type.form</field>
+            <field name="model">efatura.domain.type</field>
+            <field name="priority" eval="8" />
+            <field name="arch" type="xml">
+                <form string="Domain type">
+                    <sheet>
+						<group col="4" colspan="4" name="general_detail">
+							<field name="name" />
+							<field name="code" />
+						</group>
+                    </sheet>
+                </form>
+            </field>
+        </record>
+		
+        <record id="view_efatura_domain_type_search" model="ir.ui.view">
+            <field name="name">efatura.domain.type.search</field>
+            <field name="model">efatura.domain.type</field>
+            <field name="priority" eval="8" />
+            <field name="arch" type="xml">
+                <search string="Domains types">
+                    <field name="name" />
+                </search>
+            </field>
+        </record>
+
+        <record model="ir.actions.act_window" id="act_open_efatura_domain_type_view">
+            <field name="name">Domains types</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">efatura.domain.type</field>
+            <field name="view_mode">list,form</field>
+            <field name="search_view_id" ref="view_efatura_domain_type_search" />
+            <field name="domain">[]</field>
+            <field name="context">{}</field>
+			<field name="help" type="html">
+              <p class="o_view_nocontent_smiling_face">
+                Add a new domain type.
+              </p>
+            </field>
+        </record>
+        <record model="ir.actions.act_window.view" id="act_open_efatura_domain_type_view_form">
+            <field name="act_window_id" ref="act_open_efatura_domain_type_view" />
+            <field name="sequence" eval="20" />
+            <field name="view_mode">form</field>
+            <field name="view_id" ref="view_efatura_domain_type_form" />
+        </record>
+        <record model="ir.actions.act_window.view" id="act_open_efatura_domain_type_view_tree">
+            <field name="act_window_id" ref="act_open_efatura_domain_type_view" />
+            <field name="sequence" eval="10" />
+            <field name="view_mode">list</field>
+            <field name="view_id" ref="view_efatura_domain_type_tree" />
+        </record>
+
+		<!-- DOMAINS -->
+        <record id="view_efatura_domain_tree" model="ir.ui.view">
+            <field name="name">efatura.domain.tree</field>
+            <field name="model">efatura.domain</field>
+            <field name="priority" eval="8" />
+            <field name="arch" type="xml">
+                <list string="Domains">
+                    <field name="name" />
+                    <field name="shortcut" />
+                    <field name="shortdesc" />
+                    <field name="domain_type_id" />
+                    <field name="ordering" />
+                </list>
+            </field>
+        </record>
+		
+        <record id="view_efatura_domain_form" model="ir.ui.view">
+            <field name="name">efatura.domain.form</field>
+            <field name="model">efatura.domain</field>
+            <field name="priority" eval="8" />
+            <field name="arch" type="xml">
+                <form string="Domain">
+                    <sheet>
+						<group col="4" colspan="4" name="general_detail">
+							<field name="name" />
+							<field name="shortcut" />
+							<field name="shortdesc" />
+							<field name="domain_type_id" />
+							<field name="ordering" />
+							<field name="active" widget="boolean_toggle"/>
+						</group>
+                    </sheet>
+                </form>
+            </field>
+        </record>
+		
+        <record id="view_efatura_domain_search" model="ir.ui.view">
+            <field name="name">efatura.domain.search</field>
+            <field name="model">efatura.domain</field>
+            <field name="priority" eval="8" />
+            <field name="arch" type="xml">
+                <search string="Domains">
+                    <field name="name" />
+                    <field name="domain_type_id" />
+                    <group>
+                        <filter string="Type" name="domain_type_id" domain="" context="{'group_by': 'domain_type_id'}"/>
+                    </group>
+                </search>
+            </field>
+        </record>
+
+        <record model="ir.actions.act_window" id="act_open_efatura_domain_view">
+            <field name="name">Domains</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">efatura.domain</field>
+            <field name="view_mode">list,form</field>
+            <field name="search_view_id" ref="view_efatura_domain_search" />
+            <field name="domain">[]</field>
+            <field name="context">{}</field>
+			<field name="help" type="html">
+              <p class="o_view_nocontent_smiling_face">
+                Add a new domain.
+              </p>
+            </field>
+        </record>
+        <record model="ir.actions.act_window.view" id="act_open_efatura_domain_view_form">
+            <field name="act_window_id" ref="act_open_efatura_domain_view" />
+            <field name="sequence" eval="20" />
+            <field name="view_mode">form</field>
+            <field name="view_id" ref="view_efatura_domain_form" />
+        </record>
+        <record model="ir.actions.act_window.view" id="act_open_efatura_domain_view_tree">
+            <field name="act_window_id" ref="act_open_efatura_domain_view" />
+            <field name="sequence" eval="10" />
+            <field name="view_mode">list</field>
+            <field name="view_id" ref="view_efatura_domain_tree" />
+        </record>
+
+    </data>
+</odoo>

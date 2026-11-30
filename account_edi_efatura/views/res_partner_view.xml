@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+	<data>
+
+		<!-- Views for partner Form View -->
+
+		<record model="ir.ui.view" id="res_partner_efatura_form">
+			<field name="name">res.partner.efatura.form</field>
+			<field name="model">res.partner</field>
+			<field name="inherit_id" ref="base_partner_extend.res_partner_nif_form"/>
+			<field name="arch" type="xml">
+				<field name="nif" position="replace">
+					<field name="nif" required="1" />
+				</field> 
+				<field name="nif" position="after">
+					<field name="discount_percentage" />
+				</field> 
+			</field>
+		</record>
+		 						
+	</data>
+</odoo>

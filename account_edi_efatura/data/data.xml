@@ -1,0 +1,594 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="1">
+        <!-- Domains types -->
+        <record id="reason_issue_dfe" model="efatura.domain.type">
+            <field name="name">Razão de emissão de DFE</field>
+            <field name="code">razao_emissao_dfe</field>
+        </record>
+        <record id="led_dfe" model="efatura.domain.type">
+            <field name="name">LED DFE</field>
+            <field name="code">dfe_led</field>
+        </record>
+        <record id="contingency_reason_dfe" model="efatura.domain.type">
+            <field name="name">Motivo de emissão por contingência</field>
+            <field name="code">motivo_emissao_contingencia</field>
+        </record>
+        <record id="type_dfe" model="efatura.domain.type">
+            <field name="name">Tipos de Documento</field>
+            <field name="code">tipo_documento_dfe</field>
+        </record>
+        <record id="transmission_mode_dfe" model="efatura.domain.type">
+            <field name="name">Modo de Transmissão</field>
+            <field name="code">modo_transmissao_dfe</field>
+        </record>
+        <record id="code_type_tax_dfe" model="efatura.domain.type">
+            <field name="name">Código do tipo de imposto</field>
+            <field name="code">codigo_tipo_imposto_dfe</field>
+        </record>
+        <record id="repository_pe" model="efatura.domain.type">
+            <field name="name">Respositórios DFE</field>
+            <field name="code">repositorio_pe</field>
+        </record>
+        <record id="type_receipt_code_dfe" model="efatura.domain.type">
+            <field name="name">Código de Tipo de Recibo</field>
+            <field name="code">codigo_tipo_recibo_dfe</field>
+        </record>
+        <record id="rent_purpose_code_dfe" model="efatura.domain.type">
+            <field name="name">Código de Finalidade de Renda</field>
+            <field name="code">codigo_finalidade_renda_dfe</field>
+        </record>
+        <record id="rent_type_contract_code_dfe" model="efatura.domain.type">
+            <field name="name">Código de Tipo de Contrato</field>
+            <field name="code">codigo_tipo_contrato_renda_dfe</field>
+        </record>
+        <record id="rent_type_code_dfe" model="efatura.domain.type">
+            <field name="name">Código de Tipo de Renda</field>
+            <field name="code">codigo_tipo_renda_dfe</field>
+        </record>
+        <record id="event_type_dfe" model="efatura.domain.type">
+            <field name="name">Tipos de Evento</field>
+            <field name="code">tipo_de_evento</field>
+        </record>
+        <record id="reason_not_settlement_tax_dfe" model="efatura.domain.type">
+            <field name="name">Motivos de Não Liquidação de Imposto</field>
+            <field name="code">motivo_nao_liquidacao_imposto</field>
+        </record>
+		
+        <!-- Domains -->
+        <record id="razao_emissao_dfe_02" model="efatura.domain">
+            <field name="name">Art.º 65, n.º 2 CIVA</field>
+            <field name="shortcut">2</field>
+            <field name="shortdesc">2</field>
+            <field name="ordering">1</field>
+            <field name="domain_type_id" ref="account_edi_efatura.reason_issue_dfe"/>
+        </record>
+        <record id="razao_emissao_dfe_03" model="efatura.domain">
+            <field name="name">Art.º 65, n.º 3 CIVA</field>
+            <field name="shortcut">3</field>
+            <field name="shortdesc">3</field>
+            <field name="ordering">2</field>
+            <field name="domain_type_id" ref="account_edi_efatura.reason_issue_dfe"/>
+        </record>
+        <record id="razao_emissao_dfe_04" model="efatura.domain">
+            <field name="name">Art.º 65, n.º 4 CIVA</field>
+            <field name="shortcut">4</field>
+            <field name="shortdesc">4</field>
+            <field name="ordering">3</field>
+            <field name="domain_type_id" ref="account_edi_efatura.reason_issue_dfe"/>
+        </record>
+        <record id="razao_emissao_dfe_06" model="efatura.domain">
+            <field name="name">Art.º 65, n.º 6 CIVA</field>
+            <field name="shortcut">6</field>
+            <field name="shortdesc">6</field>
+            <field name="ordering">4</field>
+            <field name="domain_type_id" ref="account_edi_efatura.reason_issue_dfe"/>
+        </record>
+        <record id="razao_emissao_dfe_07" model="efatura.domain">
+            <field name="name">Art.º 65, n.º 7 CIVA</field>
+            <field name="shortcut">7</field>
+            <field name="shortdesc">7</field>
+            <field name="ordering">5</field>
+            <field name="domain_type_id" ref="account_edi_efatura.reason_issue_dfe"/>
+        </record>
+        <record id="razao_emissao_dfe_08" model="efatura.domain">
+            <field name="name">Art.º 65, n.º 8 CIVA</field>
+            <field name="shortcut">8</field>
+            <field name="shortdesc">8</field>
+            <field name="ordering">6</field>
+            <field name="domain_type_id" ref="account_edi_efatura.reason_issue_dfe"/>
+        </record>
+        <record id="razao_emissao_dfe_09" model="efatura.domain">
+            <field name="name">Art.º 65, n.º 9 CIVA</field>
+            <field name="shortcut">9</field>
+            <field name="shortdesc">9</field>
+            <field name="ordering">7</field>
+            <field name="domain_type_id" ref="account_edi_efatura.reason_issue_dfe"/>
+        </record>
+        <record id="razao_emissao_dfe_dd" model="efatura.domain">
+            <field name="name">Débito de Despesas</field>
+            <field name="shortcut">DD</field>
+            <field name="shortdesc">DD</field>
+            <field name="ordering">8</field>
+            <field name="domain_type_id" ref="account_edi_efatura.reason_issue_dfe"/>
+        </record>
+        <record id="razao_emissao_dfe_00" model="efatura.domain">
+            <field name="name">Outro</field>
+            <field name="shortcut">0</field>
+            <field name="shortdesc">0</field>
+            <field name="ordering">9</field>
+            <field name="domain_type_id" ref="account_edi_efatura.reason_issue_dfe"/>
+        </record>
+
+		<!-- CONTINGENCY REASONS -->
+        <record id="contingency_reason_dfe_1" model="efatura.domain">
+            <field name="name">Indisponibilidade do serviço de autorização de DFEs</field>
+            <field name="shortcut">1</field>
+            <field name="shortdesc">1</field>
+            <field name="ordering">1</field>
+            <field name="domain_type_id" ref="account_edi_efatura.contingency_reason_dfe"/>
+        </record>
+        <record id="contingency_reason_dfe_2" model="efatura.domain">
+            <field name="name">Falta de energia elétrica no estabelecimento do contribuinte</field>
+            <field name="shortcut">2</field>
+            <field name="shortdesc">2</field>
+            <field name="ordering">2</field>
+            <field name="domain_type_id" ref="account_edi_efatura.contingency_reason_dfe"/>
+        </record>
+        <record id="contingency_reason_dfe_3" model="efatura.domain">
+            <field name="name">Indisponibilidade do sistema do contribuinte</field>
+            <field name="shortcut">3</field>
+            <field name="shortdesc">3</field>
+            <field name="ordering">3</field>
+            <field name="domain_type_id" ref="account_edi_efatura.contingency_reason_dfe"/>
+        </record>
+        <record id="contingency_reason_dfe_4" model="efatura.domain">
+            <field name="name">Indisponibilidade de conexão Internet</field>
+            <field name="shortcut">4</field>
+            <field name="shortdesc">4</field>
+            <field name="ordering">4</field>
+            <field name="domain_type_id" ref="account_edi_efatura.contingency_reason_dfe"/>
+        </record>
+        <record id="contingency_reason_dfe_5" model="efatura.domain">
+            <field name="name">Outro</field>
+            <field name="shortcut">0</field>
+            <field name="shortdesc">0</field>
+            <field name="ordering">6</field>
+            <field name="domain_type_id" ref="account_edi_efatura.contingency_reason_dfe"/>
+        </record>
+        <record id="contingency_reason_dfe_6" model="efatura.domain">
+            <field name="name">Indisponibilidade do serviço de TimeStamp</field>
+            <field name="shortcut">5</field>
+            <field name="shortdesc">5</field>
+            <field name="ordering">5</field>
+            <field name="domain_type_id" ref="account_edi_efatura.contingency_reason_dfe"/>
+        </record>
+
+		<!-- DFE DOCUMENTS TYPES -->
+        <record id="type_dfe_1" model="efatura.domain">
+            <field name="name">Fatura Eletrónica</field>
+            <field name="shortcut">1</field>
+            <field name="shortdesc">1</field>
+            <field name="ordering">1</field>
+            <field name="domain_type_id" ref="account_edi_efatura.type_dfe"/>
+        </record>
+        <record id="type_dfe_2" model="efatura.domain">
+            <field name="name">Fatura-Recibo Eletrónica</field>
+            <field name="shortcut">2</field>
+            <field name="shortdesc">2</field>
+            <field name="ordering">2</field>
+            <field name="domain_type_id" ref="account_edi_efatura.type_dfe"/>
+        </record>
+        <record id="type_dfe_3" model="efatura.domain">
+            <field name="name">Talão de Venda Eletrónico</field>
+            <field name="shortcut">3</field>
+            <field name="shortdesc">3</field>
+            <field name="ordering">3</field>
+            <field name="domain_type_id" ref="account_edi_efatura.type_dfe"/>
+        </record>
+        <record id="type_dfe_4" model="efatura.domain">
+            <field name="name">Recibo Eletrónico</field>
+            <field name="shortcut">4</field>
+            <field name="shortdesc">4</field>
+            <field name="ordering">4</field>
+            <field name="domain_type_id" ref="account_edi_efatura.type_dfe"/>
+        </record>
+        <record id="type_dfe_5" model="efatura.domain">
+            <field name="name">Nota de Crédito Eletrónica</field>
+            <field name="shortcut">5</field>
+            <field name="shortdesc">5</field>
+            <field name="ordering">5</field>
+            <field name="domain_type_id" ref="account_edi_efatura.type_dfe"/>
+        </record>
+        <record id="type_dfe_6" model="efatura.domain">
+            <field name="name">Nota de Débito Eletrónica</field>
+            <field name="shortcut">6</field>
+            <field name="shortdesc">6</field>
+            <field name="ordering">6</field>
+            <field name="domain_type_id" ref="account_edi_efatura.type_dfe"/>
+        </record>
+        <record id="type_dfe_7" model="efatura.domain">
+            <field name="name">Documento de Transporte Eletrónico</field>
+            <field name="shortcut">7</field>
+            <field name="shortdesc">7</field>
+            <field name="ordering">7</field>
+            <field name="domain_type_id" ref="account_edi_efatura.type_dfe"/>
+        </record>
+        <record id="type_dfe_8" model="efatura.domain">
+            <field name="name">Nota de Devolução</field>
+            <field name="shortcut">8</field>
+            <field name="shortdesc">8</field>
+            <field name="ordering">8</field>
+            <field name="domain_type_id" ref="account_edi_efatura.type_dfe"/>
+        </record>
+
+		<!-- TRANSMISSION MODE -->
+        <record id="transmission_mode_1" model="efatura.domain">
+            <field name="name">Modo Online</field>
+            <field name="shortcut">1</field>
+            <field name="shortdesc">1</field>
+            <field name="ordering">1</field>
+            <field name="domain_type_id" ref="account_edi_efatura.transmission_mode_dfe"/>
+        </record>
+        <record id="transmission_mode_2" model="efatura.domain">
+            <field name="name">Modo Offline</field>
+            <field name="shortcut">2</field>
+            <field name="shortdesc">2</field>
+            <field name="ordering">2</field>
+            <field name="domain_type_id" ref="account_edi_efatura.transmission_mode_dfe"/>
+        </record>
+        <record id="transmission_mode_3" model="efatura.domain">
+            <field name="name">Modo Off</field>
+            <field name="shortcut">3</field>
+            <field name="shortdesc">3</field>
+            <field name="ordering">3</field>
+            <field name="domain_type_id" ref="account_edi_efatura.transmission_mode_dfe"/>
+        </record>
+
+		<!-- CODE TYPE TAX -->
+        <record id="code_type_tax_1" model="efatura.domain">
+            <field name="name">Não se Aplica</field>
+            <field name="shortcut">NA</field>
+            <field name="shortdesc">NA</field>
+            <field name="ordering">1</field>
+            <field name="domain_type_id" ref="account_edi_efatura.code_type_tax_dfe"/>
+        </record>
+        <record id="code_type_tax_2" model="efatura.domain">
+            <field name="name">Imposto sobre o Valor Acrescentado</field>
+            <field name="shortcut">IVA</field>
+            <field name="shortdesc">IVA</field>
+            <field name="ordering">2</field>
+            <field name="domain_type_id" ref="account_edi_efatura.code_type_tax_dfe"/>
+        </record>
+        <record id="code_type_tax_3" model="efatura.domain">
+            <field name="name">Imposto de Selo</field>
+            <field name="shortcut">IS</field>
+            <field name="shortdesc">IS</field>
+            <field name="ordering">3</field>
+            <field name="domain_type_id" ref="account_edi_efatura.code_type_tax_dfe"/>
+        </record>
+        <record id="code_type_tax_4" model="efatura.domain">
+            <field name="name">Tributo Especial Unificado</field>
+            <field name="shortcut">TEU</field>
+            <field name="shortdesc">TEU</field>
+            <field name="ordering">4</field>
+            <field name="domain_type_id" ref="account_edi_efatura.code_type_tax_dfe"/>
+        </record>
+        <record id="code_type_tax_5" model="efatura.domain">
+            <field name="name">Imposto sobre o Rendimento</field>
+            <field name="shortcut">IR</field>
+            <field name="shortdesc">IR</field>
+            <field name="ordering">5</field>
+            <field name="domain_type_id" ref="account_edi_efatura.code_type_tax_dfe"/>
+        </record>
+
+		<!-- REPOSITORY PE -->
+        <record id="repository_pe_1" model="efatura.domain">
+            <field name="name">Principal</field>
+            <field name="shortcut">1</field>
+            <field name="shortdesc">1</field>
+            <field name="ordering">1</field>
+            <field name="domain_type_id" ref="account_edi_efatura.repository_pe"/>
+        </record>
+        <record id="repository_pe_2" model="efatura.domain">
+            <field name="name">Homologação</field>
+            <field name="shortcut">2</field>
+            <field name="shortdesc">2</field>
+            <field name="ordering">2</field>
+            <field name="domain_type_id" ref="account_edi_efatura.repository_pe"/>
+        </record>
+        <record id="repository_pe_3" model="efatura.domain">
+            <field name="name">Teste</field>
+            <field name="shortcut">3</field>
+            <field name="shortdesc">3</field>
+            <field name="ordering">3</field>
+            <field name="domain_type_id" ref="account_edi_efatura.repository_pe"/>
+        </record>
+
+		<!-- TYPE RECEIPT CODE -->
+        <record id="type_receipt_code_dfe_1" model="efatura.domain">
+            <field name="name">Comercial</field>
+            <field name="shortcut">1</field>
+            <field name="shortdesc">1</field>
+            <field name="ordering">1</field>
+            <field name="domain_type_id" ref="account_edi_efatura.type_receipt_code_dfe"/>
+        </record>
+        <record id="type_receipt_code_dfe_2" model="efatura.domain">
+            <field name="name">Serviço</field>
+            <field name="shortcut">2</field>
+            <field name="shortdesc">2</field>
+            <field name="ordering">2</field>
+            <field name="domain_type_id" ref="account_edi_efatura.type_receipt_code_dfe"/>
+        </record>
+        <record id="type_receipt_code_dfe_3" model="efatura.domain">
+            <field name="name">Comercial e Serviço</field>
+            <field name="shortcut">3</field>
+            <field name="shortdesc">3</field>
+            <field name="ordering">3</field>
+            <field name="domain_type_id" ref="account_edi_efatura.type_receipt_code_dfe"/>
+        </record>
+        <record id="type_receipt_code_dfe_4" model="efatura.domain">
+            <field name="name">Renda</field>
+            <field name="shortcut">4</field>
+            <field name="shortdesc">4</field>
+            <field name="ordering">4</field>
+            <field name="domain_type_id" ref="account_edi_efatura.type_receipt_code_dfe"/>
+        </record>
+        <record id="type_receipt_code_dfe_5" model="efatura.domain">
+            <field name="name">Salário</field>
+            <field name="shortcut">5</field>
+            <field name="shortdesc">5</field>
+            <field name="ordering">5</field>
+            <field name="domain_type_id" ref="account_edi_efatura.type_receipt_code_dfe"/>
+        </record>
+
+		<!-- TYPE PURPOSE RENT CODE -->
+        <record id="rent_purpose_code_dfe_1" model="efatura.domain">
+            <field name="name">Comercial</field>
+            <field name="shortcut">1</field>
+            <field name="shortdesc">1</field>
+            <field name="ordering">1</field>
+            <field name="domain_type_id" ref="account_edi_efatura.rent_purpose_code_dfe"/>
+        </record>
+        <record id="rent_purpose_code_dfe_2" model="efatura.domain">
+            <field name="name">Residencial/Habitacional</field>
+            <field name="shortcut">2</field>
+            <field name="shortdesc">2</field>
+            <field name="ordering">2</field>
+            <field name="domain_type_id" ref="account_edi_efatura.rent_purpose_code_dfe"/>
+        </record>
+        <record id="rent_purpose_code_dfe_3" model="efatura.domain">
+            <field name="name">Industrial</field>
+            <field name="shortcut">3</field>
+            <field name="shortdesc">3</field>
+            <field name="ordering">3</field>
+            <field name="domain_type_id" ref="account_edi_efatura.rent_purpose_code_dfe"/>
+        </record>
+
+		<!-- TYPE CONTRACT RENT CODE -->
+        <record id="rent_type_contract_code_dfe_1" model="efatura.domain">
+            <field name="name">Arrendamento</field>
+            <field name="shortcut">1</field>
+            <field name="shortdesc">1</field>
+            <field name="ordering">1</field>
+            <field name="domain_type_id" ref="account_edi_efatura.rent_type_contract_code_dfe"/>
+        </record>
+        <record id="rent_type_contract_code_dfe_2" model="efatura.domain">
+            <field name="name">Subarrendamento</field>
+            <field name="shortcut">2</field>
+            <field name="shortdesc">2</field>
+            <field name="ordering">2</field>
+            <field name="domain_type_id" ref="account_edi_efatura.rent_type_contract_code_dfe"/>
+        </record>
+        <record id="rent_type_contract_code_dfe_3" model="efatura.domain">
+            <field name="name">Cedência de uso do prédio ou de parte dele, que não arrendamento</field>
+            <field name="shortcut">3</field>
+            <field name="shortdesc">3</field>
+            <field name="ordering">3</field>
+            <field name="domain_type_id" ref="account_edi_efatura.rent_type_contract_code_dfe"/>
+        </record>
+        <record id="rent_type_contract_code_dfe_4" model="efatura.domain">
+            <field name="name">Aluguer de maquinismos e mobiliário instalados no imóvel locado</field>
+            <field name="shortcut">4</field>
+            <field name="shortdesc">4</field>
+            <field name="ordering">4</field>
+            <field name="domain_type_id" ref="account_edi_efatura.rent_type_contract_code_dfe"/>
+        </record>
+
+		<!-- TYPE RENT CODE -->
+        <record id="rent_type_code_dfe_1" model="efatura.domain">
+            <field name="name">Renda</field>
+            <field name="shortcut">1</field>
+            <field name="shortdesc">1</field>
+            <field name="ordering">1</field>
+            <field name="domain_type_id" ref="account_edi_efatura.rent_type_code_dfe"/>
+        </record>
+        <record id="rent_type_code_dfe_2" model="efatura.domain">
+            <field name="name">Caução</field>
+            <field name="shortcut">2</field>
+            <field name="shortdesc">2</field>
+            <field name="ordering">2</field>
+            <field name="domain_type_id" ref="account_edi_efatura.rent_type_code_dfe"/>
+        </record>
+        <record id="rent_type_code_dfe_3" model="efatura.domain">
+            <field name="name">Adiantamento</field>
+            <field name="shortcut">3</field>
+            <field name="shortdesc">3</field>
+            <field name="ordering">3</field>
+            <field name="domain_type_id" ref="account_edi_efatura.rent_type_code_dfe"/>
+        </record>
+
+		<!-- ASSETS CATEGORY -->
+        <record id="rent_assets" model="product.category">
+            <!-- <field name="parent_id" ref="product.product_category_all"/> -->
+            <field name="name">Rent Assets</field>
+            <field name="code">ARENT</field>
+        </record>
+		
+		<!-- TYPE EVENT -->
+        <record id="type_event_dfe_1" model="efatura.domain">
+            <field name="name">Cancelamento/Anulação de DFE</field>
+            <field name="shortcut">FDC</field>
+            <field name="shortdesc">FDC</field>
+            <field name="ordering">1</field>
+            <field name="domain_type_id" ref="account_edi_efatura.event_type_dfe"/>
+        </record>
+        <record id="type_event_dfe_2" model="efatura.domain">
+            <field name="name">Inutilização de Número de Documento</field>
+            <field name="shortcut">UDN</field>
+            <field name="shortdesc">UDN</field>
+            <field name="ordering">2</field>
+            <field name="domain_type_id" ref="account_edi_efatura.event_type_dfe"/>
+        </record>
+
+		<!-- Reasons for Non-Settlement of Tax -->
+        <record id="reason_not_settlement_tax_dfe_1" model="efatura.domain">
+            <field name="name">Isento Regime da Margem de Lucro</field>
+            <field name="shortcut">1</field>
+            <field name="shortdesc">Regime da margem de lucro - Bens em segunda mão, objetos de arte, de coleção ou antiguidades</field>
+            <field name="ordering">1</field>
+            <field name="domain_type_id" ref="account_edi_efatura.reason_not_settlement_tax_dfe"/>
+        </record>
+        <record id="reason_not_settlement_tax_dfe_2" model="efatura.domain">
+            <field name="name">Isento Bens da Lista Anexa Art.º 9.º CIVA</field>
+            <field name="shortcut">2</field>
+            <field name="shortdesc">Bens da Lista Anexa</field>
+            <field name="ordering">2</field>
+            <field name="domain_type_id" ref="account_edi_efatura.reason_not_settlement_tax_dfe"/>
+        </record>
+        <record id="reason_not_settlement_tax_dfe_3" model="efatura.domain">
+            <field name="name">Isento Art.º 9.º CIVA</field>
+            <field name="shortcut">3</field>
+            <field name="shortdesc">Isenções nas operações internas - Transmissões de bens e prestações de serviços isentas</field>
+            <field name="ordering">3</field>
+            <field name="domain_type_id" ref="account_edi_efatura.reason_not_settlement_tax_dfe"/>
+        </record>
+        <record id="reason_not_settlement_tax_dfe_4" model="efatura.domain">
+            <field name="name">Isento Art.º 13.º CIVA</field>
+            <field name="shortcut">4</field>
+            <field name="shortdesc">Isenções na exportação, operações assimiladas e transportes internacionais</field>
+            <field name="ordering">4</field>
+            <field name="domain_type_id" ref="account_edi_efatura.reason_not_settlement_tax_dfe"/>
+        </record>
+        <record id="reason_not_settlement_tax_dfe_5" model="efatura.domain">
+            <field name="name">Isento Art.º 14.º CIVA</field>
+            <field name="shortcut">5</field>
+            <field name="shortdesc">Outras isenções</field>
+            <field name="ordering">5</field>
+            <field name="domain_type_id" ref="account_edi_efatura.reason_not_settlement_tax_dfe"/>
+        </record>
+        <record id="reason_not_settlement_tax_dfe_6" model="efatura.domain">
+            <field name="name">Não Sujeito Art.º 15.º n.º 6 CIVA</field>
+            <field name="shortcut">6</field>
+            <field name="shortdesc">Quantias excluídas do valor tributável</field>
+            <field name="ordering">6</field>
+            <field name="domain_type_id" ref="account_edi_efatura.reason_not_settlement_tax_dfe"/>
+        </record>
+        <record id="reason_not_settlement_tax_dfe_7" model="efatura.domain">
+            <field name="name">Não Sujeito Art.º 2.º n.º 3 CIVA</field>
+            <field name="shortcut">7</field>
+            <field name="shortdesc">Estado e demais pessoas colectivas de direito público -  poder de autoridade e operações a favor das populações, sem contrapartida directa</field>
+            <field name="ordering">7</field>
+            <field name="domain_type_id" ref="account_edi_efatura.reason_not_settlement_tax_dfe"/>
+        </record>
+        <record id="reason_not_settlement_tax_dfe_8" model="efatura.domain">
+            <field name="name">Não Sujeito Amostras e Ofertas de Pequenos Valores</field>
+            <field name="shortcut">8</field>
+            <field name="shortdesc">Amostras e ofertas de pequenos valores</field>
+            <field name="ordering">8</field>
+            <field name="domain_type_id" ref="account_edi_efatura.reason_not_settlement_tax_dfe"/>
+        </record>
+        <record id="reason_not_settlement_tax_dfe_9" model="efatura.domain">
+            <field name="name">Não Sujeito Mercadorias Para Demonstração</field>
+            <field name="shortcut">9</field>
+            <field name="shortdesc">Mercadorias Transmitidas unicamente para demonstração</field>
+            <field name="ordering">9</field>
+            <field name="domain_type_id" ref="account_edi_efatura.reason_not_settlement_tax_dfe"/>
+        </record>
+        <record id="reason_not_settlement_tax_dfe_10" model="efatura.domain">
+            <field name="name">Não Sujeito  Mercadorias Enviadas à Consignação</field>
+            <field name="shortcut">10</field>
+            <field name="shortdesc">Mercadorias Enviadas à Consignação</field>
+            <field name="ordering">10</field>
+            <field name="domain_type_id" ref="account_edi_efatura.reason_not_settlement_tax_dfe"/>
+        </record>
+        <record id="reason_not_settlement_tax_dfe_11" model="efatura.domain">
+            <field name="name">Não Sujeito Art.º 26 n.º 3 CIVA a Contrario Sensu</field>
+            <field name="shortcut">11</field>
+            <field name="shortdesc">Operações efetuadas no território nacional por não residentes sem representante legal, quando o adquirente não seja sujeito passivo de IVA</field>
+            <field name="ordering">11</field>
+            <field name="domain_type_id" ref="account_edi_efatura.reason_not_settlement_tax_dfe"/>
+        </record>
+        <record id="reason_not_settlement_tax_dfe_12" model="efatura.domain">
+            <field name="name">Não Sujeito Autoconsumos e Op. Gratuitas</field>
+            <field name="shortcut">12</field>
+            <field name="shortdesc">Autoconsumos e operações gratuitas, que não tenham havido dedução total ou parcial do imposto - Outras: art.os: 3.º, n.º 3, e) e f); 4.º, n.º 2, al.b);</field>
+            <field name="ordering">12</field>
+            <field name="domain_type_id" ref="account_edi_efatura.reason_not_settlement_tax_dfe"/>
+        </record>
+        <record id="reason_not_settlement_tax_dfe_13" model="efatura.domain">
+            <field name="name">Não Sujeito P. Serviços Localiz. Fora do T. Nacional</field>
+            <field name="shortcut">13</field>
+            <field name="shortdesc">Prestação de serviços localizados fora do território nacional</field>
+            <field name="ordering">13</field>
+            <field name="domain_type_id" ref="account_edi_efatura.reason_not_settlement_tax_dfe"/>
+        </record>
+        <record id="reason_not_settlement_tax_dfe_14" model="efatura.domain">
+            <field name="name">IVA – Autoliquidação</field>
+            <field name="shortcut">14</field>
+            <field name="shortdesc">IVA – autoliquidação - nº 12 do art.º 32º do CIVA</field>
+            <field name="ordering">14</field>
+            <field name="domain_type_id" ref="account_edi_efatura.reason_not_settlement_tax_dfe"/>
+        </record>
+        <record id="reason_not_settlement_tax_dfe_15" model="efatura.domain">
+            <field name="name">IVA - Não Devido Nem Exigível</field>
+            <field name="shortcut">15</field>
+            <field name="shortdesc">Cessão a título oneroso ou gratuito de um estabelecimento comercial, ou de um património</field>
+            <field name="ordering">15</field>
+            <field name="domain_type_id" ref="account_edi_efatura.reason_not_settlement_tax_dfe"/>
+        </record>
+        <record id="reason_not_settlement_tax_dfe_16" model="efatura.domain">
+            <field name="name">IVA - Bens em Segunda Mão</field>
+            <field name="shortcut">16</field>
+            <field name="shortdesc">Regime da margem de lucro - Bens em segunda mão</field>
+            <field name="ordering">16</field>
+            <field name="domain_type_id" ref="account_edi_efatura.reason_not_settlement_tax_dfe"/>
+        </record>
+        <record id="reason_not_settlement_tax_dfe_17" model="efatura.domain">
+            <field name="name">IVA - Objetos de Arte de Coleção ou Antiguidades</field>
+            <field name="shortcut">17</field>
+            <field name="shortdesc">Regime da margem de lucro - Objetos de arte, de coleção ou antiguidades</field>
+            <field name="ordering">17</field>
+            <field name="domain_type_id" ref="account_edi_efatura.reason_not_settlement_tax_dfe"/>
+        </record>
+        <record id="reason_not_settlement_tax_dfe_18" model="efatura.domain">
+            <field name="name">IVA Exigível e Dedutível no Pagamento</field>
+            <field name="shortcut">18</field>
+            <field name="shortdesc">Exigibilidade de caixa - Empreitadas ao Estado</field>
+            <field name="ordering">18</field>
+            <field name="domain_type_id" ref="account_edi_efatura.reason_not_settlement_tax_dfe"/>
+        </record>
+        <record id="reason_not_settlement_tax_dfe_19" model="efatura.domain">
+            <field name="name">IVA Incluído - Não Confere Direito a Dedução</field>
+            <field name="shortcut">19</field>
+            <field name="shortdesc">Regime da margem de lucro - Agências operadoras turísticas</field>
+            <field name="ordering">19</field>
+            <field name="domain_type_id" ref="account_edi_efatura.reason_not_settlement_tax_dfe"/>
+        </record>
+        <record id="reason_not_settlement_tax_dfe_20" model="efatura.domain">
+            <field name="name">Tributo Especial Unificado</field>
+            <field name="shortcut">20</field>
+            <field name="shortdesc">IVA - não confere direito a dedução (REMPE)</field>
+            <field name="ordering">20</field>
+            <field name="domain_type_id" ref="account_edi_efatura.reason_not_settlement_tax_dfe"/>
+        </record>
+        <record id="reason_not_settlement_tax_dfe_21" model="efatura.domain">
+            <field name="name">Isento OE</field>
+            <field name="shortcut">21</field>
+            <field name="shortdesc">Isenções do Orçamento do Estado</field>
+            <field name="ordering">21</field>
+            <field name="domain_type_id" ref="account_edi_efatura.reason_not_settlement_tax_dfe"/>
+        </record>
+
+    </data>
+</odoo>

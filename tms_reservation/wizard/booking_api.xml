@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+        <record id="view_tms_booking_api_search_rooms_availability_wizard_form" model="ir.ui.view">
+            <field name="name">tms.booking.api.search.rooms.availability.wizard.form</field>
+            <field name="model">tms.booking.api.wizard</field>
+            <field name="arch" type="xml">
+                <form string="Search Rooms Availability">
+                    <group>
+                        <field name="property_id"/>
+                    </group>
+                    <group col="4">
+                        <field name="checkin"/>
+                        <field name="checkout" />
+                    </group>
+                    <footer>
+                        <button name="action_search_availability" string="Confirm" type="object" class="btn-primary"/>
+                        <button string="Cancel" class="btn-default" special="cancel" />
+                    </footer>
+                </form>
+            </field>
+        </record>
+
+		<record id="view_tms_booking_api_search_rooms_availability_wizard_action" model="ir.actions.act_window">
+			<field name="name">Search Rooms Availability</field>
+			<field name="res_model">tms.booking.api.wizard</field>
+			<field name="view_mode">form</field>
+			<field name="target">new</field>
+		</record>
+
+</odoo>

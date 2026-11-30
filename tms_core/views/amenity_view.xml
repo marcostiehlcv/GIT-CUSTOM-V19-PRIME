@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <data>
+
+		<!-- AMENITIES VIEWS -->
+        <record id="view_tms_amenity_tree" model="ir.ui.view">
+            <field name="name">tms.amenity.tree</field>
+            <field name="model">tms.amenity</field>
+            <field name="priority" eval="8" />
+            <field name="arch" type="xml">
+                <list string="Amenities">
+					<field name="image" widget="image"/>
+                    <field name="name" />
+                    <field name="code" />
+                    <field name="amenity_type" />
+                </list>
+            </field>
+        </record>
+		
+        <record id="view_tms_amenity_form" model="ir.ui.view">
+            <field name="name">tms.amenity.form</field>
+            <field name="model">tms.amenity</field>
+            <field name="priority" eval="8" />
+            <field name="arch" type="xml">
+                <form string="Amenity">
+                    <sheet>
+						<group col="4" colspan="4" name="general_detail">
+							<field name="name" />
+							<field name="code" />
+							<field name="amenity_type" />
+							<field name="image" widget="image"/>
+							<field name="image_url" />
+						</group>
+                    </sheet>
+                </form>
+            </field>
+        </record>
+		
+        <record id="view_tms_amenity_search" model="ir.ui.view">
+            <field name="name">tms.amenity.search</field>
+            <field name="model">tms.amenity</field>
+            <field name="priority" eval="8" />
+            <field name="arch" type="xml">
+                <search string="Amenities">
+					<field name="name" />
+                    <field name="code" />
+                    <field name="amenity_type" />
+                </search>
+            </field>
+        </record>
+
+        <record model="ir.actions.act_window" id="act_open_tms_amenity_view">
+            <field name="name">Amenities</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">tms.amenity</field>
+            <field name="view_mode">list,form</field>
+            <field name="search_view_id" ref="view_tms_amenity_search" />
+            <field name="domain">[]</field>
+            <field name="context">{}</field>
+			<field name="help" type="html">
+              <p class="o_view_nocontent_smiling_face">
+                Add a new led.
+              </p>
+            </field>
+        </record>
+        <record model="ir.actions.act_window.view" id="act_open_tms_amenity_view_form">
+            <field name="act_window_id" ref="act_open_tms_amenity_view" />
+            <field name="sequence" eval="20" />
+            <field name="view_mode">form</field>
+            <field name="view_id" ref="view_tms_amenity_form" />
+        </record>
+        <record model="ir.actions.act_window.view" id="act_open_tms_amenity_view_tree">
+            <field name="act_window_id" ref="act_open_tms_amenity_view" />
+            <field name="sequence" eval="10" />
+            <field name="view_mode">list</field>
+            <field name="view_id" ref="view_tms_amenity_tree" />
+        </record>
+
+    </data>
+</odoo>

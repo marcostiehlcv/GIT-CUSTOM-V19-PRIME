@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+	
+		<!-- FOLIO REPORT -->
+        <record id="action_report_tms_booking_folio" model="ir.actions.report">
+            <field name="name">Folio Report</field>
+            <field name="model">tms.booking.folio</field>
+            <field name="binding_model_id" eval="False"/>
+            <field name="report_type">qweb-pdf</field>
+            <field name="report_name">tms_reports.report_booking_folio</field>
+            <field name="report_file">tms_reports.report_booking_folio</field>
+            <field name="print_report_name">('Folio')</field>
+        </record>
+
+		<!-- BOOKING REPORT -->
+        <record id="action_report_tms_booking" model="ir.actions.report">
+            <field name="name">Booking Report</field>
+            <field name="model">tms.booking</field>
+            <field name="binding_model_id" eval="False"/>
+            <field name="report_type">qweb-pdf</field>
+            <field name="report_name">tms_reports.report_tms_booking</field>
+            <field name="report_file">tms_reports.report_tms_booking</field>
+            <field name="print_report_name">('Booking')</field>
+        </record>
+
+        		<!-- BOOKING REPORT -->
+        <record id="action_report_tms_booking" model="ir.actions.report">
+            <field name="name">Booking Report</field>
+            <field name="model">tms.booking</field>
+            <field name="binding_model_id" eval="False"/>
+            <field name="report_type">qweb-pdf</field>
+            <field name="report_name">tms_reports.report_tms_booking</field>
+            <field name="report_file">tms_reports.report_tms_booking</field>
+            <field name="print_report_name">('Booking')</field>
+        </record>
+
+    </data>
+</odoo>

@@ -1,0 +1,2047 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* primeerp_account_reports
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0-20260114\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-08-19 16:49+0000\n"
+"PO-Revision-Date: 2026-08-19 16:49+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_sale_order_custom_prime_document
+msgid "&amp;nbsp;<span>on</span>&amp;nbsp;"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model:ir.actions.report,print_report_name:primeerp_account_reports.action_report_prime_account_statement
+msgid "'Account Statement'"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model:ir.actions.report,print_report_name:primeerp_account_reports.action_report_prime_account_income_statement
+msgid "'Income Statement'"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model:ir.actions.report,print_report_name:primeerp_account_reports.action_report_prime_journal_statement
+msgid "'Journal Statement'"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model:ir.actions.report,print_report_name:primeerp_account_reports.action_report_prime_account_trial_balance
+msgid "'Trial Balance'"
+msgstr ""
+
+#. module: primeerp_account_reports
+#. odoo-python
+#: code:addons/primeerp_account_reports/report/balance_sheet_report_xlsx.py:0
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_balance_sheet
+msgid "(Valores expressos em escudos)"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.primeerp_report_invoice_document
+msgid "- Installment of"
+msgstr "- Parcela de"
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.primeerp_report_invoice_document
+msgid "1.00"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.primeerp_report_invoice_document
+msgid "11.05"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.primeerp_report_invoice_document
+msgid "20.00"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.primeerp_report_invoice_document
+msgid "2021-09-19"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.primeerp_report_invoice_document
+msgid "2024-01-01"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.primeerp_report_invoice_document
+msgid "27.00"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.primeerp_report_invoice_document
+msgid "3.00"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.primeerp_report_invoice_document
+msgid "30.00"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.primeerp_report_invoice_document
+msgid "31.05"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.primeerp_report_invoice_document
+msgid "4.05"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.primeerp_report_invoice_document
+msgid "9.00"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.primeerp_report_invoice_document
+msgid ""
+"<br/>\n"
+"\t\t\t\t\t\t\t\t\t\t<strong>Date:</strong>"
+msgstr "<br/> <strong>Data:</strong>"
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.primeerp_report_invoice_document
+msgid ""
+"<br/>\n"
+"\t\t\t\t\t\t\t\t\t\t<strong>Document Number:</strong>"
+msgstr "<br/> <strong>Nº Documento:</strong>"
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.primeerp_report_invoice_document
+msgid ""
+"<br/>\n"
+"\t\t\t\t\t\t\t\t\t\t<strong>Document Type:</strong>"
+msgstr "<br/> <strong>Tipo Documento:</strong>"
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_payment_custom_prime_document
+msgid ""
+"<br/>\n"
+"\t\t\t\t\t\t\t<strong>Date:</strong>"
+msgstr "<br/> <strong>Data:</strong>"
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_payment_custom_prime_document
+msgid ""
+"<br/>\n"
+"\t\t\t\t\t\t\t<strong>Document Number:</strong>"
+msgstr "<br/> <strong>Nº Documento:</strong>"
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_payment_custom_prime_document
+msgid ""
+"<br/>\n"
+"\t\t\t\t\t\t\t<strong>Document Type:</strong>"
+msgstr "<br/> <strong>Tipo Documento:</strong>"
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.primeerp_report_invoice_document
+msgid "<br/> on this account:"
+msgstr "<br/> nesta conta:"
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_sale_order_custom_prime_document
+msgid ""
+"<span groups=\"account.group_show_line_subtotals_tax_excluded\">Amount</span>\n"
+"\t\t\t\t\t\t\t\t<span groups=\"account.group_show_line_subtotals_tax_included\">Total Price</span>"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.primeerp_report_invoice_document
+msgid "<span> due on </span>"
+msgstr "<span> vence em </span>"
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.primeerp_report_invoice_document
+msgid ""
+"<span>1.00</span>\n"
+"\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span groups=\"uom.group_uom\">Units</span>"
+msgstr "<span>1.00</span> <span groups=\"uom.group_uom\">Unidades</span>"
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_payment_custom_prime_document
+msgid "<span>Amount Paid</span>"
+msgstr "<span>Montante Pago</span>"
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.primeerp_report_invoice_document
+msgid "<span>Amount</span>"
+msgstr "<span>Montante</span>"
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_payment_custom_prime_document
+msgid "<span>Balance</span>"
+msgstr "<span>Saldo</span>"
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_sale_order_custom_prime_document
+msgid "<span>Contact: </span>"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_payment_custom_prime_document
+msgid "<span>Currency: </span>"
+msgstr "<span>Moeda: </span>"
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.primeerp_report_invoice_document
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_payment_custom_prime_document
+msgid "<span>Description</span>"
+msgstr "<span>Descrição</span>"
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.primeerp_report_invoice_document
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_sale_order_custom_prime_document
+msgid "<span>Disc.%</span>"
+msgstr "<span>Desc.%</span>"
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_payment_custom_prime_document
+msgid "<span>Document</span>"
+msgstr "<span>Documento</span>"
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.primeerp_report_invoice_document
+msgid "<span>Due Date: </span>"
+msgstr "<span>Data Vencimento: </span>"
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_sale_order_custom_prime_document
+msgid "<span>Expiration: </span>"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.primeerp_report_invoice_document
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_payment_custom_prime_document
+msgid "<span>IUD: </span>"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_payment_custom_prime_document
+msgid "<span>Invoice Amount</span>"
+msgstr "<span>Montante da Fatura</span>"
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_sale_order_custom_prime_document
+msgid "<span>Order Date: </span>"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.primeerp_report_invoice_document
+msgid "<span>Origin Folio: </span>"
+msgstr "<span>Fólio Origem: </span>"
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_payment_custom_prime_document
+msgid "<span>Payment Date: </span>"
+msgstr "<span>Data Pagamento </span>"
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_sale_order_custom_prime_document
+msgid "<span>Payment Term: </span>"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_sale_order_custom_prime_document
+msgid "<span>Pro-Forma Invoice </span>"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.primeerp_report_invoice_document
+msgid "<span>Quantity</span>"
+msgstr "<span>Quantidade </span>"
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_sale_order_custom_prime_document
+msgid "<span>Quotation Date: </span>"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.primeerp_report_invoice_document
+msgid "<span>Taxes</span>"
+msgstr "<span>Impostos </span>"
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.primeerp_report_invoice_document
+msgid "<span>Unit Price</span>"
+msgstr "<span>Preço Unitário </span>"
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.primeerp_report_invoice_document
+msgid "<strong class=\"d-block mt-3\">Shipping Address</strong>"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_sale_order_custom_prime_document
+msgid "<strong class=\"mr16\">Subtotal</strong>"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_statement
+msgid "<strong>Accounts:</strong>"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.primeerp_report_invoice_document
+msgid "<strong>Amount</strong>"
+msgstr "<strong>Montante</strong>"
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_sale_order_custom_prime_document
+msgid "<strong>Comment:</strong>"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.primeerp_report_invoice_document
+msgid "<strong>Credit Note Date</strong>"
+msgstr "<strong>Data Nota de Crédito</strong>"
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_income_statement
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_statement
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_trial_balance
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_journal_statement
+msgid "<strong>Date from :</strong>"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_income_statement
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_statement
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_trial_balance
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_journal_statement
+msgid "<strong>Date to :</strong>"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.primeerp_report_invoice_document
+msgid "<strong>Date</strong>"
+msgstr "<strong>Data</strong>"
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.primeerp_report_invoice_document
+msgid "<strong>Incidence</strong>"
+msgstr "<strong>Incidência</strong>"
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.primeerp_report_invoice_document
+msgid "<strong>Invoice Date</strong>"
+msgstr "<strong>Data Fatura</strong>"
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.primeerp_report_invoice_document
+msgid "<strong>Invoice-Receipt Date</strong>"
+msgstr "<strong>Data Fatura-Recibo</strong>"
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_statement
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_journal_statement
+msgid "<strong>Journals:</strong>"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.primeerp_report_invoice_document
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_sale_order_custom_prime_document
+msgid "<strong>Payment:</strong>"
+msgstr "<strong>Pagamento:</strong>"
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_income_statement
+msgid ""
+"<strong>Resultado antes de depreciações, gastos de financiamento e "
+"impostos</strong>"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_income_statement
+msgid "<strong>Resultado antes de impostos</strong>"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_income_statement
+msgid "<strong>Resultado líquido do período</strong>"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_income_statement
+msgid ""
+"<strong>Resultado operacional (antes de gastos de financiamento e "
+"impostos)</strong>"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_income_statement
+msgid "<strong>Resultado operacional bruto</strong>"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.primeerp_report_invoice_document
+msgid "<strong>Return Note Date</strong>"
+msgstr "<strong>Data Nota de Devolução</strong>"
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.primeerp_report_invoice_document
+msgid "<strong>Sales-Receipt Date</strong>"
+msgstr "<strong>Data Talão de Venda</strong>"
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.primeerp_report_invoice_document
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_payment_custom_prime_document
+msgid "<strong>Serie:</strong>"
+msgstr "<strong>Série:</strong>"
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_statement
+msgid "<strong>Subaccounts:</strong>"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_sale_order_custom_prime_document
+msgid "<strong>Subtotal</strong>"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.primeerp_report_invoice_document
+msgid "<strong>Tax</strong>"
+msgstr "<strong>Imposto</strong>"
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_balance_sheet
+msgid "<strong>Total do ativo não corrente</strong>"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_sale_order_custom_prime_document
+msgid "<strong>Total</strong>"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_income_statement
+msgid "<strong>Valor acrescentado bruto</strong>"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.primeerp_report_invoice_document
+msgid "A note, whose content usually applies to the section or product above."
+msgstr "Uma nota cujo conteúdo se aplica à seção ou produto acima."
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.primeerp_report_invoice_document
+msgid "A section title"
+msgstr ""
+
+#. module: primeerp_account_reports
+#. odoo-python
+#: code:addons/primeerp_account_reports/report/balance_sheet_report_xlsx.py:0
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_balance_sheet
+msgid "ATIVO"
+msgstr ""
+
+#. module: primeerp_account_reports
+#. odoo-python
+#: code:addons/primeerp_account_reports/report/balance_sheet_report_xlsx.py:0
+msgid "ATIVO CORRENTE"
+msgstr ""
+
+#. module: primeerp_account_reports
+#. odoo-python
+#: code:addons/primeerp_account_reports/report/balance_sheet_report_xlsx.py:0
+msgid "ATIVO NÃO CORRENTE"
+msgstr ""
+
+#. module: primeerp_account_reports
+#. odoo-python
+#: code:addons/primeerp_account_reports/report/balance_sheet_report_xlsx.py:0
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_balance_sheet
+msgid "Accionistas! sócios"
+msgstr ""
+
+#. module: primeerp_account_reports
+#. odoo-python
+#: code:addons/primeerp_account_reports/report/balance_sheet_report_xlsx.py:0
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_balance_sheet
+msgid "Accionistas/sócios"
+msgstr ""
+
+#. module: primeerp_account_reports
+#. odoo-python
+#: code:addons/primeerp_account_reports/report/trial_balance_report_xlsx.py:0
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_trial_balance
+msgid "Account"
+msgstr ""
+
+#. module: primeerp_account_reports
+#. odoo-python
+#: code:addons/primeerp_account_reports/report/trial_balance_report_xlsx.py:0
+msgid "Account Number"
+msgstr ""
+
+#. module: primeerp_account_reports
+#. odoo-python
+#: code:addons/primeerp_account_reports/report/account_statement_report_xlsx.py:0
+#: code:addons/primeerp_account_reports/wizard/accounts_statement.py:0
+#: model:ir.actions.report,name:primeerp_account_reports.action_report_prime_account_statement
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_statement
+msgid "Account Statement"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model:ir.actions.act_window,name:primeerp_account_reports.action_account_statement_report_wizard
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.account_statement_report_form
+msgid "Account Statement Report"
+msgstr ""
+
+#. module: primeerp_account_reports
+#. odoo-python
+#: code:addons/primeerp_account_reports/report/account_statement_report_xlsx.py:0
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_account_statement_report__account_ids
+#: model:ir.model.fields.selection,name:primeerp_account_reports.selection__account_trial_balance_report__accounts_types__accounts
+msgid "Accounts"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model:ir.ui.menu,name:primeerp_account_reports.menu_account_account_statement_report_sub
+msgid "Accounts Statement"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model:ir.model,name:primeerp_account_reports.model_account_statement_report
+msgid "Accounts Statement Report"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_account_trial_balance_report__accounts_types
+msgid "Accounts Types"
+msgstr ""
+
+#. module: primeerp_account_reports
+#. odoo-python
+#: code:addons/primeerp_account_reports/report/balance_sheet_report_xlsx.py:0
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_balance_sheet
+msgid "Acções (quotas) próprias"
+msgstr ""
+
+#. module: primeerp_account_reports
+#. odoo-python
+#: code:addons/primeerp_account_reports/report/balance_sheet_report_xlsx.py:0
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_balance_sheet
+msgid "Adiantamentos a fornecedores"
+msgstr ""
+
+#. module: primeerp_account_reports
+#. odoo-python
+#: code:addons/primeerp_account_reports/report/balance_sheet_report_xlsx.py:0
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_balance_sheet
+msgid "Adiantamentos de clientes"
+msgstr ""
+
+#. module: primeerp_account_reports
+#. odoo-python
+#: code:addons/primeerp_account_reports/report/balance_sheet_report_xlsx.py:0
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_balance_sheet
+msgid "Ajustamentos em activos financeiros"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model:ir.model.fields.selection,name:primeerp_account_reports.selection__account_trial_balance_report__accounts_types__all
+msgid "All"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model:ir.model.fields.selection,name:primeerp_account_reports.selection__account_statement_report__target_move__all
+msgid "All Entries"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model:ir.model.fields.selection,name:primeerp_account_reports.selection__account_statement_report__target_move__posted
+msgid "All Posted Entries"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.primeerp_report_invoice_document
+msgid "Amount Due"
+msgstr "Valor em Dívida"
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_journal_statement
+msgid "Amount Tax"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_journal_statement
+msgid "Amount Untaxed"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_balance_sheet
+msgid "Ativo corrente"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_balance_sheet
+msgid "Ativo não corrente"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_balance_sheet
+msgid "Ativos biológicos"
+msgstr ""
+
+#. module: primeerp_account_reports
+#. odoo-python
+#: code:addons/primeerp_account_reports/report/balance_sheet_report_xlsx.py:0
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_balance_sheet
+msgid "Ativos financeiros detidos para negociação"
+msgstr ""
+
+#. module: primeerp_account_reports
+#. odoo-python
+#: code:addons/primeerp_account_reports/report/balance_sheet_report_xlsx.py:0
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_balance_sheet
+msgid "Ativos fixos tangíveis"
+msgstr ""
+
+#. module: primeerp_account_reports
+#. odoo-python
+#: code:addons/primeerp_account_reports/report/balance_sheet_report_xlsx.py:0
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_balance_sheet
+msgid "Ativos intangíveis"
+msgstr ""
+
+#. module: primeerp_account_reports
+#. odoo-python
+#: code:addons/primeerp_account_reports/report/balance_sheet_report_xlsx.py:0
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_balance_sheet
+msgid "Ativos não correntes detidos para venda"
+msgstr ""
+
+#. module: primeerp_account_reports
+#. odoo-python
+#: code:addons/primeerp_account_reports/report/balance_sheet_report_xlsx.py:0
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_balance_sheet
+msgid "Ativos por impostos diferidos"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_income_statement
+msgid "Aumentos/reduções de justo valor"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_payment_custom_prime_document
+msgid "Authorization Pending"
+msgstr "Autorização Pendente"
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.primeerp_report_invoice_document
+msgid "Bacon Burger"
+msgstr ""
+
+#. module: primeerp_account_reports
+#. odoo-python
+#: code:addons/primeerp_account_reports/report/account_statement_report_xlsx.py:0
+#: code:addons/primeerp_account_reports/report/trial_balance_report_xlsx.py:0
+#: code:addons/primeerp_account_reports/wizard/accounts_statement.py:0
+#: model:ir.model.fields.selection,name:primeerp_account_reports.selection__account_trial_balance_report__balance_type__balance
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_statement
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_trial_balance
+msgid "Balance"
+msgstr ""
+
+#. module: primeerp_account_reports
+#. odoo-python
+#: code:addons/primeerp_account_reports/report/balance_sheet_report_xlsx.py:0
+msgid "Balance Sheet"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model:ir.actions.act_window,name:primeerp_account_reports.action_account_balance_sheet_report_wizard
+#: model:ir.model,name:primeerp_account_reports.model_account_balance_sheet_report
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.account_balance_sheet_report_form
+msgid "Balance Sheet Report"
+msgstr ""
+
+#. module: primeerp_account_reports
+#. odoo-python
+#: code:addons/primeerp_account_reports/report/balance_sheet_report_xlsx.py:0
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_balance_sheet
+msgid "Balance Sheet on"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_account_trial_balance_report__balance_type
+msgid "Balance Type"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_res_company__payment_info
+msgid "Bank Payment Info"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.res_company_reports_form
+msgid "Bank Payment Info..."
+msgstr ""
+
+#. module: primeerp_account_reports
+#. odoo-python
+#: code:addons/primeerp_account_reports/report/balance_sheet_report_xlsx.py:0
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_balance_sheet
+msgid "CAPITAL PRÓPRIO E PASSIVO"
+msgstr ""
+
+#. module: primeerp_account_reports
+#. odoo-python
+#: code:addons/primeerp_account_reports/report/balance_sheet_report_xlsx.py:0
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_balance_sheet
+msgid "Caixa e depósitos bancários"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.primeerp_report_invoice_document
+msgid "Cancelled Credit Note"
+msgstr "Nota de crédito cancelada"
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.primeerp_report_invoice_document
+msgid "Cancelled Invoice"
+msgstr "Fatura Cancelada"
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.primeerp_report_invoice_document
+msgid "Cancelled Invoice-Receipt"
+msgstr "Fatura-Recibo Cancelada"
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.primeerp_report_invoice_document
+msgid "Cancelled Proforma Credit Note"
+msgstr "Nota de Crédito Pró-forma Cancelada"
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.primeerp_report_invoice_document
+msgid "Cancelled Proforma Invoice"
+msgstr "Fatura Pró-forma Cancelada"
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.primeerp_report_invoice_document
+msgid "Cancelled Sales-Slip"
+msgstr "Talão de Venda Cancelada"
+
+#. module: primeerp_account_reports
+#. odoo-python
+#: code:addons/primeerp_account_reports/report/balance_sheet_report_xlsx.py:0
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_balance_sheet
+msgid "Capital próprio"
+msgstr ""
+
+#. module: primeerp_account_reports
+#. odoo-python
+#: code:addons/primeerp_account_reports/report/balance_sheet_report_xlsx.py:0
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_balance_sheet
+msgid "Capital realizado"
+msgstr ""
+
+#. module: primeerp_account_reports
+#. odoo-python
+#: code:addons/primeerp_account_reports/report/balance_sheet_report_xlsx.py:0
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_balance_sheet
+msgid "Clientes"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_trial_balance
+msgid "Code"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model:ir.model,name:primeerp_account_reports.model_res_company
+msgid "Companies"
+msgstr "Empresas"
+
+#. module: primeerp_account_reports
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_account_statement_report__company_id
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_journal_statement_report__company_id
+msgid "Company"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model:ir.model,name:primeerp_account_reports.model_base_document_layout
+msgid "Company Document Layout"
+msgstr "Estrutura dos Documentos da Empresa"
+
+#. module: primeerp_account_reports
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_account_balance_sheet_report__create_uid
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_account_income_statement_report__create_uid
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_account_statement_report__create_uid
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_account_trial_balance_report__create_uid
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_journal_statement_report__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_account_balance_sheet_report__create_date
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_account_income_statement_report__create_date
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_account_statement_report__create_date
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_account_trial_balance_report__create_date
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_journal_statement_report__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: primeerp_account_reports
+#. odoo-python
+#: code:addons/primeerp_account_reports/report/account_statement_report_xlsx.py:0
+#: code:addons/primeerp_account_reports/report/trial_balance_report_xlsx.py:0
+#: code:addons/primeerp_account_reports/wizard/accounts_statement.py:0
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_statement
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_trial_balance
+msgid "Credit"
+msgstr ""
+
+#. module: primeerp_account_reports
+#. odoo-python
+#: code:addons/primeerp_account_reports/report/trial_balance_report_xlsx.py:0
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_trial_balance
+msgid "Credit Balance"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.primeerp_report_invoice_document
+msgid "Credit Note"
+msgstr "Nota de Crédito"
+
+#. module: primeerp_account_reports
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_base_document_layout__currency_id
+msgid "Currency"
+msgstr ""
+
+#. module: primeerp_account_reports
+#. odoo-python
+#: code:addons/primeerp_account_reports/report/account_statement_report_xlsx.py:0
+#: code:addons/primeerp_account_reports/wizard/accounts_statement.py:0
+msgid "Current Balance"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_income_statement
+msgid "Custo das mercadorias vendidas e das matérias consumidas"
+msgstr ""
+
+#. module: primeerp_account_reports
+#. odoo-python
+#: code:addons/primeerp_account_reports/report/account_statement_report_xlsx.py:0
+#: code:addons/primeerp_account_reports/wizard/accounts_statement.py:0
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_statement
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_journal_statement
+msgid "Date"
+msgstr ""
+
+#. module: primeerp_account_reports
+#. odoo-python
+#: code:addons/primeerp_account_reports/wizard/accounts_statement.py:0
+msgid "Date from:"
+msgstr ""
+
+#. module: primeerp_account_reports
+#. odoo-python
+#: code:addons/primeerp_account_reports/wizard/accounts_statement.py:0
+msgid "Date to:"
+msgstr ""
+
+#. module: primeerp_account_reports
+#. odoo-python
+#: code:addons/primeerp_account_reports/report/account_statement_report_xlsx.py:0
+#: code:addons/primeerp_account_reports/report/trial_balance_report_xlsx.py:0
+#: code:addons/primeerp_account_reports/wizard/accounts_statement.py:0
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_statement
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_trial_balance
+msgid "Debit"
+msgstr ""
+
+#. module: primeerp_account_reports
+#. odoo-python
+#: code:addons/primeerp_account_reports/report/trial_balance_report_xlsx.py:0
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_trial_balance
+msgid "Debit Balance"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model:ir.model.fields.selection,name:primeerp_account_reports.selection__account_trial_balance_report__balance_type__debit_credit
+msgid "Debit/Credit Balance"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_sale_order_custom_prime_document
+msgid "Description"
+msgstr ""
+
+#. module: primeerp_account_reports
+#. odoo-python
+#: code:addons/primeerp_account_reports/report/balance_sheet_report_xlsx.py:0
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_balance_sheet
+msgid "Diferimentos"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_account_balance_sheet_report__display_name
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_account_income_statement_report__display_name
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_account_invoice_report__display_name
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_account_move__display_name
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_account_move_line__display_name
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_account_payment__display_name
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_account_statement_report__display_name
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_account_trial_balance_report__display_name
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_base_document_layout__display_name
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_journal_statement_report__display_name
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_report_primeerp_account_reports_ac_statement_report_xlsx_xlsx__display_name
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_report_primeerp_account_reports_balance_sheet_report_xlsx_xlsx__display_name
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_report_primeerp_account_reports_inc_statement_report_xlsx_xlsx__display_name
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_report_primeerp_account_reports_trial_balance_report_xlsx_xlsx__display_name
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_res_company__display_name
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_sale_order__display_name
+msgid "Display Name"
+msgstr "Nome"
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.primeerp_report_invoice_document
+msgid "Draft Credit Note"
+msgstr "Rascunho de Nota de Crédito"
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.primeerp_report_invoice_document
+msgid "Draft Invoice"
+msgstr "Fatura em Rascunho"
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.primeerp_report_invoice_document
+msgid "Draft Invoice-Receipt"
+msgstr "Fatura-Recibo em Rascunho"
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.primeerp_report_invoice_document
+msgid "Draft Proforma Credit Note"
+msgstr "Nota de Crédito Pró-forma em Rascunho"
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.primeerp_report_invoice_document
+msgid "Draft Proforma Invoice"
+msgstr "Fatura Pró-forma em Rascunho"
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.primeerp_report_invoice_document
+msgid "Draft Sales-Slip"
+msgstr "Talão de Venda em Rascunho"
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_balance_sheet
+msgid "Edifícios e outras construções"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_invoice_header_primeerp
+msgid "Email"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_account_statement_report__end_account
+msgid "End Account"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_account_balance_sheet_report__end_date
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_account_income_statement_report__end_date
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_account_statement_report__date_to
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_account_trial_balance_report__end_date
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_journal_statement_report__date_to
+msgid "End Date"
+msgstr ""
+
+#. module: primeerp_account_reports
+#. odoo-python
+#: code:addons/primeerp_account_reports/report/account_statement_report_xlsx.py:0
+#: code:addons/primeerp_account_reports/report/income_statement_report_xlsx.py:0
+#: code:addons/primeerp_account_reports/report/trial_balance_report_xlsx.py:0
+msgid "End Date: "
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_balance_sheet
+msgid "Equipamento administrativo"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_balance_sheet
+msgid "Equipamento básico"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_balance_sheet
+msgid "Equipamento de transporte"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_balance_sheet
+msgid "Equipamentos biológicos"
+msgstr ""
+
+#. module: primeerp_account_reports
+#. odoo-python
+#: code:addons/primeerp_account_reports/report/balance_sheet_report_xlsx.py:0
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_balance_sheet
+msgid "Estado e outros entes públicos"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_account_bank_statement_line__euros_currency_id
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_account_move__euros_currency_id
+msgid "Euros Currency"
+msgstr ""
+
+#. module: primeerp_account_reports
+#. odoo-python
+#: code:addons/primeerp_account_reports/report/balance_sheet_report_xlsx.py:0
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_balance_sheet
+msgid "Excedentes de revalorização"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model:ir.model.fields.selection,name:primeerp_account_reports.selection__account_statement_report__opening_movements__exclude
+#: model:ir.model.fields.selection,name:primeerp_account_reports.selection__account_trial_balance_report__opening_movements__exclude
+msgid "Exclude opening movements"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_account_balance_sheet_report__file
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_account_income_statement_report__file
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_account_statement_report__file
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_account_trial_balance_report__file
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_journal_statement_report__file
+msgid "File"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_account_balance_sheet_report__file_type
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_account_income_statement_report__file_type
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_account_statement_report__file_type
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_account_trial_balance_report__file_type
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_journal_statement_report__file_type
+msgid "File Type"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model:ir.ui.menu,name:primeerp_account_reports.menu_account_financial_statements_sub
+msgid "Financial Statements"
+msgstr ""
+
+#. module: primeerp_account_reports
+#. odoo-python
+#: code:addons/primeerp_account_reports/report/balance_sheet_report_xlsx.py:0
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_balance_sheet
+msgid "Financiamentos obtidos"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model:ir.model.fields,help:primeerp_account_reports.field_base_document_layout__nif
+msgid "Fiscal Identification Number"
+msgstr ""
+
+#. module: primeerp_account_reports
+#. odoo-python
+#: code:addons/primeerp_account_reports/report/balance_sheet_report_xlsx.py:0
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_balance_sheet
+msgid "Fornecedores"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_income_statement
+msgid "Fornecimentos e serviços externos"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_income_statement
+msgid ""
+"Ganhos/perdas imputados de subsidiárias, associadas e empreendimentos "
+"conjuntos"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_income_statement
+msgid "Gastos com o pessoal"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_income_statement
+msgid "Gastos/reversões de depreciação e de amortização"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.primeerp_report_invoice_document
+msgid "Group 1"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_statement
+msgid "Header Content Goes Here"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.primeerp_report_invoice_document
+msgid "ICE:"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_account_balance_sheet_report__id
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_account_income_statement_report__id
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_account_invoice_report__id
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_account_move__id
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_account_move_line__id
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_account_payment__id
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_account_statement_report__id
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_account_trial_balance_report__id
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_base_document_layout__id
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_journal_statement_report__id
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_report_primeerp_account_reports_ac_statement_report_xlsx_xlsx__id
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_report_primeerp_account_reports_balance_sheet_report_xlsx_xlsx__id
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_report_primeerp_account_reports_inc_statement_report_xlsx_xlsx__id
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_report_primeerp_account_reports_trial_balance_report_xlsx_xlsx__id
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_res_company__id
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_sale_order__id
+msgid "ID"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.primeerp_report_invoice_document
+msgid "INV/2023/00001"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.primeerp_report_invoice_document
+msgid "INV/2023/0001"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_payment_custom_prime_document
+msgid "ISSUED IN CONTINGENCY OFF"
+msgstr "EMITIDO EM MODO DE CONTINGÊNCIA OFF"
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_payment_custom_prime_document
+msgid "ISSUED IN OFFLINE CONTINGENCY"
+msgstr "EMITIDO EM MODO DE CONTINGÊNCIA OFFLINE"
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_payment_custom_prime_document
+msgid "IUC ____/________"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_income_statement
+msgid "Imparidade de dívidas a receber (perdas/reversões)"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_income_statement
+msgid "Imparidade de inventários (perdas/reversões)"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_income_statement
+msgid ""
+"Imparidade de investimentos depreciáveis/amortizáveis (perdas/reversões)"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_income_statement
+msgid ""
+"Imparidade de investimentos não depreciáveis/amortizáveis (perdas/reversões)"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_income_statement
+msgid "Imposto sobre o rendimento do período"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model:ir.model.fields.selection,name:primeerp_account_reports.selection__account_statement_report__opening_movements__include
+#: model:ir.model.fields.selection,name:primeerp_account_reports.selection__account_trial_balance_report__opening_movements__include
+msgid "Include opening movements"
+msgstr ""
+
+#. module: primeerp_account_reports
+#. odoo-python
+#: code:addons/primeerp_account_reports/report/income_statement_report_xlsx.py:0
+#: model:ir.actions.report,name:primeerp_account_reports.action_report_prime_account_income_statement
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_income_statement
+msgid "Income Statement"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model:ir.actions.act_window,name:primeerp_account_reports.action_account_income_statement_report_wizard
+#: model:ir.model,name:primeerp_account_reports.model_account_income_statement_report
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.account_income_statement_report_form
+msgid "Income Statement Report"
+msgstr ""
+
+#. module: primeerp_account_reports
+#. odoo-python
+#: code:addons/primeerp_account_reports/report/balance_sheet_report_xlsx.py:0
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_balance_sheet
+msgid "Interesses minoritários"
+msgstr ""
+
+#. module: primeerp_account_reports
+#. odoo-python
+#: code:addons/primeerp_account_reports/report/balance_sheet_report_xlsx.py:0
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_balance_sheet
+msgid "Inventários"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.primeerp_report_invoice_document
+msgid "Invoice"
+msgstr "Fatura"
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.primeerp_report_invoice_document
+msgid "Invoice-Receipt"
+msgstr "Fatura-Recibo"
+
+#. module: primeerp_account_reports
+#: model:ir.model,name:primeerp_account_reports.model_account_invoice_report
+msgid "Invoices Statistics"
+msgstr "Estatísticas de Faturas"
+
+#. module: primeerp_account_reports
+#. odoo-python
+#: code:addons/primeerp_account_reports/report/account_statement_report_xlsx.py:0
+msgid "Jounals"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_account_move_line__journal_code
+msgid "Journal Code"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model:ir.model,name:primeerp_account_reports.model_account_move
+msgid "Journal Entry"
+msgstr "Lançamento de Diário"
+
+#. module: primeerp_account_reports
+#: model:ir.model,name:primeerp_account_reports.model_account_move_line
+msgid "Journal Item"
+msgstr "Item do Diário"
+
+#. module: primeerp_account_reports
+#: model:ir.actions.report,name:primeerp_account_reports.action_report_prime_journal_statement
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_journal_statement
+msgid "Journal Statement"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model:ir.actions.act_window,name:primeerp_account_reports.action_journal_statement_report_wizard
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.journal_statement_report_form
+msgid "Journal Statement Report"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_account_statement_report__journal_ids
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_journal_statement_report__journal_ids
+msgid "Journals"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model:ir.ui.menu,name:primeerp_account_reports.menu_account_journal_statement_report_sub
+msgid "Journals Statement"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model:ir.model,name:primeerp_account_reports.model_journal_statement_report
+msgid "Journals Statement Report"
+msgstr ""
+
+#. module: primeerp_account_reports
+#. odoo-python
+#: code:addons/primeerp_account_reports/wizard/accounts_statement.py:0
+msgid "Journals:"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_income_statement
+msgid "Juros e gastos similares suportados"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_income_statement
+msgid "Juros e rendimentos similares obtidos"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_account_balance_sheet_report__write_uid
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_account_income_statement_report__write_uid
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_account_statement_report__write_uid
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_account_trial_balance_report__write_uid
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_journal_statement_report__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_account_balance_sheet_report__write_date
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_account_income_statement_report__write_date
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_account_statement_report__write_date
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_account_trial_balance_report__write_date
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_journal_statement_report__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_invoice_header_primeerp
+msgid "Logo"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_balance_sheet
+msgid "Matérias-primas, subsidiárias e de consumo"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_balance_sheet
+msgid "Mercadorias"
+msgstr ""
+
+#. module: primeerp_account_reports
+#. odoo-python
+#: code:addons/primeerp_account_reports/report/account_statement_report_xlsx.py:0
+#: code:addons/primeerp_account_reports/wizard/accounts_statement.py:0
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_statement
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_journal_statement
+msgid "Move"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_base_document_layout__nif
+msgid "NIF"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_account_balance_sheet_report__name
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_account_income_statement_report__name
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_account_statement_report__name
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_account_trial_balance_report__name
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_journal_statement_report__name
+msgid "Name"
+msgstr ""
+
+#. module: primeerp_account_reports
+#. odoo-python
+#: code:addons/primeerp_account_reports/report/balance_sheet_report_xlsx.py:0
+#: code:addons/primeerp_account_reports/report/income_statement_report_xlsx.py:0
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_balance_sheet
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_income_statement
+msgid "Notes"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_account_statement_report__opening_movements
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_account_trial_balance_report__opening_movements
+msgid "Opening Movements"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_sale_order_custom_prime_document
+msgid "Order"
+msgstr ""
+
+#. module: primeerp_account_reports
+#. odoo-python
+#: code:addons/primeerp_account_reports/report/balance_sheet_report_xlsx.py:0
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_balance_sheet
+msgid "Outras contas a pagar"
+msgstr ""
+
+#. module: primeerp_account_reports
+#. odoo-python
+#: code:addons/primeerp_account_reports/report/balance_sheet_report_xlsx.py:0
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_balance_sheet
+msgid "Outras contas a receber"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_balance_sheet
+msgid "Outras propriedades de investimento"
+msgstr ""
+
+#. module: primeerp_account_reports
+#. odoo-python
+#: code:addons/primeerp_account_reports/report/balance_sheet_report_xlsx.py:0
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_balance_sheet
+msgid "Outras reservas"
+msgstr ""
+
+#. module: primeerp_account_reports
+#. odoo-python
+#: code:addons/primeerp_account_reports/report/balance_sheet_report_xlsx.py:0
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_balance_sheet
+msgid "Outras variações no capital próprio"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_balance_sheet
+msgid "Outros activos fixos tangíveis"
+msgstr ""
+
+#. module: primeerp_account_reports
+#. odoo-python
+#: code:addons/primeerp_account_reports/report/balance_sheet_report_xlsx.py:0
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_balance_sheet
+msgid "Outros ativos financeiros"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_balance_sheet
+msgid "Outros ativos intangíveis"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_income_statement
+msgid "Outros gastos e perdas"
+msgstr ""
+
+#. module: primeerp_account_reports
+#. odoo-python
+#: code:addons/primeerp_account_reports/report/balance_sheet_report_xlsx.py:0
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_balance_sheet
+msgid "Outros passivos financeiros"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_balance_sheet
+msgid "Outros produtos de consumo"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_income_statement
+msgid "Outros rendimentos e ganhos"
+msgstr ""
+
+#. module: primeerp_account_reports
+#. odoo-python
+#: code:addons/primeerp_account_reports/report/balance_sheet_report_xlsx.py:0
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_balance_sheet
+msgid "PASSIVO"
+msgstr ""
+
+#. module: primeerp_account_reports
+#. odoo-python
+#: code:addons/primeerp_account_reports/report/balance_sheet_report_xlsx.py:0
+msgid "PASSIVO CORRENTE"
+msgstr ""
+
+#. module: primeerp_account_reports
+#. odoo-python
+#: code:addons/primeerp_account_reports/report/balance_sheet_report_xlsx.py:0
+msgid "PASSIVO NÃO CORRENTE"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.primeerp_report_invoice_document
+msgid "PAY IN A FLASH!"
+msgstr "Pague em um instante!"
+
+#. module: primeerp_account_reports
+#: model:ir.model.fields.selection,name:primeerp_account_reports.selection__account_balance_sheet_report__file_type__pdf
+#: model:ir.model.fields.selection,name:primeerp_account_reports.selection__account_income_statement_report__file_type__pdf
+#: model:ir.model.fields.selection,name:primeerp_account_reports.selection__account_statement_report__file_type__pdf
+#: model:ir.model.fields.selection,name:primeerp_account_reports.selection__account_trial_balance_report__file_type__pdf
+#: model:ir.model.fields.selection,name:primeerp_account_reports.selection__journal_statement_report__file_type__pdf
+msgid "PDF"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.primeerp_report_invoice_document
+msgid "Paid on"
+msgstr "Pago em"
+
+#. module: primeerp_account_reports
+#. odoo-python
+#: code:addons/primeerp_account_reports/report/balance_sheet_report_xlsx.py:0
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_balance_sheet
+msgid "Participações financeiras - método da equivalência patrimonial"
+msgstr ""
+
+#. module: primeerp_account_reports
+#. odoo-python
+#: code:addons/primeerp_account_reports/report/balance_sheet_report_xlsx.py:0
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_balance_sheet
+msgid "Participações financeiras — outros métodos"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_account_statement_report__partner_id
+msgid "Partner"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_balance_sheet
+msgid "Passivo corrente"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_balance_sheet
+msgid "Passivo não corrente"
+msgstr ""
+
+#. module: primeerp_account_reports
+#. odoo-python
+#: code:addons/primeerp_account_reports/report/balance_sheet_report_xlsx.py:0
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_balance_sheet
+msgid "Passivos financeiros detidos para negociação"
+msgstr ""
+
+#. module: primeerp_account_reports
+#. odoo-python
+#: code:addons/primeerp_account_reports/report/balance_sheet_report_xlsx.py:0
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_balance_sheet
+msgid "Passivos por impostos diferidos"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.primeerp_report_invoice_document
+msgid "Payment Communication:"
+msgstr "Comunicação de pagamento:"
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.res_company_reports_form
+msgid "Payment Information"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_payment_custom_prime_document
+msgid "Payment made through"
+msgstr "Pagamento efetuado através de"
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.primeerp_report_invoice_document
+msgid "Payment within 30 calendar day"
+msgstr "Pagamento dentro de 30 dias corridos"
+
+#. module: primeerp_account_reports
+#: model:ir.model,name:primeerp_account_reports.model_account_payment
+msgid "Payments"
+msgstr "Pagamentos"
+
+#. module: primeerp_account_reports
+#. odoo-python
+#: code:addons/primeerp_account_reports/report/balance_sheet_report_xlsx.py:0
+#: code:addons/primeerp_account_reports/report/income_statement_report_xlsx.py:0
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_balance_sheet
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_income_statement
+msgid "Period N"
+msgstr ""
+
+#. module: primeerp_account_reports
+#. odoo-python
+#: code:addons/primeerp_account_reports/report/balance_sheet_report_xlsx.py:0
+#: code:addons/primeerp_account_reports/report/income_statement_report_xlsx.py:0
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_balance_sheet
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_income_statement
+msgid "Period N-1"
+msgstr ""
+
+#. module: primeerp_account_reports
+#. odoo-python
+#: code:addons/primeerp_account_reports/report/balance_sheet_report_xlsx.py:0
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_balance_sheet
+msgid "Prestações suplementares e outros instrumentos de capital próprio"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.account_balance_sheet_report_form
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.account_income_statement_report_form
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.account_statement_report_form
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.account_trial_balance_report_form
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.journal_statement_report_form
+msgid "Print Report"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_invoice_footer_primeerp
+msgid "Processed by software Prime ERP © Prime Consulting, SA by:"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_account_invoice_report__second_level_category_id
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_account_move_line__second_level_category_id
+msgid "Product Class"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_balance_sheet
+msgid "Produtos acabados e intermédios"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_balance_sheet
+msgid "Produtos e trabalhos em curso"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.primeerp_report_invoice_document
+msgid "Proforma Credit Note"
+msgstr "Nota de Crédito Pró-forma"
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.primeerp_report_invoice_document
+msgid "Proforma Invoice"
+msgstr "Fatura Pró-forma"
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.primeerp_report_invoice_document
+msgid "Proforma Vendor Bill"
+msgstr "Fatura Pró-forma de Fornecedor"
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.primeerp_report_invoice_document
+msgid "Proforma Vendor Credit Note"
+msgstr "Nota de Crédito Pró-forma de Fornecedor"
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_balance_sheet
+msgid "Programas de computador"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_balance_sheet
+msgid "Projetos de desenvolvimento"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_balance_sheet
+msgid "Propriedade industrial"
+msgstr ""
+
+#. module: primeerp_account_reports
+#. odoo-python
+#: code:addons/primeerp_account_reports/report/balance_sheet_report_xlsx.py:0
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_balance_sheet
+msgid "Propriedades de investimento"
+msgstr ""
+
+#. module: primeerp_account_reports
+#. odoo-python
+#: code:addons/primeerp_account_reports/report/balance_sheet_report_xlsx.py:0
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_balance_sheet
+msgid "Provisões"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_income_statement
+msgid "Provisões (aumentos/reduções)"
+msgstr ""
+
+#. module: primeerp_account_reports
+#. odoo-python
+#: code:addons/primeerp_account_reports/report/balance_sheet_report_xlsx.py:0
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_balance_sheet
+msgid "Prémios de emissão"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_sale_order_custom_prime_document
+msgid "Quantity"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_sale_order_custom_prime_document
+msgid "Quotation"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_payment_custom_prime_document
+msgid "Receipt"
+msgstr "Recibo"
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_payment_custom_prime_document
+msgid ""
+"Receipt of payment of the following documents(s), in the total amount of"
+msgstr "Comprovativo do pagamento dos seguintes documentos, no valor total de"
+
+#. module: primeerp_account_reports
+#. odoo-python
+#: code:addons/primeerp_account_reports/report/balance_sheet_report_xlsx.py:0
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_balance_sheet
+msgid "Reservas legais"
+msgstr ""
+
+#. module: primeerp_account_reports
+#. odoo-python
+#: code:addons/primeerp_account_reports/report/balance_sheet_report_xlsx.py:0
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_balance_sheet
+msgid "Responsabilidades por benefícios pós—emprego"
+msgstr ""
+
+#. module: primeerp_account_reports
+#. odoo-python
+#: code:addons/primeerp_account_reports/report/balance_sheet_report_xlsx.py:0
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_balance_sheet
+msgid "Resultado líquido do período"
+msgstr ""
+
+#. module: primeerp_account_reports
+#. odoo-python
+#: code:addons/primeerp_account_reports/report/balance_sheet_report_xlsx.py:0
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_balance_sheet
+msgid "Resultados transitados"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.primeerp_report_invoice_document
+msgid "Return Note"
+msgstr "Nota de Devolução"
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.primeerp_report_invoice_document
+msgid "Reversed on"
+msgstr "Revertido em"
+
+#. module: primeerp_account_reports
+#. odoo-python
+#: code:addons/primeerp_account_reports/report/balance_sheet_report_xlsx.py:0
+#: code:addons/primeerp_account_reports/report/income_statement_report_xlsx.py:0
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_balance_sheet
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_income_statement
+msgid "Rubric"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model:ir.model,name:primeerp_account_reports.model_sale_order
+msgid "Sales Order"
+msgstr "Ordem de Vendas"
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.primeerp_report_invoice_document
+msgid "Sales-Slip"
+msgstr "Talão de Venda"
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.primeerp_report_invoice_document
+msgid "Scan the QR code<br/>or click to pay online"
+msgstr "Digitalize o código QR<br/> ou clique para pagar on-line"
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.primeerp_report_invoice_document
+msgid "Scan this QR Code with<br/>your banking application"
+msgstr "Leia este código QR com <br/>seu aplicativo bancário"
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.primeerp_report_invoice_document
+msgid "Self Billing"
+msgstr "Autofaturação"
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.primeerp_report_invoice_document
+msgid "Self Billing Credit Note"
+msgstr "Nota de Crédito Autofaturada"
+
+#. module: primeerp_account_reports
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_base_document_layout__share_capital
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_invoice_header_primeerp
+msgid "Share Capital"
+msgstr "Capital Social"
+
+#. module: primeerp_account_reports
+#: model:ir.model.fields,help:primeerp_account_reports.field_account_move_line__journal_code
+msgid ""
+"Shorter name used for display. The journal entries of this journal will also"
+" be named using this prefix by default."
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_account_statement_report__own_page
+msgid "Skip Page"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_account_statement_report__start_account
+msgid "Start Account"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_account_balance_sheet_report__start_date
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_account_income_statement_report__start_date
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_account_statement_report__date_from
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_account_trial_balance_report__start_date
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_journal_statement_report__date_from
+msgid "Start Date"
+msgstr ""
+
+#. module: primeerp_account_reports
+#. odoo-python
+#: code:addons/primeerp_account_reports/report/account_statement_report_xlsx.py:0
+#: code:addons/primeerp_account_reports/report/income_statement_report_xlsx.py:0
+#: code:addons/primeerp_account_reports/report/trial_balance_report_xlsx.py:0
+msgid "Start Date: "
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_base_document_layout__street
+msgid "Street"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model:ir.model.fields.selection,name:primeerp_account_reports.selection__account_trial_balance_report__accounts_types__subaccounts
+msgid "Subaccounts"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_balance_sheet
+msgid "Subprodutos, desperdícios, resíduos e refugos"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_income_statement
+msgid "Subsídios à exploração"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_account_statement_report__target_move
+msgid "Target Moves"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.primeerp_report_invoice_document
+msgid "Tax 15%"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.primeerp_report_invoice_document
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_invoice_header_primeerp
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_payment_custom_prime_document
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_sale_order_custom_prime_document
+msgid "Tax ID"
+msgstr "NIF"
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_sale_order_custom_prime_document
+msgid "Taxes"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_invoice_header_primeerp
+msgid "Tel"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_balance_sheet
+msgid "Terrenos e recursos naturais"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.primeerp_report_invoice_document
+msgid "Thirty one dollar and Five cents"
+msgstr ""
+
+#. module: primeerp_account_reports
+#. odoo-python
+#: code:addons/primeerp_account_reports/report/trial_balance_report_xlsx.py:0
+#: code:addons/primeerp_account_reports/wizard/journals_statements.py:0
+#: code:addons/primeerp_account_reports/wizard/trial_balance_report.py:0
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_journal_statement
+msgid "Total"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_payment_custom_prime_document
+msgid "Total ("
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.account_move_reports_form
+msgid "Total (€)"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_account_bank_statement_line__amount_total_euros
+#: model:ir.model.fields,field_description:primeerp_account_reports.field_account_move__amount_total_euros
+msgid "Total Euros"
+msgstr ""
+
+#. module: primeerp_account_reports
+#. odoo-python
+#: code:addons/primeerp_account_reports/report/account_statement_report_xlsx.py:0
+#: code:addons/primeerp_account_reports/wizard/accounts_statement.py:0
+msgid "Total Subaccount"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.primeerp_report_invoice_document
+msgid "Total amount in words: <br/>"
+msgstr "Valor total por extenso: <br/>"
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_balance_sheet
+msgid "Total do ativo"
+msgstr ""
+
+#. module: primeerp_account_reports
+#. odoo-python
+#: code:addons/primeerp_account_reports/report/balance_sheet_report_xlsx.py:0
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_balance_sheet
+msgid "Total do ativo corrente"
+msgstr ""
+
+#. module: primeerp_account_reports
+#. odoo-python
+#: code:addons/primeerp_account_reports/report/balance_sheet_report_xlsx.py:0
+msgid "Total do ativo não corrente"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_balance_sheet
+msgid "Total do capital próprio"
+msgstr ""
+
+#. module: primeerp_account_reports
+#. odoo-python
+#: code:addons/primeerp_account_reports/report/balance_sheet_report_xlsx.py:0
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_balance_sheet
+msgid "Total do capital próprio (antes de interesses minoritários)"
+msgstr ""
+
+#. module: primeerp_account_reports
+#. odoo-python
+#: code:addons/primeerp_account_reports/report/balance_sheet_report_xlsx.py:0
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_balance_sheet
+msgid "Total do capital próprio e do passivo"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_balance_sheet
+msgid "Total do passivo"
+msgstr ""
+
+#. module: primeerp_account_reports
+#. odoo-python
+#: code:addons/primeerp_account_reports/report/balance_sheet_report_xlsx.py:0
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_balance_sheet
+msgid "Total do passivo corrente"
+msgstr ""
+
+#. module: primeerp_account_reports
+#. odoo-python
+#: code:addons/primeerp_account_reports/report/balance_sheet_report_xlsx.py:0
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_balance_sheet
+msgid "Total do passivo não corrente"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_income_statement
+msgid "Trabalhos para a própria entidade"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_balance_sheet
+msgid "Trespasse (goodwill)"
+msgstr ""
+
+#. module: primeerp_account_reports
+#. odoo-python
+#: code:addons/primeerp_account_reports/report/income_statement_report_xlsx.py:0
+#: code:addons/primeerp_account_reports/report/trial_balance_report_xlsx.py:0
+#: model:ir.actions.report,name:primeerp_account_reports.action_report_prime_account_trial_balance
+#: model:ir.ui.menu,name:primeerp_account_reports.menu_account_trial_balance_report_sub
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_trial_balance
+msgid "Trial Balance"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model:ir.actions.act_window,name:primeerp_account_reports.action_account_trial_balance_report_wizard
+#: model:ir.model,name:primeerp_account_reports.model_account_trial_balance_report
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.account_trial_balance_report_form
+msgid "Trial Balance Report"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.primeerp_report_invoice_document
+msgid "Unit"
+msgstr "Unidade"
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_sale_order_custom_prime_document
+msgid "Unit Price"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_sale_order_custom_prime_document
+msgid "UoM"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_income_statement
+msgid "Variação nos inventários da produção"
+msgstr ""
+
+#. module: primeerp_account_reports
+#. odoo-python
+#: code:addons/primeerp_account_reports/report/income_statement_report_xlsx.py:0
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.report_prime_account_income_statement
+msgid "Vendas e Prestação de serviços"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.primeerp_report_invoice_document
+msgid "Vendor Credit Note"
+msgstr "Nota de Crédito de Fornecedor"
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.primeerp_report_invoice_document
+msgid "due if paid before"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model:ir.model,name:primeerp_account_reports.model_report_primeerp_account_reports_ac_statement_report_xlsx_xlsx
+msgid "report.primeerp_account_reports.ac_statement_report_xlsx.xlsx"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model:ir.model,name:primeerp_account_reports.model_report_primeerp_account_reports_balance_sheet_report_xlsx_xlsx
+msgid "report.primeerp_account_reports.balance_sheet_report_xlsx.xlsx"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model:ir.model,name:primeerp_account_reports.model_report_primeerp_account_reports_inc_statement_report_xlsx_xlsx
+msgid "report.primeerp_account_reports.inc_statement_report_xlsx.xlsx"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model:ir.model,name:primeerp_account_reports.model_report_primeerp_account_reports_trial_balance_report_xlsx_xlsx
+msgid "report.primeerp_account_reports.trial_balance_report_xlsx.xlsx"
+msgstr ""
+
+#. module: primeerp_account_reports
+#: model_terms:ir.ui.view,arch_db:primeerp_account_reports.primeerp_report_invoice_document
+msgid "units"
+msgstr "unidades"
+
+#. module: primeerp_account_reports
+#: model:ir.model.fields.selection,name:primeerp_account_reports.selection__account_balance_sheet_report__file_type__xlsx
+#: model:ir.model.fields.selection,name:primeerp_account_reports.selection__account_income_statement_report__file_type__xlsx
+#: model:ir.model.fields.selection,name:primeerp_account_reports.selection__account_statement_report__file_type__xlsx
+#: model:ir.model.fields.selection,name:primeerp_account_reports.selection__account_trial_balance_report__file_type__xlsx
+#: model:ir.model.fields.selection,name:primeerp_account_reports.selection__journal_statement_report__file_type__xlsx
+msgid "xlsx"
+msgstr ""

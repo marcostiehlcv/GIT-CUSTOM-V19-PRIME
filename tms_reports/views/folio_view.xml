@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+	<data>
+
+		<record id="view_tms_booking_folio_reports_form" model="ir.ui.view">
+            <field name="name">tms.booking.folio.reports.form</field>
+            <field name="model">tms.booking.folio</field>
+            <field name="inherit_id" ref="tms_reservation.view_booking_folio_form"/>
+            <field name="arch" type="xml">
+                <xpath expr="//button[@name='action_confirm']" position="after">
+					<button name="action_print" type="object" string="Print Folio" class="oe_highlight"/>
+                    <button name="action_folio_send" string="Send by Email" type="object"  invisible="id == False or state != 'draft'" class="btn-primary"/>
+                </xpath>			
+			</field>
+        </record>
+
+	</data>
+</odoo>

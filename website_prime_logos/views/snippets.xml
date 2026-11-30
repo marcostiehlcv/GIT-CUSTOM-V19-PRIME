@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="s_prime_logos" name="Carrossel de Logos">
+        <section class="s_prime_logos spl-cards o_cc o_cc1 pt64 pb64" data-snippet="s_prime_logos" data-name="Carrossel de Logos" data-speed="36">
+            <div class="container">
+                <div class="spl-head">
+                    <p class="spl-eyebrow">CLIENTES QUE JÁ ADERIRAM</p>
+                </div>
+            </div>
+            <div class="spl-rows">
+            <div class="spl-viewport">
+                <div class="row spl-track">
+                    <div class="col spl-item">
+                        <img class="img img-fluid spl-logo" src="/website_prime_logos/static/src/img/logo-placeholder.svg" alt="Cliente 1" loading="lazy"/>
+                    </div>
+                    <div class="col spl-item">
+                        <img class="img img-fluid spl-logo" src="/website_prime_logos/static/src/img/logo-placeholder.svg" alt="Cliente 2" loading="lazy"/>
+                    </div>
+                    <div class="col spl-item">
+                        <img class="img img-fluid spl-logo" src="/website_prime_logos/static/src/img/logo-placeholder.svg" alt="Cliente 3" loading="lazy"/>
+                    </div>
+                    <div class="col spl-item">
+                        <img class="img img-fluid spl-logo" src="/website_prime_logos/static/src/img/logo-placeholder.svg" alt="Cliente 4" loading="lazy"/>
+                    </div>
+                    <div class="col spl-item">
+                        <img class="img img-fluid spl-logo" src="/website_prime_logos/static/src/img/logo-placeholder.svg" alt="Cliente 5" loading="lazy"/>
+                    </div>
+                    <div class="col spl-item">
+                        <img class="img img-fluid spl-logo" src="/website_prime_logos/static/src/img/logo-placeholder.svg" alt="Cliente 6" loading="lazy"/>
+                    </div>
+                </div>
+            </div>
+            <div class="spl-viewport spl-reverse">
+                <div class="row spl-track">
+                    <div class="col spl-item">
+                        <img class="img img-fluid spl-logo" src="/website_prime_logos/static/src/img/logo-placeholder.svg" alt="Cliente 7" loading="lazy"/>
+                    </div>
+                    <div class="col spl-item">
+                        <img class="img img-fluid spl-logo" src="/website_prime_logos/static/src/img/logo-placeholder.svg" alt="Cliente 8" loading="lazy"/>
+                    </div>
+                    <div class="col spl-item">
+                        <img class="img img-fluid spl-logo" src="/website_prime_logos/static/src/img/logo-placeholder.svg" alt="Cliente 9" loading="lazy"/>
+                    </div>
+                    <div class="col spl-item">
+                        <img class="img img-fluid spl-logo" src="/website_prime_logos/static/src/img/logo-placeholder.svg" alt="Cliente 10" loading="lazy"/>
+                    </div>
+                    <div class="col spl-item">
+                        <img class="img img-fluid spl-logo" src="/website_prime_logos/static/src/img/logo-placeholder.svg" alt="Cliente 11" loading="lazy"/>
+                    </div>
+                    <div class="col spl-item">
+                        <img class="img img-fluid spl-logo" src="/website_prime_logos/static/src/img/logo-placeholder.svg" alt="Cliente 12" loading="lazy"/>
+                    </div>
+                </div>
+            </div>
+            </div>
+        </section>
+    </template>
+
+    <template id="prime_logos_snippets" inherit_id="website.snippets" name="Carrossel de Logos · registo">
+        <xpath expr="//snippets[@id='snippet_structure']" position="inside">
+            <t t-snippet="website_prime_logos.s_prime_logos" string="Carrossel de Logos" group="content" t-thumbnail="/website_prime_logos/static/src/img/thumbnail.svg"/>
+        </xpath>
+    </template>
+</odoo>

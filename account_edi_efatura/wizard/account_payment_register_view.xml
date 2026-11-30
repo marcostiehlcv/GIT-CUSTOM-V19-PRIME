@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <record id="view_account_payment_register_efatura" model="ir.ui.view">
+            <field name="name">account.payment.register.efatura.form</field>
+            <field name="model">account.payment.register</field>
+			<field name="inherit_id" ref="account.view_account_payment_register_form"/>
+            <field name="arch" type="xml">
+				<field name="payment_date" position="replace">
+					<field name="payment_date" options="{'datepicker':{'maxDate': 'now'}}" />
+				</field>
+				<field name="company_currency_id" position="after">
+					<field name="dfe_rent_fields_mandatory" invisible="1" />
+					<field name="move_type" invisible="1" />
+				</field>
+				<field name="journal_id" position="replace">
+					<field name="journal_id" required="1" context="{'invoice_journals':1,'move_type': 'receipt','invoice_type': move_type}"/>
+					<field name="dfe_receipt_type_id" options="{'no_open':True,'no_create': True, 'no_create_edit': True}" required =  "move_type in ('out_invoice','out_refund','out_receipt')" invisible = "move_type in ('in_invoice','in_refund','in_receipt')" />
+					<field name="dfe_rent_asset_id" required = "dfe_rent_fields_mandatory == True" invisible = "dfe_rent_fields_mandatory == False" />
+					<field name="dfe_rent_purpose_id" required = "dfe_rent_fields_mandatory == True" invisible = "dfe_rent_fields_mandatory == False" />
+					<field name="dfe_rent_type_contract_id" required = "dfe_rent_fields_mandatory == True" invisible = "dfe_rent_fields_mandatory == False" />
+					<field name="dfe_reference_period" required = "dfe_rent_fields_mandatory == True" invisible = "dfe_rent_fields_mandatory == False" />
+				</field> 
+				<field name="communication" position="replace">
+					<field name="communication"
+						   invisible = "can_edit_wizard == False or  (can_group_payments == True and group_payment == False)"
+						   required = "move_type in ('out_invoice','out_refund')"/>
+				</field>
+            </field>
+        </record>
+
+    </data>
+</odoo>

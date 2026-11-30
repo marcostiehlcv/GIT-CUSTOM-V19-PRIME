@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+	<template id="report_prime_account_statement">
+		<t t-call="web.html_container">
+			<t t-call="web.external_layout">
+				<t t-foreach="docs" t-as="o">
+					<t t-if="o.own_page">
+						<t t-raw="o.get_account_movements_own_page(o.date_from,o.date_to,o.opening_movements)"/>
+					</t>
+					<t t-else="">
+						<div class="page">
+
+							<h2>Account Statement</h2>
+
+							<div class="row mt32">
+								<div class="col-6">
+									<p>
+										<t t-if="o.date_from"><strong>Date from :</strong> <span t-field="o.date_from" t-options="{'widget': 'date'}"/><br/></t>
+										<t t-if="o.date_to"><strong>Date to :</strong> <span t-field="o.date_to" t-options="{'widget': 'date'}"/></t>
+									</p>
+									<t t-if="o.start_account and o.end_account"><p><strong>Subaccounts:</strong> <span t-field="o.start_account.code" /> - <span t-field="o.end_account.code" /></p></t>
+									<t t-if="o.account_ids"><p><strong>Accounts:</strong> <span t-esc="o.get_accounts_name()" /></p></t>
+									<t t-if="o.journal_ids"><p><strong>Journals:</strong> <span t-esc="o.get_journals_name()" /></p></t>
+									<br/>
+								</div>
+							</div>
+						</div>
+						<div class="page">
+							<div class="header">
+								<p>Header Content Goes Here</p>
+							</div>							
+							<table class="table table-sm table-reports">
+								<thead>
+									<tr>
+										<th width="10%">Date</th>
+										<th width="60%">Move</th>
+										<th width="10%" class="text-right">Debit</th>
+										<th width="10%" class="text-right">Credit</th>
+										<th width="10%" class="text-right">Balance</th>
+									</tr>
+								</thead>
+								<tbody>
+									<t t-raw="o.get_account_movements(o.date_from,o.date_to,o.opening_movements)"/>
+								</tbody>
+							</table>
+						</div>						
+					</t>
+				</t>
+			</t>
+		</t>
+	</template>
+
+</odoo>

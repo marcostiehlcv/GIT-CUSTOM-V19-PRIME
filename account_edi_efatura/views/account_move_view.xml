@@ -1,0 +1,633 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+	<data>
+
+		<!-- Views for Invoices Search View -->
+        <record id="view_account_move_filter_efatura" model="ir.ui.view">
+            <field name="name">account.move.efatura.search</field>
+            <field name="model">account.move</field>
+            <field name="inherit_id" ref="account.view_account_invoice_filter"/>
+            <field name="arch" type="xml">
+				<field name="invoice_user_id" position="after">
+					<field name="code_uid" />
+					<field name="dfe_invoice_date" />
+					<field name="invoice_line_ids" string="Product" />
+					<field name="invoice_date"/>
+					<filter name="today_filter" string="Today" domain="[('invoice_date', '=', context_today().strftime('%Y-%m-%d'))]" />
+					<filter name="yesterday_filter" string="Yesterday" domain="[('invoice_date', '=', (context_today()-relativedelta(days=1)).strftime('%Y-%m-%d'))]" />
+					<separator/>
+					<filter name="this_month_filter" string="This Month"
+						  domain="[('invoice_date', '&lt;', (context_today()+relativedelta(months=1)).strftime('%%Y-%%m-01')),('invoice_date', '&gt;=', time.strftime('%%Y-%%m-01'))]"/>
+					<filter name="prev_month_filter" string="Previous Month"
+						  domain="[('invoice_date', '&gt;=', (context_today()-relativedelta(months=1)).strftime('%%Y-%%m-01')),('invoice_date', '&lt;', time.strftime('%%Y-%%m-01'))]"/>
+					<filter string="This Year" name="thisyear" domain="[('invoice_date','&gt;=',time.strftime('%%Y-01-01'))]"/>
+					<separator/>
+                </field>
+				<xpath expr="//search" position="inside">
+					<filter string="Debit Notes" name="debit_notes" domain="[('debit_origin_id','!=',False)]"/>
+					<filter string="DFE Issued" name="dfe_issued" domain="[('dfe_issue_status','=','issued')]"/>
+					<filter string="DFE Not Issued" name="dfe_not_issued" domain="[('dfe_issue_status','=','not_issued')]"/>
+				</xpath>
+            </field>
+        </record>
+
+		<!-- Views for Invoices Tree View -->
+		<record model="ir.ui.view" id="account_move_efatura_extended_tree">
+			<field name="name">account.move.efatura.tree</field>
+			<field name="model">account.move</field>
+			<field name="inherit_id" ref="account.view_invoice_tree"/>
+			<field name="arch" type="xml">
+				<field name="status_in_payment" position="after">
+					<field name="dfe_issue_status" widget="badge" decoration-danger="dfe_issue_status == 'not_issued'" decoration-success="dfe_issue_status == 'issued'" invisible = "move_type not in ('out_invoice','out_refund','out_receipt')" />
+                </field>
+            </field>
+        </record>
+
+		<!-- Views for Invoices Form View -->
+		<record model="ir.ui.view" id="account_move_efatura_extended_form">
+			<field name="name">account.move.efatura.form</field>
+			<field name="model">account.move</field>
+			<field name="inherit_id" ref="account.view_move_form"/>
+			<field name="arch" type="xml">
+				<field name="country_code" position="after">
+					<field name="invoice_receipt" invisible="1"/>
+					<field name="sales_receipt" invisible="1"/>
+					<field name="invoice_sent" invisible="1" />
+					<field name="invoice_delivered" invisible="1" />
+					<field name="show_cancel_button" invisible="1" />
+					<field name="is_return_note" invisible="1" />
+				</field>
+                <xpath expr="//button[@name='button_draft']" position="replace">
+					<button name="button_draft" string="Reset to Draft" type="object" groups="account.group_account_invoice"
+							invisible = "show_reset_to_draft_button == False or invoice_delivered == True"/>
+                </xpath>
+                <xpath expr="//button[@name='button_cancel']" position="replace">
+					<button name="button_cancel" string="Cancel Entry" type="object" groups="account.group_account_invoice"
+							invisible = "id == False or show_cancel_button == False"/>
+                </xpath>
+                <xpath expr="//button[@name='button_cancel']" position="after">
+					<button name="action_create_return_note" string='Return Note'
+							type='object' groups="account.group_account_invoice"
+							invisible="move_type not in ('out_invoice', 'in_invoice') or state != 'posted'" context="{'default_is_return_note': True}"
+							data-hotkey="shift+r"/>
+				
+                    <button name="action_send_dfe"
+                            string="Send DFE"
+                            type="object"
+                            groups="account.group_account_invoice"
+							invisible = "move_type not in ('out_invoice','out_refund','out_receipt') or invoice_delivered == True or posted_before == False"	
+							/>
+                    <button name="action_create_event"
+                            string="Create Event"
+                            type="object"
+                            groups="account.group_account_invoice"
+							invisible = "invoice_delivered == False"	
+							/>
+                    <button name="action_print_dfa"
+                            string="Print DFA"
+                            type="object"
+                            groups="account.group_account_invoice"
+							invisible = "invoice_delivered == False"
+							/>
+					<button name="action_mark_as_sent" string="Mark as Sent" type="object" groups="account.group_account_manager"
+							invisible = "move_type not in ('out_invoice','out_refund','out_receipt') or state != 'posted' or invoice_delivered ==True"/>
+                </xpath>
+                <xpath expr="//button[@id='account_invoice_payment_btn']" position="replace">
+					<button name="action_register_payment" id="account_invoice_payment_btn"
+							type="object" class="oe_highlight"
+							invisible="(
+								state != 'posted'
+								or payment_state not in ('not_paid', 'partial', 'in_payment')
+								or move_type not in ('out_invoice', 'out_refund', 'in_invoice', 'in_refund', 'out_receipt', 'in_receipt')
+								or invoice_has_outstanding
+							)"
+							context="{'dont_redirect_to_payments': False, 'display_account_trust': True}"
+							string="Pay" data-hotkey="g"
+							groups="account.group_account_invoice"/>
+                </xpath>
+                <xpath expr="//button[@id='account_invoice_payment_secondary_btn']" position="replace">
+					<button name="action_register_payment" id="account_invoice_payment_secondary_btn"
+							type="object"
+							invisible="(
+								state != 'posted'
+								or payment_state not in ('not_paid', 'partial', 'in_payment')
+								or move_type not in ('out_invoice', 'out_refund', 'in_invoice', 'in_refund', 'out_receipt', 'in_receipt')
+								or not invoice_has_outstanding
+							)"
+							context="{'dont_redirect_to_payments': False, 'display_account_trust': True}"
+							string="Pay" data-hotkey="g"
+							groups="account.group_account_invoice"/>
+                </xpath>
+				
+				<field name="invoice_date" position="replace">
+					<field name="invoice_date" nolabel="1" options="{'datepicker': {'warn_future': true}}"
+						   invisible="move_type not in ('out_invoice', 'out_refund', 'in_invoice', 'in_refund', 'out_receipt', 'in_receipt')" required="move_type in ('out_invoice', 'out_refund','out_receipt')"/>
+                </field>
+
+				<field name="partner_id" position="replace">
+					<field name="partner_id" widget="res_partner_many2one" nolabel="1"
+							domain="[('parent_id','=',False)]"
+						   context="{
+								'res_partner_search_mode': (context.get('default_move_type', 'entry') in ('out_invoice', 'out_refund', 'out_receipt') and 'customer') or (context.get('default_move_type', 'entry') in ('in_invoice', 'in_refund', 'in_receipt') and 'supplier') or False,
+								'show_address': 1, 'default_is_company': True, 'show_vat': True}"
+						   options='{"always_reload": True, "no_quick_create": True}'
+						   invisible = "move_type not in ('out_invoice', 'out_refund', 'in_invoice', 'in_refund', 'out_receipt', 'in_receipt')"/>
+                </field>
+								
+                <xpath expr="//div[@name='journal_div']" position="replace">
+					<div name="journal_div"
+						 class="d-flex"
+						 groups="account.group_account_readonly"
+						 invisible="context.get('default_journal_id') and context.get('move_type', 'entry') != 'entry'">
+						<field name="journal_id"
+							groups="account.group_account_readonly"
+							options="{'no_create': True}"
+							readonly = "posted_before"
+							context="{'invoice_journals':1,'move_type': context.get('default_move_type'),'invoice_receipt':invoice_receipt}"/>
+						<span class="oe_inline o_form_label mx-3"
+							  groups="base.group_multi_currency"
+							  invisible="move_type == 'entry'"> in </span>
+						<div name="currency_div"
+							 groups="base.group_multi_currency"
+							 class="w-100"
+							 style="white-space: pre;"
+							 invisible="move_type == 'entry'">
+							<field name="currency_id"
+								   readonly="state != 'draft'"
+								   class="oe_inline"
+								   options="{'no_create': True}"
+								   context="{'search_default_active': 1, 'search_default_inactive': 1}"/>
+							<div class="break"/>
+							<div name="currency_conversion_div"
+								 class="d-flex text-muted float-start"
+								 invisible="currency_id == company_currency_id">
+								<span>1 </span>
+								<field name="company_currency_id" readonly="True" options="{'no_open': True}"/>
+								<span> = </span>
+								<field name="invoice_currency_rate" digits="[12,6]" readonly="True"/>
+								<span> </span>
+								<field name="currency_id" readonly="True" options="{'no_open': True}"/>
+							</div>
+						</div>							
+					</div>
+					<field name="payment_journal_id"
+						groups="account.group_account_readonly"
+						options="{'no_create': True}"
+						invisible = "invoice_receipt == False or sales_receipt == False" required = "invoice_receipt == True or sales_receipt == True"	
+						domain="[('type','in',('bank','cash')),('dfe_led_id','=',False)]"
+						context="{'sales_receipt':sales_receipt,'invoice_receipt':invoice_receipt}"/>
+					<field name="references_iud" invisible="move_type != 'out_refund' and not debit_origin_id" />
+					<field name="iud_referenced" required="references_iud" invisible="move_type != 'out_refund' and not debit_origin_id" />
+					<field name="history_document" string="History Document" />
+					<field name="invoice_number_old" placeholder="Doc Type/Year/Serie/Doc Number..."/>
+					<field name="dfe_reason_id" options="{'no_open':True,'no_create': True, 'no_create_edit': True}" context="{'credit_note_issue_reasons':1}" required="move_type == 'out_refund'" invisible="move_type != 'out_refund'"/>
+					<!-- <field name="qr_code" readonly="True" widget="image" options="{'reload': false }" invisible="1"/>					 -->
+                </xpath>
+
+                <xpath expr="//div[@class='o_td_label']" position="replace">
+					<div class="o_td_label" invisible="move_type not in ('out_invoice', 'out_refund', 'in_invoice', 'in_refund')">
+						<label for="invoice_date_due" string="Due Date"
+							   invisible="invoice_payment_term_id"/>
+						<label for="invoice_payment_term_id" string="Payment terms"
+							   invisible="not invoice_payment_term_id"/>
+					</div>
+                </xpath>
+
+                <xpath expr="//div[@name='due_date']" position="replace">
+					<div class="d-flex" invisible="move_type not in ('out_invoice', 'out_refund', 'in_invoice', 'in_refund')" name="due_date">
+						<field name="invoice_date_due" force_save="1"
+							   placeholder="Date"
+							   invisible="invoice_payment_term_id"/>
+						<span class="o_form_label mx-3 oe_edit_only text-center" style="width: 6ch;"
+							  invisible="state != 'draft' or invoice_payment_term_id">or</span>
+						<field name="invoice_payment_term_id"
+							   context="{'example_date': invoice_date, 'example_amount': tax_totals['total_amount_currency']}"
+							   placeholder="Payment Terms"
+							   options="{'no_quick_create':True}" readonly="state in ['cancel', 'posted']"/>
+					</div>
+                </xpath>
+
+				<field name="invoice_origin" position="replace">
+					<field name="invoice_origin" string="Source Document" force_save="1"/>
+                </field>
+				
+				<field name="invoice_line_ids" position="replace">
+					<field name="invoice_line_ids"
+						   widget="product_label_section_and_note_field_o2m"
+						   mode="list,kanban"
+						   context="{
+							   'default_move_type': context.get('default_move_type'),
+							   'journal_id': journal_id,
+							   'default_partner_id': commercial_partner_id,
+							   'default_currency_id': currency_id or company_currency_id,
+							   'default_display_type': 'product',
+							   'quick_encoding_vals': quick_encoding_vals,
+						   }" readonly="state != 'draft'"
+						   aggregated_fields="price_subtotal,price_total"
+						   options="{'hide_composition': True, 'hide_prices': True, 'subsections': True}">
+						<list name="journal_items" editable="bottom" string="Journal Items" default_order="sequence, id">
+							<control>
+								<create name="add_line_control" string="Add a line"/>
+								<create name="add_section_control" string="Add a section" context="{'default_display_type': 'line_section'}"/>
+								<create name="add_note_control" string="Add a note" context="{'default_display_type': 'line_note'}"/>
+								<button name="action_add_from_catalog" string="Catalog" type="object" class="btn-link" context="{'order_id': parent.id}"/>
+							</control>
+
+							<!-- Displayed fields -->
+							<field name="sequence" widget="handle"/>
+							<field name="product_id" required="1"
+								   optional="conditional"
+								   widget="product_label_section_and_note_field"
+								   domain="
+										context.get('default_move_type') in ('out_invoice', 'out_refund', 'out_receipt')
+										and [('sale_ok', '=', True)]
+										or [('purchase_ok', '=', True)]
+								   "/>
+							<field name="name" widget="section_and_note_text" optional="show" required="parent.move_type not in ('in_invoice', 'in_refund','in_receipt')"/>
+							<field name="account_id"
+								   context="{
+										'partner_id': partner_id,
+										'move_type': parent.move_type,
+										'search_default_type_asset_fixed': 'in_' in parent.move_type,
+										'search_default_type_expense': 'in_' in parent.move_type,
+										'search_default_account_type': 'out_' in parent.move_type and 'income',
+										'preferred_account_type': 'out_' in parent.move_type and 'income' or 'in_' in parent.move_type and 'expense',
+								   }"
+								   groups="account.group_account_readonly"
+								   options="{'no_quick_create': True}"
+								   domain="[('company_ids', 'parent_of', company_id), ('account_type', 'not in', ('asset_receivable', 'liability_payable', 'off_balance'))]"
+								   required="display_type not in ('line_section', 'line_subsection', 'line_note')"/>
+							<field name="analytic_distribution" widget="analytic_distribution"
+								   string="Analytic"
+								   groups="analytic.group_analytic_accounting"
+								   optional="show"
+								   options="{'product_field': 'product_id', 'account_field': 'account_id', 'amount_field': 'price_subtotal'}"
+								   business_domain_compute="parent.move_type in ['out_invoice', 'out_refund', 'out_receipt'] and 'invoice' or parent.move_type in ['in_invoice', 'in_refund', 'in_receipt'] and 'bill' or 'general'"/>
+							<field name="quantity" optional="conditional"/>
+							<field name="product_uom_id" groups="uom.group_uom" optional="conditional" width="92px" options="{'no_create': True, 'quantity_field': 'quantity'}" widget="many2one_uom"/>
+							<!-- /l10n_in_edi.test_edi_json -->
+							<!-- required for @api.onchange('product_id') -->
+							<field name="product_uom_id" column_invisible="True"/>
+							<field name="price_unit" string="Price"/>
+							<field name="discount" width="50px" string="Disc.%" optional="hide"/>
+							<field name="tax_id" string="Tax" column_invisible="True"/>
+							<field name="tax_ids" widget="many2many_tax_tags"
+								   domain="[('type_tax_use', '=?', parent.invoice_filter_type_domain), ('company_id', 'parent_of', parent.company_id), ('country_id', '=', parent.tax_country_id)]"
+								   context="{
+										'append_fields': not parent.invoice_filter_type_domain and ['type_tax_use'],
+										'active_test': True,
+										'dynamic_fiscal_position_id': parent.fiscal_position_id,
+								   }"
+								   options="{'no_create': True}"
+								   optional="show"
+								   required="1"/>
+							<field name="dfe_reason_not_settlement_tax_id" string="Exempt Reason" required="dfe_reason_not_settlement_tax_mandatory == True and parent.move_type not in ('in_invoice', 'in_refund','in_receipt')" invisible="parent.move_type in ('in_invoice', 'in_refund','in_receipt')" force_save="1" options="{'no_create': True,'no_create_edit': True}"/>
+							<field name="deductible_amount"
+								   column_invisible="parent.move_type not in ('in_invoice', 'in_refund', 'in_receipt')"
+								   string="Professional %"
+								   optional="hide"
+								   groups="!account.group_partial_purchase_deductibility"/>
+							<field name="deductible_amount"
+								   column_invisible="parent.move_type not in ('in_invoice', 'in_refund', 'in_receipt')"
+								   string="Professional %"
+								   optional="show"
+								   groups="account.group_partial_purchase_deductibility"/>
+							<field name="price_subtotal"
+								   column_invisible="parent.move_type not in ['in_invoice', 'in_refund', 'in_receipt'] and parent.company_price_include == 'tax_included'"
+								   string="Amount"/>
+							<field name="price_total"
+								   column_invisible="parent.move_type in ['in_invoice', 'in_refund', 'in_receipt'] or parent.company_price_include == 'tax_excluded'"
+								   string="Amount"/>
+							<!-- Others fields -->
+							<field name="partner_id" column_invisible="True"/>
+							<field name="currency_id" column_invisible="True"/>
+							<field name="company_id" column_invisible="True"/>
+							<field name="company_currency_id" column_invisible="True"/>
+							<field name="display_type" force_save="1" column_invisible="True"/>
+							<field name="collapse_prices" column_invisible="True"/>
+							<field name="collapse_composition" column_invisible="True"/>
+							<field name="dfe_reason_not_settlement_tax_mandatory" column_invisible="1"/>
+						</list>
+						<kanban class="o_kanban_mobile">
+							<!-- Displayed fields -->
+							<templates>
+								<t t-name="card">
+									<div t-attf-class="ps-0 pe-0 {{ record.display_type.raw_value ? 'o_is_' + record.display_type.raw_value : '' }}">
+										<t t-if="!['line_note', 'line_section', 'line_subsection'].includes(record.display_type.raw_value)">
+											<div class="row g-0">
+												<div class="col-2 pe-3">
+													<field name="product_id" widget="image" options="{'preview_image': 'image_128'}" class="w-100"/>
+												</div>
+												<div class="col-10">
+													<div class="row">
+														<div class="col">
+															<field class="fw-bold" name="product_id"/>
+														</div>
+														<div class="col-auto fw-bold float-end text-end">
+															<field name="price_subtotal"
+																   t-if="['in_invoice', 'in_refund', 'in_receipt'].includes(record.move_type.raw_value)"
+																   string="Amount"/>
+															<field name="price_total"
+																   t-if="!['in_invoice', 'in_refund', 'in_receipt'].includes(record.move_type.raw_value)"
+																   string="Amount"/>
+														</div>
+													</div>
+													<div class="text-muted">
+														Quantity:
+														<field name="quantity"/>
+														<field name="product_uom_id" groups="uom.group_uom" widget="many2one_uom"/>
+													</div>
+													<div class="text-muted">
+														Unit Price:
+														<field name="price_unit"/>
+													</div>
+												</div>
+											</div>
+										</t>
+										<t t-if="['line_section', 'line_subsection', 'line_note'].includes(record.display_type.raw_value)">
+											<div t-att-class="{
+												'fw-bolder': record.display_type.raw_value === 'line_section',
+												'fw-bold': record.display_type.raw_value === 'line_subsection',
+												'fst-italic': record.display_type.raw_value === 'line_note',
+											}">
+												<field name="name" />
+											</div>
+										</t>
+									</div>
+								</t>
+							</templates>
+
+							<!-- Others fields -->
+							<field name="tax_calculation_rounding_method"/>
+							<field name="currency_id"/>
+							<field name="company_currency_id"/>
+							<field name="display_type" force_save="1"/>
+							<field name="move_type"/>
+						</kanban>
+
+						<!-- Form view to cover mobile use -->
+						<form>
+							<sheet>
+								<field name="tax_calculation_rounding_method" invisible="1"/>
+								<field name="display_type" invisible="1"/>
+								<field name="company_id" invisible="1"/>
+								<field name="partner_id" invisible="1"/>
+								<group>
+									<field name="product_id" widget="many2one_barcode"/>
+									<label for="name" string="Description" invisible="display_type in ('line_section', 'line_subsection', 'line_note')"/>
+									<label for="name" string="Section" invisible="display_type != 'line_section'"/>
+									<label for="name" string="Subsection" invisible="display_type != 'line_subsection'"/>
+									<label for="name" string="Note" invisible="display_type != 'line_note'"/>
+									<field name="name" widget="text" nolabel="1"/>
+									<field name="quantity"/>
+									<field name="product_uom_id" groups="uom.group_uom" widget="many2one_uom"/>
+									<field name="price_unit"/>
+									<field name="discount" string="Disc.%"/>
+								</group>
+								<group>
+									<field name="account_id" domain="[('company_ids', 'parent_of', company_id)]" options="{'no_create': True}" context="{'partner_id': partner_id, 'move_type': parent.move_type}"/>
+									<field name="tax_ids" widget="many2many_tax_tags"
+										domain="[('type_tax_use', '=?', parent.invoice_filter_type_domain), ('company_id', 'parent_of', parent.company_id), ('country_id', '=', parent.tax_country_id)]"
+										context="{
+											'append_fields': not parent.invoice_filter_type_domain and ['type_tax_use'],
+											'active_test': True,
+											'dynamic_fiscal_position_id': parent.fiscal_position_id,
+										}"
+										options="{'no_create': True}"
+									/>
+									<field name="analytic_distribution" widget="analytic_distribution" groups="analytic.group_analytic_accounting"/>
+								</group>
+								<group>
+									<field name="price_subtotal"
+										   invisible="parent.move_type not in ['in_invoice', 'in_refund', 'in_receipt'] and parent.company_price_include == 'tax_included'"
+										   string="Amount"/>
+									<field name="price_total"
+										   invisible="parent.move_type in ['in_invoice', 'in_refund', 'in_receipt'] or parent.company_price_include == 'tax_excluded'"
+										   string="Amount"/>
+								</group>
+							</sheet>
+						</form>
+					</field>
+				</field>
+				
+                <xpath expr="//page[@id='other_tab']" position="after">
+                    <page id="efatura_documents"
+                          string="Efatura Documents"
+                          groups="account.group_account_invoice"
+						  invisible = "'parent_id' == False">
+						<group>
+							<group>
+								<field name="code_uid" readonly="1"/>
+								<field name="dfe_serie" readonly="1"/>
+								<field name="repository_pe" readonly="1"/>
+								<field name="dfe_contingency_id" readonly="1" required = "dfe_contingency_id_mandatory ==True"/>
+								<field name="dfe_reason_id"/>
+								<field name="dfe_contingency_id_mandatory" invisible="1"/>
+							</group>
+							<group>
+								<field name="dfe_invoice_date" readonly="1" />
+								<field name="dfe_number" readonly="1"/>
+								<field name="dfe_transmission_mode_id" readonly="1"/>
+								<field name="dfe_contingency_description" readonly="1" required = "dfe_contingency_desc_mandatory == True"/>
+								<field name="is_old_document" readonly="1"/>
+								<field name="dfe_contingency_desc_mandatory" invisible="1"/>
+							</group>
+						</group>
+						<group>
+							<separator string="Efatura Requests" colspan="4"/>
+							<field name="efatura_requests_ids" options="{'no_open': '1'}" nolabel="1" colspan="4">
+								<list create="false" delete="false" edit="false" decoration-danger="state == 'failure'" decoration-success="state == 'success'">
+									<field name="type"/>
+									<field name="state"/>
+									<field name="dfe_event_type_id"/>
+									<field name="create_date" />
+									<field name="message_description"/>
+								</list>
+								<form create="false" delete="false" edit="false">
+									<sheet>
+										<group>
+											<group>
+												<field name="type"/>
+												<field name="dfe_event_type_id"/>
+											</group>
+											<group>
+												<field name="state"/>
+											</group>
+										</group>
+										<group>
+											<field name="message_description"/>
+										</group>
+										<group>
+											<group>
+												<field name="message_source" />
+												<field name="message_type"/>
+												<field name="message_datetime"/>
+											</group>
+											<group>
+												<field name="message_code"/>
+												<field name="message_description"/>
+											</group>
+										</group>
+									</sheet>
+								</form>
+							</field>
+						</group>
+						<group>
+							<separator string="Efatura Document" colspan="4"/>
+							<field name="efatura_document_ids" nolabel="1" colspan="4">
+								<list create="false" delete="false" edit="false" decoration-danger="error">
+									<field name="name"/>
+									<field name="state"/>
+									<field name="error" invisible="1"/>
+									<button name="action_export_xml"
+											type="object"
+											class="oe_link oe_inline"
+											string="Download"
+											groups="account.group_account_invoice"
+											invisible = "error == False"/>
+								</list>
+							</field>
+						</group>
+                    </page>
+				</xpath>				
+			</field>
+		</record>
+
+		<!-- <record id="account.action_move_out_invoice_type" model="ir.actions.act_window">
+			<field name="domain">[('move_type', '=', 'out_invoice'),('invoice_receipt','=',False),('sales_receipt','=',False)]</field>
+            <field name="context">{'default_move_type': 'out_invoice','default_invoice_receipt': False,'default_sales_receipt': False}</field>
+			<field name="view_mode">list,kanban,form,graph,pivot,activity</field>
+		</record>
+
+		<record id="account.action_move_out_receipt_type" model="ir.actions.act_window">
+			<field name="domain">[('move_type', '=', 'out_receipt'),('invoice_receipt','=',False),('sales_receipt','=',True)]</field>
+            <field name="context">{'default_move_type': 'out_receipt','default_invoice_receipt': False,'default_sales_receipt': True}</field>
+		</record> -->
+
+		<record id="account.action_move_out_invoice_type" model="ir.actions.act_window">
+			<!-- Domain: adiciona o filtro is_return_note = False -->
+			<field name="domain" eval="[('move_type', '=', 'out_invoice'),('invoice_receipt','=',False),('sales_receipt','=',False)]"/>
+
+			<!-- Context: adiciona o valor por defeito default_is_return_note = False -->
+			<field name="context" eval="{'default_move_type': 'out_invoice','default_invoice_receipt': False,'default_sales_receipt': False}"/>
+		</record>
+
+		<record id="account.action_move_out_refund_type_non_legacy" model="ir.actions.act_window">
+			<!-- Domain: adiciona o filtro is_return_note = False -->
+			<field name="domain" eval="[
+				('move_type', 'in', ['out_invoice', 'out_refund']),
+				('is_return_note', '=', False)
+			]"/>
+			<!-- Context: adiciona o valor por defeito default_is_return_note = False -->
+			<field name="context" eval="{
+				'search_default_out_refund': 1,
+				'default_move_type': 'out_refund',
+				'display_account_trust': True,
+				'default_is_return_note': False
+			}"/>
+		</record>
+	
+        <record id="action_move_out_invoice_receipt_type" model="ir.actions.act_window">
+            <field name="name">Invoices-Receipts</field>
+            <field name="res_model">account.move</field>
+            <field name="view_mode">list,kanban,form,graph,pivot</field>
+            <field name="view_id" ref="account.view_out_invoice_tree"/>
+            <field name="search_view_id" ref="account.view_account_invoice_filter"/>
+            <field name="domain">[('move_type', '=', 'out_invoice'),('invoice_receipt','=',True),('sales_receipt','=',False)]</field>
+            <field name="context">{'default_move_type': 'out_invoice','default_invoice_receipt': True,'default_sales_receipt': False}</field>
+            <field name="help" type="html">
+              <p class="o_view_nocontent_smiling_face">
+                Create a customer invoice-receipt
+              </p><p>
+                Create invoices-receipts, register payments and keep track of the discussions with your customers.
+              </p>
+            </field>
+        </record>
+
+        <record id="action_move_out_invoice_sales_slip_type" model="ir.actions.act_window">
+            <field name="name">Sales Receipts</field>
+            <field name="res_model">account.move</field>
+            <field name="view_mode">list,kanban,form,graph,pivot</field>
+            <field name="view_id" ref="account.view_out_invoice_tree"/>
+            <field name="search_view_id" ref="account.view_account_invoice_filter"/>
+            <field name="domain">[('move_type', '=', 'out_receipt'),('invoice_receipt','=',False),('sales_receipt','=',True)]</field>
+            <field name="context">{'default_move_type': 'out_receipt','default_invoice_receipt': False,'default_sales_receipt': True}</field>
+            <field name="help" type="html">
+              <p class="o_view_nocontent_smiling_face">
+                Create a customer sales receipts
+              </p><p>
+                Create sales receipts, register payments and keep track of the discussions with your customers.
+              </p>
+            </field>
+        </record>
+
+        <record id="action_move_out_return_note_type" model="ir.actions.act_window">
+            <field name="name">Return Notes</field>
+            <field name="res_model">account.move</field>
+            <field name="view_mode">list,kanban,form,graph,pivot</field>
+            <field name="view_id" ref="account.view_out_invoice_tree"/>
+            <field name="search_view_id" ref="account.view_account_invoice_filter"/>
+            <field name="domain">[('move_type', '=', 'out_refund'),('is_return_note','=',True),('invoice_receipt','=',False),('sales_receipt','=',False)]</field>
+            <field name="context">{'default_move_type': 'out_refund','default_is_return_note': True,'default_invoice_receipt': False,'default_sales_receipt': False}</field>
+            <field name="help" type="html">
+              <p class="o_view_nocontent_smiling_face">
+                Create a customer return note
+              </p><p>
+                Create return notes, register payments and keep track of the discussions with your customers.
+              </p>
+            </field>
+        </record>
+
+		<!-- Add Pivot View To Supplier Invoices Action -->
+		<record id="account.action_move_in_invoice_type" model="ir.actions.act_window">
+		  <field name="view_mode">list,kanban,form,graph,pivot</field>
+		</record>
+
+		<!-- Add Pivot View To Credit Notes Action -->
+		<record id="account.action_move_out_refund_type" model="ir.actions.act_window">
+		  <field name="view_mode">list,kanban,form,graph,pivot</field>
+		</record>
+
+		<!-- Add Pivot View To Supplier Refunds Action -->
+		<record id="account.action_move_in_refund_type" model="ir.actions.act_window">
+		  <field name="view_mode">list,kanban,form,graph,pivot</field>
+		</record>
+
+		<!-- Add Pivot View To Customer Receipts Action -->
+		<!-- <record id="account.action_move_out_receipt_type" model="ir.actions.act_window">
+		  <field name="view_mode">list,kanban,form,graph,pivot</field>
+		</record> -->
+
+		<!-- Add Pivot View To Supplier Receipts Action -->
+		<!-- <record id="account.action_move_in_receipt_type" model="ir.actions.act_window">
+		  <field name="view_mode">list,kanban,form,graph,pivot</field>
+		</record> -->
+
+		<!-- Pivot View -->
+		<record id="view_account_move_efatura_pivot" model="ir.ui.view">
+		  <field name="name">account.move.efatura.pivot</field>
+		  <field name="model">account.move</field>
+		  <field name="arch" type="xml">
+			  <pivot>
+				  <field name="invoice_date" interval="month" type="col"/>
+				  <field name="partner_id" type="row"/>
+				  <field name="amount_total" type="measure"/>
+			  </pivot>
+		  </field>
+		</record>
+
+		<!-- Customized Graph View -->
+        <record id="view_account_move_efatura_graph" model="ir.ui.view">
+            <field name="name">account.move.efatura.graph</field>
+            <field name="model">account.move</field>
+            <field name="arch" type="xml">
+                <graph string="Invoices" type="bar" stacked="1" sample="1">
+                    <field name="invoice_date"/>
+                    <field name="partner_id"/>
+                    <field name="amount_total" type="measure"/>
+                </graph>
+            </field>
+        </record>		
+		 		
+	</data>
+</odoo>

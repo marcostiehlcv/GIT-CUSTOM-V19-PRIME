@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <record id="wizard_view_efatura_update_partner_names_event_form" model="ir.ui.view">
+            <field name="name">wizard.efatura.update.parter.name.form</field>
+            <field name="model">efatura.update.parter.name</field>
+            <field name="arch" type="xml">
+                <form string="Update Partners Names">
+                    <footer>
+                        <button string='Confirm' name="update_partners_names" type="object" class="btn-primary"/>
+                        <button string="Cancel" class="btn-secondary" special="cancel"/>
+                    </footer>
+               </form>
+            </field>
+        </record>
+
+		<record id="wizard_view_efatura_update_partner_names_event_action" model="ir.actions.act_window">
+			<field name="name">Update Partners Names</field>
+			<field name="res_model">efatura.update.parter.name</field>
+			<field name="view_mode">form</field>
+			<field name="target">new</field>
+		</record>
+
+    </data>
+</odoo>

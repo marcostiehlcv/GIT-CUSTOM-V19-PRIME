@@ -1,0 +1,6 @@
+<odoo>
+    <function model="ir.actions.act_window" name="write">
+        <value eval="[ref('account.action_move_out_invoice_type')]"/>
+        <value eval="{'domain': &quot;[('move_type', '=', 'out_invoice'), ('invoice_receipt', '=', False), ('sales_receipt', '=', False)]&quot;, 'context': &quot;{'default_move_type': 'out_invoice', 'default_invoice_receipt': False, 'default_sales_receipt': False}&quot;, 'view_mode': 'list,kanban,form,graph,pivot'}"/>
+    </function>
+</odoo>

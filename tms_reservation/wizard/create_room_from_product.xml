@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+        <record id="view_tms_create_room_from_product_wizard_form" model="ir.ui.view">
+            <field name="name">tms.create.room.from.product.wizard.form</field>
+            <field name="model">tms.create.room.from.product.wizard</field>
+            <field name="arch" type="xml">
+                <form string="Create Rooms">
+                    <group col="4">
+                        <field name="property_id" readonly="1" />
+                    </group>
+                    <group>
+                        <field name="products_ids" colspan="4" nolabel="1" />
+                    </group>
+                    <footer>
+                        <button name="action_create" string="Create" type="object" class="btn-primary"/>
+                        <button string="Cancel" class="btn-default" special="cancel" />
+                    </footer>
+                </form>
+            </field>
+        </record>
+
+		<record id="view_tms_create_room_from_product_wizard_action" model="ir.actions.act_window">
+			<field name="name">Create Rooms</field>
+			<field name="res_model">tms.create.room.from.product.wizard</field>
+			<field name="view_mode">form</field>
+			<field name="target">new</field>
+		</record>
+
+</odoo>

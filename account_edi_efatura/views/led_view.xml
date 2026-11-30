@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <data>
+
+		<!-- DOMAINS TYPES -->
+        <record id="view_efatura_led_tree" model="ir.ui.view">
+            <field name="name">efatura.led.tree</field>
+            <field name="model">efatura.led</field>
+            <field name="priority" eval="8" />
+            <field name="arch" type="xml">
+                <list string="LEDs">
+                    <field name="name" />
+                    <field name="code" />
+                    <field name="serie" />
+                </list>
+            </field>
+        </record>
+		
+        <record id="view_efatura_led_form" model="ir.ui.view">
+            <field name="name">efatura.led.form</field>
+            <field name="model">efatura.led</field>
+            <field name="priority" eval="8" />
+            <field name="arch" type="xml">
+                <form string="LED">
+                    <sheet>
+						<group col="4" colspan="4" name="general_detail">
+							<field name="name" />
+							<field name="code" />
+							<field name="serie" />
+							<field name="company_id" />
+						</group>
+                    </sheet>
+                </form>
+            </field>
+        </record>
+		
+        <record id="view_efatura_led_search" model="ir.ui.view">
+            <field name="name">efatura.led.search</field>
+            <field name="model">efatura.led</field>
+            <field name="priority" eval="8" />
+            <field name="arch" type="xml">
+                <search string="LEDs">
+                    <field name="name" />
+                </search>
+            </field>
+        </record>
+
+        <record model="ir.actions.act_window" id="act_open_efatura_led_view">
+            <field name="name">LEDs</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">efatura.led</field>
+            <field name="view_mode">list,form</field>
+            <field name="search_view_id" ref="view_efatura_led_search" />
+            <field name="domain">[]</field>
+            <field name="context">{}</field>
+			<field name="help" type="html">
+              <p class="o_view_nocontent_smiling_face">
+                Add a new led.
+              </p>
+            </field>
+        </record>
+        <record model="ir.actions.act_window.view" id="act_open_efatura_led_view_form">
+            <field name="act_window_id" ref="act_open_efatura_led_view" />
+            <field name="sequence" eval="20" />
+            <field name="view_mode">form</field>
+            <field name="view_id" ref="view_efatura_led_form" />
+        </record>
+        <record model="ir.actions.act_window.view" id="act_open_efatura_led_view_tree">
+            <field name="act_window_id" ref="act_open_efatura_led_view" />
+            <field name="sequence" eval="10" />
+            <field name="view_mode">list</field>
+            <field name="view_id" ref="view_efatura_led_tree" />
+        </record>
+
+    </data>
+</odoo>

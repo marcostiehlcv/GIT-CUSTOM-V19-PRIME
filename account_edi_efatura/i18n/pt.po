@@ -1,0 +1,3154 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* account_edi_efatura
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0-20251222\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-08-21 10:11+0000\n"
+"PO-Revision-Date: 2026-08-21 10:11+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: account_edi_efatura
+#: model:ir.actions.report,print_report_name:account_edi_efatura.action_report_dfa
+msgid "('DFA')"
+msgstr ""
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.report_dfa
+msgid "1.00"
+msgstr ""
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.report_dfa
+msgid "27.00"
+msgstr ""
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.report_dfa
+msgid "3.00"
+msgstr ""
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.report_dfa
+msgid "31.05"
+msgstr ""
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.report_dfa
+msgid "9.00"
+msgstr ""
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.report_dfa
+msgid ""
+"<br/>\n"
+"\t\t\t\t\t\t\t\t\tAddress:"
+msgstr "<br/> Endereço:"
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.report_dfa
+msgid ""
+"<br/>\n"
+"\t\t\t\t\t\t\t\t\tContact:"
+msgstr "<br/> Contato:"
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.report_dfa
+msgid ""
+"<br/>\n"
+"\t\t\t\t\t\t\t\t\tName:"
+msgstr "<br/> Nome:"
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.report_dfa
+msgid ""
+"<br/>\n"
+"\t\t\t\t\t\t\t\t<strong>ADDRESS: </strong>"
+msgstr "<br/> <strong>ENDEREÇO: </strong>"
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.report_dfa
+msgid ""
+"<br/>\n"
+"\t\t\t\t\t\t\t\t<strong>CONTACT: </strong>"
+msgstr "<br/> <strong>CONTATO: </strong>"
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.report_dfa
+msgid ""
+"<br/>\n"
+"\t\t\t\t\t\t\t\t<strong>NAME: </strong>"
+msgstr "<br/> <strong>NOME: </strong>"
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.report_dfa
+msgid ""
+"<br/>\n"
+"\t\t\t\t\t\t\t\tDate:"
+msgstr "<br/> Data:"
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.report_dfa
+msgid ""
+"<br/>\n"
+"\t\t\t\t\t\t\t\tDocument Number:"
+msgstr "<br/> Nº Documento:"
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.report_dfa
+msgid ""
+"<br/>\n"
+"\t\t\t\t\t\t\t\tDocument Type:"
+msgstr "<br/> Tipo de Documento:"
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.account_move_efatura_extended_form
+msgid ""
+"<span class=\"o_form_label mx-3 oe_edit_only text-center\" style=\"width: "
+"6ch;\" invisible=\"state != 'draft' or invoice_payment_term_id\">or</span>"
+msgstr ""
+"<span class=\"o_form_label mx-3 oe_edit_only text-center\" style=\"width: "
+"6ch;\" invisible=\"state != 'draft' or invoice_payment_term_id\">ou</span>"
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.account_move_efatura_extended_form
+msgid ""
+"<span class=\"oe_inline o_form_label mx-3\" "
+"groups=\"base.group_multi_currency\" invisible=\"move_type == 'entry'\"> in "
+"</span>"
+msgstr ""
+"<span class=\"oe_inline o_form_label mx-3\" "
+"groups=\"base.group_multi_currency\" invisible=\"move_type == 'entry'\"> em "
+"</span>"
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.account_move_efatura_extended_form
+msgid "<span> = </span>"
+msgstr ""
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.account_move_efatura_extended_form
+msgid "<span>1 </span>"
+msgstr ""
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.report_dfa
+msgid ""
+"<span>1.00</span>\n"
+"\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span groups=\"uom.group_uom\">Units</span>"
+msgstr "<span>1.00</span> <span groups=\"uom.group_uom\">Unidades</span>"
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.report_dfa
+msgid "<span>Amount</span>"
+msgstr "<span>Montante</span>"
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.report_dfa
+msgid "<span>Description</span>"
+msgstr "<span>Descrição</span>"
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.report_dfa
+msgid "<span>Disc.%</span>"
+msgstr "<span>Desc.%</span>"
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.report_dfa
+msgid "<span>Quantity</span>"
+msgstr "<span>Quantidade</span>"
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.report_dfa
+msgid "<span>Taxes</span>"
+msgstr "<span>Impostos</span>"
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.report_dfa
+msgid "<span>Unit Price</span>"
+msgstr "<span>Preço Unitário</span>"
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.report_dfa
+msgid "<strong>Payable Amount: </strong>"
+msgstr "<strong>Montante a Pagar: </strong>"
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.report_dfa
+msgid "<strong>TIN: </strong>"
+msgstr "<strong>NIF: </strong>"
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.report_dfa
+msgid "A note, whose content usually applies to the section or product above."
+msgstr ""
+"Uma nota, cujo conteúdo se aplica geralmente à secção ou ao produto acima."
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.report_dfa
+msgid "A section title"
+msgstr "Título da secção"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields.selection,name:account_edi_efatura.selection__cv_transport_document__state__accepted
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.view_cv_transport_document_form
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.view_cv_transport_document_search
+msgid "Accepted"
+msgstr "Aceite"
+
+#. module: account_edi_efatura
+#: model:ir.model,name:account_edi_efatura.model_account_move_reversal
+msgid "Account Move Reversal"
+msgstr "Reversão de Movimento Contabilístico"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_document__message_needaction
+msgid "Action Needed"
+msgstr "Ação Necessária"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_domain__active
+msgid "Active"
+msgstr "Ativo"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_document__activity_ids
+msgid "Activities"
+msgstr "Atividades"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_document__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr ""
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_document__activity_state
+msgid "Activity State"
+msgstr "Estado Atividade"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_document__activity_type_icon
+msgid "Activity Type Icon"
+msgstr ""
+
+#. module: account_edi_efatura
+#: model:ir.model,name:account_edi_efatura.model_account_debit_note
+msgid "Add Debit Note wizard"
+msgstr "Assistente de nota de débito"
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.account_move_efatura_extended_form
+msgid "Add a line"
+msgstr "Adicionar uma linha"
+
+#. module: account_edi_efatura
+#: model_terms:ir.actions.act_window,help:account_edi_efatura.act_open_efatura_domain_type_view
+msgid "Add a new domain type."
+msgstr "Adicionar novo tipo de domínio."
+
+#. module: account_edi_efatura
+#: model_terms:ir.actions.act_window,help:account_edi_efatura.act_open_efatura_domain_view
+msgid "Add a new domain."
+msgstr "Adicionar novo domínio."
+
+#. module: account_edi_efatura
+#: model_terms:ir.actions.act_window,help:account_edi_efatura.act_open_account_efatura_udn_event_view
+msgid "Add a new event."
+msgstr "Adicionar novo evento."
+
+#. module: account_edi_efatura
+#: model_terms:ir.actions.act_window,help:account_edi_efatura.act_open_efatura_led_view
+msgid "Add a new led."
+msgstr "Adicionar novo LED."
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.account_move_efatura_extended_form
+msgid "Add a note"
+msgstr "Adicionar uma nota"
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.account_move_efatura_extended_form
+msgid "Add a section"
+msgstr "Adicionar uma secção"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_product_product__address
+#: model:ir.model.fields,field_description:account_edi_efatura.field_product_template__address
+#: model:ir.model.fields,field_description:account_edi_efatura.field_tms_room__address
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.view_cv_transport_document_form
+msgid "Address"
+msgstr "Endereço"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_route__address_code
+msgid "Address Code"
+msgstr "Código Endereço"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_route__address_detail
+msgid "Address Detail"
+msgstr "Detalhe do Endereço"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_product_product__address_mandatory
+#: model:ir.model.fields,field_description:account_edi_efatura.field_product_template__address_mandatory
+#: model:ir.model.fields,field_description:account_edi_efatura.field_tms_room__address_mandatory
+msgid "Address Mandatory"
+msgstr "Endereço Obrigatório"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_route__address_name
+msgid "Address Name"
+msgstr "Nome Endereço"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,help:account_edi_efatura.field_cv_transport_route__address_code
+msgid "Address code assigned by the e-Fatura platform, when applicable."
+msgstr "Código de endereço atribuído pela plataforma e-Fatura, quando aplicável."
+
+#. module: account_edi_efatura
+#: model:ir.model.fields.selection,name:account_edi_efatura.selection__cv_transport_route__transport_mode_code__4
+msgid "Air"
+msgstr "Ar"
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.account_move_efatura_extended_form
+msgid "Amount"
+msgstr "Montante"
+
+#. module: account_edi_efatura
+#. odoo-python
+#: code:addons/account_edi_efatura/models/account_move.py:0
+#: code:addons/account_edi_efatura/wizard/search_nif.py:0
+#: code:addons/account_edi_efatura/wizard/update_partner_name.py:0
+msgid "An error ocurred calling the service to validate NIF name!"
+msgstr "Ocorreu um erro ao chamar o serviço para validar o nome NIF!"
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.account_move_efatura_extended_form
+msgid "Analytic"
+msgstr "Analítica"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields.selection,name:account_edi_efatura.selection__account_move__dfe_issue_status__annulled
+#: model:ir.model.fields.selection,name:account_edi_efatura.selection__account_payment__dfe_payment_issue_status__annulled
+#: model:ir.model.fields.selection,name:account_edi_efatura.selection__cv_transport_document__dfe_issue_status__annulled
+msgid "Annulled"
+msgstr "Anulado"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_payment__dfe_rent_asset_id
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_payment_register__dfe_rent_asset_id
+msgid "Asset"
+msgstr "Ativo"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,help:account_edi_efatura.field_cv_transport_document__picking_id
+msgid "Associated transfer (optional)"
+msgstr ""
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_efatura_document__attachment_id
+msgid "Attachment"
+msgstr "Anexo"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_document__message_attachment_count
+msgid "Attachment Count"
+msgstr "Nº Anexos"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_efatura_request__authorization_code
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_efatura_udn_event__authorization_code
+msgid "Authorization Code"
+msgstr "Código de Autorização"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_efatura_request__authorization_datetime
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_efatura_udn_event__authorization_datetime
+msgid "Authorization Datetime"
+msgstr "Data e Hora de Autorização"
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.report_dfa
+msgid "Authorization Pending"
+msgstr "Autorização Pendente"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,help:account_edi_efatura.field_efatura_test_invoice_wizard__post_invoices
+msgid "Automatically post generated invoices."
+msgstr "Publicar automaticamente as faturas geradas."
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.report_dfa
+msgid "Bacon Burger"
+msgstr ""
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_res_company__dfe_base_req_url
+#: model:ir.model.fields,field_description:account_edi_efatura.field_res_config_settings__dfe_base_req_url
+msgid "Base Req URL"
+msgstr "URL Base"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_route__building_floor
+msgid "Building Floor"
+msgstr "Piso do Edifício"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_route__building_name
+msgid "Building Name"
+msgstr "Nome do Edifício"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_route__building_number
+msgid "Building Number"
+msgstr "Nº do Edifício"
+
+#. module: account_edi_efatura
+#: model:ir.ui.menu,name:account_edi_efatura.menu_cv_efatura_root
+msgid "Cabo Verde e-Fatura"
+msgstr ""
+
+#. module: account_edi_efatura
+#: model:ir.model,name:account_edi_efatura.model_cv_transport_document
+msgid "Cabo Verde e-Fatura Transport Document"
+msgstr "Documento de Transporte e-Fatura de Cabo Verde"
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.view_efatura_test_invoice_wizard_form
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.wizard_efatura_nif_search_form
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.wizard_view_efatura_contingency
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.wizard_view_efatura_event
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.wizard_view_efatura_event_udn
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.wizard_view_efatura_update_partner_names_event_form
+msgid "Cancel"
+msgstr "Cancelar"
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.account_move_efatura_extended_form
+msgid "Cancel Entry"
+msgstr "Cancelar Movimento"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields.selection,name:account_edi_efatura.selection__account_efatura_document__state__cancelled
+msgid "Cancelled"
+msgstr "Cancelado"
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.account_move_efatura_extended_form
+msgid "Catalog"
+msgstr "Catálogo"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_product_product__categ_code
+#: model:ir.model.fields,field_description:account_edi_efatura.field_product_template__categ_code
+#: model:ir.model.fields,field_description:account_edi_efatura.field_tms_room__categ_code
+msgid "Category Code"
+msgstr "Código Categoria"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_route__city
+msgid "City"
+msgstr "Cidade"
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.report_dfa
+msgid "Client"
+msgstr "Cliente"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_res_company__dfe_client_id
+#: model:ir.model.fields,field_description:account_edi_efatura.field_res_config_settings__dfe_client_id
+msgid "Client ID"
+msgstr "ID Cliente"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_res_company__dfe_client_secret
+#: model:ir.model.fields,field_description:account_edi_efatura.field_res_config_settings__dfe_client_secret
+msgid "Client Secret"
+msgstr "Segredo Cliente"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_domain_type__code
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_led__code
+#: model:ir.model.fields,field_description:account_edi_efatura.field_product_category__code
+msgid "Code"
+msgstr "Código"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_bank_statement_line__code_uid
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_move__code_uid
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_document__code_uid
+msgid "Code IUD"
+msgstr "Código IUD"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_tax__dfe_code_type_tax_id
+msgid "Code Type Tax"
+msgstr "Cód. Tipo Imposto"
+
+#. module: account_edi_efatura
+#: model:ir.model,name:account_edi_efatura.model_res_company
+msgid "Companies"
+msgstr "Empresas"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_efatura_udn_event__company_id
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_document__company_id
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_contingency__company_id
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_event__company_id
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_led__company_id
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_test_invoice_wizard__company_id
+msgid "Company"
+msgstr "Empresa"
+
+#. module: account_edi_efatura
+#: model:ir.model,name:account_edi_efatura.model_res_config_settings
+msgid "Config Settings"
+msgstr "Configurações"
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.wizard_view_efatura_contingency
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.wizard_view_efatura_event
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.wizard_view_efatura_event_udn
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.wizard_view_efatura_update_partner_names_event_form
+msgid "Confirm"
+msgstr "Confirmar"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields.selection,name:account_edi_efatura.selection__cv_transport_document__transport_document_type_code__4
+msgid "Consignment Guide"
+msgstr "Guia de Consignação"
+
+#. module: account_edi_efatura
+#: model:ir.model,name:account_edi_efatura.model_res_partner
+msgid "Contact"
+msgstr "Contacto"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields.selection,name:account_edi_efatura.selection__cv_transport_document__issue_mode__2
+msgid "Contingency"
+msgstr "Contingência"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_bank_statement_line__dfe_contingency_desc_mandatory
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_move__dfe_contingency_desc_mandatory
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_payment__dfe_contingency_desc_mandatory
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_document__dfe_contingency_desc_mandatory
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_contingency__dfe_contingency_desc_mandatory
+msgid "Contingency Description Mandatory"
+msgstr "Descrição de Contingência Obrigatória"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_bank_statement_line__dfe_contingency_id_mandatory
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_move__dfe_contingency_id_mandatory
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_payment__dfe_contingency_id_mandatory
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_document__dfe_contingency_id_mandatory
+msgid "Contingency Mandatory"
+msgstr "Contingência Obrigatória"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_bank_statement_line__dfe_contingency_id
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_move__dfe_contingency_id
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_payment__dfe_contingency_id
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_document__dfe_contingency_id
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_contingency__dfe_contingency_id
+msgid "Contingency Reason"
+msgstr "Motivo de Contingência"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_bank_statement_line__dfe_contingency_description
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_move__dfe_contingency_description
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_payment__dfe_contingency_description
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_document__dfe_contingency_description
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_contingency__dfe_contingency_description
+msgid "Contingency Reason Description"
+msgstr "Descrição de Motivo de Contingência"
+
+#. module: account_edi_efatura
+#. odoo-python
+#: code:addons/account_edi_efatura/wizard/contingency.py:0
+msgid "Contingency Reason Description Must have at least 10 characters!"
+msgstr ""
+"A descrição do motivo da emissão em contingência deve ter no mínimo 10 "
+"caracteres!"
+
+#. module: account_edi_efatura
+#. odoo-python
+#: code:addons/account_edi_efatura/wizard/contingency.py:0
+msgid "Contingency Reason Description missing!"
+msgstr "Descrição do motivo da emissão em contingência por preencher!"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_route__country_id
+msgid "Country"
+msgstr "País"
+
+#. module: account_edi_efatura
+#. odoo-python
+#: code:addons/account_edi_efatura/models/account_move.py:0
+#: code:addons/account_edi_efatura/models/account_payment.py:0
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.account_move_efatura_extended_form
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.account_payment_efatura_form
+msgid "Create Event"
+msgstr "Criar Evento"
+
+#. module: account_edi_efatura
+#. odoo-python
+#: code:addons/account_edi_efatura/models/account_move.py:0
+msgid "Create Return Note"
+msgstr "Criar Nota de Devolução"
+
+#. module: account_edi_efatura
+#: model_terms:ir.actions.act_window,help:account_edi_efatura.action_move_out_invoice_receipt_type
+msgid "Create a customer invoice-receipt"
+msgstr "Criar Fatura-Recibo de cliente"
+
+#. module: account_edi_efatura
+#: model_terms:ir.actions.act_window,help:account_edi_efatura.action_move_out_return_note_type
+msgid "Create a customer return note"
+msgstr "Criar Nota de Devolução de cliente"
+
+#. module: account_edi_efatura
+#: model_terms:ir.actions.act_window,help:account_edi_efatura.action_move_out_invoice_sales_slip_type
+msgid "Create a customer sales receipts"
+msgstr "Criar Talão de Venda de cliente"
+
+#. module: account_edi_efatura
+#: model_terms:ir.actions.act_window,help:account_edi_efatura.action_move_out_invoice_receipt_type
+msgid ""
+"Create invoices-receipts, register payments and keep track of the "
+"discussions with your customers."
+msgstr ""
+"Crie faturas-recibos, registe pagamentos e acompanhe as "
+"discussões com os seus clientes."
+
+#. module: account_edi_efatura
+#: model_terms:ir.actions.act_window,help:account_edi_efatura.action_move_out_return_note_type
+msgid ""
+"Create return notes, register payments and keep track of the discussions "
+"with your customers."
+msgstr ""
+"Crie notas de devolução, registe pagamentos e acompanhe as "
+"discussões com os seus clientes."
+
+#. module: account_edi_efatura
+#: model_terms:ir.actions.act_window,help:account_edi_efatura.action_move_out_invoice_sales_slip_type
+msgid ""
+"Create sales receipts, register payments and keep track of the discussions "
+"with your customers."
+msgstr ""
+"Crie talões de venda, registe pagamentos e acompanhe as "
+"discussões com os seus clientes."
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,help:account_edi_efatura.field_account_move_reversal__is_return_note
+msgid "Create the reversal as an electronic return note (DVE)."
+msgstr "Crie o estorno como uma nota de devolução eletrónica (DVE)."
+
+#. module: account_edi_efatura
+#: model_terms:ir.actions.act_window,help:account_edi_efatura.action_cv_transport_document
+msgid "Create your first Transport Document"
+msgstr "Crie o seu primeiro documento de transporte"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_efatura_document__create_uid
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_efatura_request__create_uid
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_efatura_udn_event__create_uid
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_document__create_uid
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_document_line__create_uid
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_route__create_uid
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_contingency__create_uid
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_domain__create_uid
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_domain_type__create_uid
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_event__create_uid
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_led__create_uid
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_nif_search__create_uid
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_nif_search_line__create_uid
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_test_invoice_wizard__create_uid
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_update_parter_name__create_uid
+msgid "Created by"
+msgstr "Criado por"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_efatura_document__create_date
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_efatura_request__create_date
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_efatura_udn_event__create_date
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_document__create_date
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_document_line__create_date
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_route__create_date
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_contingency__create_date
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_domain__create_date
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_domain_type__create_date
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_event__create_date
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_led__create_date
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_nif_search__create_date
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_nif_search_line__create_date
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_test_invoice_wizard__create_date
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_update_parter_name__create_date
+msgid "Created on"
+msgstr "Criado em"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_document__currency_id
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_document_line__currency_id
+msgid "Currency"
+msgstr "Moeda"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_test_invoice_wizard__partner_id
+msgid "Customer"
+msgstr "Cliente"
+
+#. module: account_edi_efatura
+#. odoo-python
+#: code:addons/account_edi_efatura/models/account_move.py:0
+#: code:addons/account_edi_efatura/models/account_payment.py:0
+#: code:addons/account_edi_efatura/wizard/account_payment_register.py:0
+msgid "Customer Address has more than 100 characters!"
+msgstr "O endereço do cliente tem mais de 100 caracteres! "
+
+#. module: account_edi_efatura
+#. odoo-python
+#: code:addons/account_edi_efatura/models/account_move.py:0
+#: code:addons/account_edi_efatura/models/account_payment.py:0
+#: code:addons/account_edi_efatura/wizard/account_payment_register.py:0
+msgid "Customer Contacts missing!"
+msgstr "Falta adicionar um contato do cliente!"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields.selection,name:account_edi_efatura.selection__account_payment_register__move_type__out_refund
+msgid "Customer Credit Note"
+msgstr "Nota de Crédito de Cliente"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields.selection,name:account_edi_efatura.selection__account_payment_register__move_type__out_invoice
+msgid "Customer Invoice"
+msgstr "Fatura de Cliente"
+
+#. module: account_edi_efatura
+#. odoo-python
+#: code:addons/account_edi_efatura/models/account_move.py:0
+#: code:addons/account_edi_efatura/models/account_payment.py:0
+#: code:addons/account_edi_efatura/wizard/account_payment_register.py:0
+msgid ""
+"Customer Mobile has more than 20 digits! Please, insert only one number and "
+"remove spaces and other special characters."
+msgstr ""
+"O telemóvel do cliente tem mais de 20 dígitos! Por favor, insira apenas um "
+"número e remova os espaços e outros caracteres especiais."
+
+#. module: account_edi_efatura
+#. odoo-python
+#: code:addons/account_edi_efatura/models/account_move.py:0
+#: code:addons/account_edi_efatura/models/account_payment.py:0
+#: code:addons/account_edi_efatura/wizard/account_payment_register.py:0
+msgid ""
+"Customer Phone has more than 20 digits! Please, insert only one number and "
+"remove spaces and other special characters."
+msgstr ""
+"O telefone do cliente tem mais de 20 dígitos! Por favor, insira apenas um "
+"número e remova os espaços e outros caracteres especiais."
+
+#. module: account_edi_efatura
+#. odoo-python
+#: code:addons/account_edi_efatura/models/account_move.py:0
+#: code:addons/account_edi_efatura/models/account_payment.py:0
+#: code:addons/account_edi_efatura/wizard/account_payment_register.py:0
+msgid "Customer TIN missing!"
+msgstr "NIF do cliente por preencher!"
+
+#. module: account_edi_efatura
+#. odoo-python
+#: code:addons/account_edi_efatura/models/account_move.py:0
+#: code:addons/account_edi_efatura/models/account_payment.py:0
+#: code:addons/account_edi_efatura/wizard/account_payment_register.py:0
+msgid "Customer Website has more than 256 characters!"
+msgstr "O website do cliente tem mais de 256 caracteres!"
+
+#. module: account_edi_efatura
+#. odoo-python
+#: code:addons/account_edi_efatura/models/account_move.py:0
+#: code:addons/account_edi_efatura/models/account_payment.py:0
+#: code:addons/account_edi_efatura/wizard/account_payment_register.py:0
+msgid "Customer address missing!"
+msgstr "Endereço do cliente por preencher!"
+
+#. module: account_edi_efatura
+#. odoo-python
+#: code:addons/account_edi_efatura/models/account_move.py:0
+#: code:addons/account_edi_efatura/models/account_payment.py:0
+#: code:addons/account_edi_efatura/wizard/account_payment_register.py:0
+msgid "Customer country missing!"
+msgstr "País do cliente por preencher!"
+
+#. module: account_edi_efatura
+#. odoo-python
+#: code:addons/account_edi_efatura/models/account_move.py:0
+#: code:addons/account_edi_efatura/models/account_payment.py:0
+#: code:addons/account_edi_efatura/wizard/account_payment_register.py:0
+msgid "Customer location missing!"
+msgstr "Localização do cliente por preencher!"
+
+#. module: account_edi_efatura
+#: model:ir.actions.report,name:account_edi_efatura.action_report_dfa
+msgid "DFA"
+msgstr ""
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_res_company__dfe_dfa_footer_text
+#: model:ir.model.fields,field_description:account_edi_efatura.field_res_config_settings__dfe_dfa_footer_text
+msgid "DFA Footer Text"
+msgstr "Texto Rodapé do DFA"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_res_company__dfe_dfa_link
+#: model:ir.model.fields,field_description:account_edi_efatura.field_res_config_settings__dfe_dfa_link
+msgid "DFA Link"
+msgstr "Link DFA"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_bank_statement_line__dfe_invoice_date
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_move__dfe_invoice_date
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_document__dfe_document_date
+msgid "DFE Date"
+msgstr "Data DFE"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_bank_statement_line__dfe_document_led_id
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_move__dfe_document_led_id
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_document__dfe_document_led_id
+msgid "DFE Document LED"
+msgstr "LED DFE"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_bank_statement_line__dfe_document_type_id
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_move__dfe_document_type_id
+msgid "DFE Document Type"
+msgstr "Tipo de DFE"
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.wizard_view_efatura_event
+msgid "DFE Event"
+msgstr "Evento DFE"
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.wizard_view_efatura_event_udn
+msgid "DFE Event UDN"
+msgstr "Eventos UDN"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_bank_statement_line__dfe_issue_reason
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_move__dfe_issue_reason
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_document__dfe_issue_reason
+msgid "DFE Issue Reason"
+msgstr "Razão de Emissão do DFE"
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.view_account_move_filter_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.view_account_payment_filter_efatura
+msgid "DFE Issued"
+msgstr "DFE Emitido"
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.view_account_move_filter_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.view_account_payment_filter_efatura
+msgid "DFE Not Issued"
+msgstr "DFE Não Emitido"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_bank_statement_line__dfe_number
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_move__dfe_number
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_payment__dfe_invoice_date
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_payment__dfe_number
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_document__dfe_number
+msgid "DFE Number"
+msgstr "Nº do DFE"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_bank_statement_line__dfe_serie
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_move__dfe_serie
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_payment__dfe_serie
+msgid "DFE Serie"
+msgstr "Série do DFE"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_bank_statement_line__dfe_number_int
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_move__dfe_number_int
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_document__dfe_number_int
+msgid "DFE Serie (Integer)"
+msgstr "Série do DFE (Inteiro)"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_bank_statement_line__dfe_total_amount
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_move__dfe_total_amount
+msgid "DFE Total Amount"
+msgstr "Montante Total do DFE"
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.wizard_view_efatura_contingency
+msgid "DFE contingency"
+msgstr "Contingência do DFE"
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.view_stock_picking_tree_inherit_transport
+msgid "DT"
+msgstr ""
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.account_move_efatura_extended_form
+msgid "Date"
+msgstr "Data"
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.view_account_move_filter_efatura
+msgid "Debit Notes"
+msgstr "Notas de Débito"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,help:account_edi_efatura.field_cv_transport_document__transport_document_type_code
+msgid "Defines the type of electronic transport document."
+msgstr "Define o tipo de documento eletrónico de transporte."
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,help:account_edi_efatura.field_cv_transport_document__receiver_type_code
+msgid "Defines the type of receiver for the electronic transport document."
+msgstr "Define o tipo de destinatário para o documento de transporte eletrónico."
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_document_line__description
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.account_move_efatura_extended_form
+msgid "Description"
+msgstr "Descrição"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields.selection,name:account_edi_efatura.selection__cv_transport_document__receiver_type_code__2
+msgid "Determined receiver - non-taxable person"
+msgstr "Beneficiário determinado - pessoa não tributável"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields.selection,name:account_edi_efatura.selection__cv_transport_document__receiver_type_code__1
+msgid "Determined receiver - taxable person"
+msgstr "Beneficiário determinado - pessoa tributável"
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.account_move_efatura_extended_form
+msgid "Disc.%"
+msgstr "Desc.%"
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.view_efatura_test_invoice_wizard_form
+msgid "Discount"
+msgstr "Desconto"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_document_line__discount
+msgid "Discount (%)"
+msgstr "Desconto (%)"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_bank_statement_line__discount_total
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_move__discount_total
+msgid "Discount Total"
+msgstr "Desconto Total"
+
+#. module: account_edi_efatura
+#. odoo-python
+#: code:addons/account_edi_efatura/wizard/efatura_test_invoice_wizard.py:0
+msgid "Discount cannot be negative."
+msgstr "O desconto não pode ser negativo."
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.report_dfa
+msgid "Discount:"
+msgstr "Desconto:"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields.selection,name:account_edi_efatura.selection__cv_transport_document__transport_document_type_code__1
+msgid "Dispatch Guide"
+msgstr "Guia de Despacho"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_debit_note__display_name
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_efatura_document__display_name
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_efatura_request__display_name
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_efatura_udn_event__display_name
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_journal__display_name
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_move__display_name
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_move_line__display_name
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_move_reversal__display_name
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_payment__display_name
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_payment_register__display_name
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_tax__display_name
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_document__display_name
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_document_line__display_name
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_route__display_name
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_contingency__display_name
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_domain__display_name
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_domain_type__display_name
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_event__display_name
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_led__display_name
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_nif_search__display_name
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_nif_search_line__display_name
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_test_invoice_wizard__display_name
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_update_parter_name__display_name
+#: model:ir.model.fields,field_description:account_edi_efatura.field_product_category__display_name
+#: model:ir.model.fields,field_description:account_edi_efatura.field_product_template__display_name
+#: model:ir.model.fields,field_description:account_edi_efatura.field_res_company__display_name
+#: model:ir.model.fields,field_description:account_edi_efatura.field_res_config_settings__display_name
+#: model:ir.model.fields,field_description:account_edi_efatura.field_res_partner__display_name
+#: model:ir.model.fields,field_description:account_edi_efatura.field_stock_picking__display_name
+msgid "Display Name"
+msgstr "Nome exibido"
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.account_move_efatura_extended_form
+msgid "Doc Type/Year/Serie/Doc Number..."
+msgstr "Tipo Doc./Ano/Série/Nº Doc."
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_document_line__document_id
+msgid "Document"
+msgstr "Documento"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_document__document_delivered
+msgid "Document Delivered?"
+msgstr "Documento Entregue?"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_document__dfe_reason_id
+msgid "Document Emission Reason"
+msgstr "Motivo Emissão do Documento"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_document__dfe_issue_status
+msgid "Document Issue Status"
+msgstr "Estado Emissão do Documento"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_document__name
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.view_cv_transport_document_form
+msgid "Document Number"
+msgstr "Nº Documento"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_document__document_sent
+msgid "Document Sent?"
+msgstr "Documentoo Enviado?"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_bank_statement_line__dfe_document_type
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_efatura_udn_event__dfe_document_type_id
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_journal__dfe_doc_type_id
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_move__dfe_document_type
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_document__dfe_serie
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_event__dfe_document_type_id
+msgid "Document Type"
+msgstr "Tipo de Documento"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_journal__dfe_doc_type_code
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_document__document_type_code
+msgid "Document Type Code"
+msgstr "Código de Tipo de Documento"
+
+#. module: account_edi_efatura
+#: model_terms:ir.actions.act_window,help:account_edi_efatura.action_cv_transport_document
+msgid ""
+"Documents generated here will be sent to the DNRE in XML format\n"
+"                according to the official e-Fatura XSD of Cabo Verde."
+msgstr ""
+"Os documentos aqui gerados serão enviados para a DNRE em formato XML\n"
+" de acordo com a e-Fatura XSD oficial de Cabo Verde."
+
+#. module: account_edi_efatura
+#: model:ir.model,name:account_edi_efatura.model_efatura_domain
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_domain__domain
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.view_efatura_domain_form
+msgid "Domain"
+msgstr "Domínio"
+
+#. module: account_edi_efatura
+#: model:ir.model,name:account_edi_efatura.model_efatura_domain_type
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_domain__domain_type_id
+msgid "Domain Type"
+msgstr "Tipo de Domínio"
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.view_efatura_domain_type_form
+msgid "Domain type"
+msgstr "Tipo de Domínio"
+
+#. module: account_edi_efatura
+#: model:ir.actions.act_window,name:account_edi_efatura.act_open_efatura_domain_view
+#: model:ir.ui.menu,name:account_edi_efatura.menu_domains_sub
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.view_efatura_domain_search
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.view_efatura_domain_tree
+msgid "Domains"
+msgstr "Domínios"
+
+#. module: account_edi_efatura
+#: model:ir.ui.menu,name:account_edi_efatura.menu_domains_types_sub
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.view_efatura_domain_type_tree
+msgid "Domains Types"
+msgstr "Tipos de Domínios"
+
+#. module: account_edi_efatura
+#: model:ir.actions.act_window,name:account_edi_efatura.act_open_efatura_domain_type_view
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.view_efatura_domain_type_search
+msgid "Domains types"
+msgstr "Tipos de Domínio"
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.account_move_efatura_extended_form
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.account_payment_efatura_form
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.view_cv_transport_document_form
+msgid "Download"
+msgstr "Descarregar"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields.selection,name:account_edi_efatura.selection__cv_transport_document__state__draft
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.view_cv_transport_document_form
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.view_cv_transport_document_search
+msgid "Draft"
+msgstr "Rascunho"
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.account_move_efatura_extended_form
+msgid "Due Date"
+msgstr "Data de Vencimento"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_efatura_document__efatura_content
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_efatura_request__efatura_content
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_efatura_udn_event__efatura_content
+msgid "Efatura Content"
+msgstr "Conteúdo Efatura"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_bank_statement_line__efatura_document_ids
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_move__efatura_document_ids
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_payment__efatura_document_ids
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_document__efatura_document_ids
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.account_move_efatura_extended_form
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.account_payment_efatura_form
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.view_cv_transport_document_form
+msgid "Efatura Document"
+msgstr "Documento Efatura"
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.account_move_efatura_extended_form
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.account_payment_efatura_form
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.view_cv_transport_document_form
+msgid "Efatura Documents"
+msgstr "Documentos Efaturas"
+
+#. module: account_edi_efatura
+#: model:ir.model,name:account_edi_efatura.model_efatura_nif_search
+msgid "Efatura NIF Search"
+msgstr "Pesquisa NIF Efatura"
+
+#. module: account_edi_efatura
+#: model:ir.model,name:account_edi_efatura.model_efatura_nif_search_line
+msgid "Efatura NIF Search Lines"
+msgstr "Linhas Pesquisa NIF Efatura"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_payment__efatura_payment_requests_ids
+msgid "Efatura Payment Requests"
+msgstr "Pedidos Pagamento Efatura"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_bank_statement_line__efatura_requests_ids
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_move__efatura_requests_ids
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_document__efatura_requests_ids
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.account_move_efatura_extended_form
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.account_payment_efatura_form
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.view_cv_transport_document_form
+msgid "Efatura Requests"
+msgstr "Pedidos Efatura"
+
+#. module: account_edi_efatura
+#: model:ir.model,name:account_edi_efatura.model_efatura_test_invoice_wizard
+msgid "Efatura Test Invoice Generator"
+msgstr "Gerador de Faturas de Teste do Efatura"
+
+#. module: account_edi_efatura
+#: model:ir.model,name:account_edi_efatura.model_account_efatura_udn_event
+msgid "Efatura UDN Events"
+msgstr "Eventos UDN"
+
+#. module: account_edi_efatura
+#: model:ir.model,name:account_edi_efatura.model_efatura_contingency
+msgid "Electronic Document Contingency delivers"
+msgstr ""
+
+#. module: account_edi_efatura
+#: model:ir.model,name:account_edi_efatura.model_efatura_event
+msgid "Electronic Document Events"
+msgstr "Eventos com Documentos Eletrónicos"
+
+#. module: account_edi_efatura
+#: model:ir.model,name:account_edi_efatura.model_account_efatura_request
+msgid "Electronic Document Requests"
+msgstr "Pedidos de documentos eletrónicos"
+
+#. module: account_edi_efatura
+#: model:ir.model,name:account_edi_efatura.model_account_efatura_document
+msgid "Electronic Document for an account.move"
+msgstr ""
+
+#. module: account_edi_efatura
+#: model:ir.model.fields.selection,name:account_edi_efatura.selection__account_efatura_request__type__emission
+msgid "Emission"
+msgstr "Emissão"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_document_line__emitter_identification
+msgid "Emitter Identification"
+msgstr "Identificação do Emissor"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,help:account_edi_efatura.field_cv_transport_document_line__emitter_identification
+msgid "Emitter identification (internal product code)"
+msgstr "Identificação do Emissor (código interno do produto)"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_route__end_datetime
+msgid "End Date/Time"
+msgstr "Data/Hora Término"
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.view_cv_transport_document_form
+msgid "Entities"
+msgstr "Entidades"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_efatura_document__error
+msgid "Error"
+msgstr "Erro"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields.selection,name:account_edi_efatura.selection__account_efatura_request__type__event
+msgid "Event"
+msgstr "Evento"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_efatura_udn_event__event_issue_date
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_event__event_issue_date
+msgid "Event Date"
+msgstr "Data Evento"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_efatura_udn_event__event_end_number
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_event__event_end_number
+msgid "Event End Number"
+msgstr "Nº Máximo"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_efatura_udn_event__event_id
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_event__event_id
+msgid "Event ID"
+msgstr "ID Evento"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_efatura_udn_event__event_reason_description
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_event__event_reason_description
+msgid "Event Reason Description"
+msgstr "Motivo da emissão do evento"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_efatura_udn_event__event_start_number
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_event__event_start_number
+msgid "Event Start Number"
+msgstr "Nº Mínimo"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_efatura_request__dfe_event_type_id
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_efatura_udn_event__dfe_event_type_id
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_event__dfe_event_type_id
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_event__event_type
+msgid "Event Type"
+msgstr "Tipo de Evento"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_event__event_type_code
+msgid "Event Type Code"
+msgstr "Código Tipo de Evento"
+
+#. module: account_edi_efatura
+#: model:ir.actions.act_window,name:account_edi_efatura.wizard_efatura_event_udn_action
+msgid "Event UDN"
+msgstr "Evento UDN"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields.selection,name:account_edi_efatura.selection__cv_transport_document_line__line_type_code__i
+msgid "Exempt"
+msgstr "Isento"
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.account_move_efatura_extended_form
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.view_cv_transport_document_form
+msgid "Exempt Reason"
+msgstr "Motivo Isenção"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields.selection,name:account_edi_efatura.selection__cv_transport_document_line__line_type_code__e
+msgid "Export"
+msgstr "Exportar"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields.selection,name:account_edi_efatura.selection__account_efatura_request__state__failure
+#: model:ir.model.fields.selection,name:account_edi_efatura.selection__account_efatura_udn_event__state__failure
+msgid "Failure"
+msgstr "Falha"
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.view_cv_transport_document_form
+msgid "Fill from Transfer"
+msgstr "Preencher da Transferência"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields.selection,name:account_edi_efatura.selection__cv_transport_route__transport_mode_code__7
+msgid "Fixed Installations"
+msgstr "Instalações fixas"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_document__message_follower_ids
+msgid "Followers"
+msgstr "Seguidores"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_document__message_partner_ids
+msgid "Followers (Partners)"
+msgstr "Seguidores (Parceiros)"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,help:account_edi_efatura.field_cv_transport_document__activity_type_icon
+msgid "Font awesome icon e.g. fa-tasks"
+msgstr ""
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.view_efatura_test_invoice_wizard_form
+msgid "Generate Invoices"
+msgstr "Gerar Faturas"
+
+#. module: account_edi_efatura
+#: model:ir.actions.act_window,name:account_edi_efatura.action_efatura_test_invoice_wizard
+#: model:ir.ui.menu,name:account_edi_efatura.menu_efatura_test_invoice_wizard
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.view_efatura_test_invoice_wizard_form
+msgid "Generate Test Invoices"
+msgstr "Gerar Faturas de Teste"
+
+#. module: account_edi_efatura
+#: model:ir.ui.menu,name:account_edi_efatura.menu_generate_udn_events_sub
+msgid "Generate UDN Events"
+msgstr "Gerar Eventos UDN"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_test_invoice_wizard__generated_count
+msgid "Generated"
+msgstr "Gerado"
+
+#. module: account_edi_efatura
+#. odoo-python
+#: code:addons/account_edi_efatura/wizard/efatura_test_invoice_wizard.py:0
+msgid "Generated Invoice"
+msgstr ""
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_test_invoice_wizard__generated_invoice_ids
+msgid "Generated Invoices"
+msgstr "Faturas Geradas"
+
+#. module: account_edi_efatura
+#. odoo-python
+#: code:addons/account_edi_efatura/wizard/efatura_test_invoice_wizard.py:0
+msgid "Generated Test Invoices"
+msgstr "Gerar Faturas de Teste"
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.view_efatura_test_invoice_wizard_form
+msgid "Generation Summary"
+msgstr "Resumo da Geração"
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.report_dfa
+msgid "Group 1"
+msgstr ""
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_document__has_message
+msgid "Has Message"
+msgstr "Tem Mensagem"
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.account_move_efatura_extended_form
+msgid "History Document"
+msgstr "Documento de Histórico"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_bank_statement_line__history_document
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_move__history_document
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_document__history_document
+msgid "History Document?"
+msgstr "Documento de Histórico?"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_debit_note__id
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_efatura_document__id
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_efatura_request__id
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_efatura_udn_event__id
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_journal__id
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_move__id
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_move_line__id
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_move_reversal__id
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_payment__id
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_payment_register__id
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_tax__id
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_document__id
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_document_line__id
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_route__id
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_contingency__id
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_domain__id
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_domain_type__id
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_event__id
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_led__id
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_nif_search__id
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_nif_search_line__id
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_test_invoice_wizard__id
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_update_parter_name__id
+#: model:ir.model.fields,field_description:account_edi_efatura.field_product_category__id
+#: model:ir.model.fields,field_description:account_edi_efatura.field_product_template__id
+#: model:ir.model.fields,field_description:account_edi_efatura.field_res_company__id
+#: model:ir.model.fields,field_description:account_edi_efatura.field_res_config_settings__id
+#: model:ir.model.fields,field_description:account_edi_efatura.field_res_partner__id
+#: model:ir.model.fields,field_description:account_edi_efatura.field_stock_picking__id
+msgid "ID"
+msgstr ""
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.report_dfa
+msgid "ISSUED IN CONTINGENCY OFF"
+msgstr "EMITIDO EM CONTINGÊNCIA OFF"
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.report_dfa
+msgid "ISSUED IN OFFLINE CONTINGENCY"
+msgstr "EMITIDO EM CONTINGÊNCIA OFFLINE"
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.report_dfa
+msgid "IUC ____/________"
+msgstr ""
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_payment__code_uid
+msgid "IUD"
+msgstr ""
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_bank_statement_line__iud_referenced
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_move__iud_referenced
+msgid "IUD Referenced"
+msgstr "IUD Referenciado"
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.report_dfa
+msgid "IUD Search in:"
+msgstr "Consulta IUD em:"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_document__activity_exception_icon
+msgid "Icon"
+msgstr ""
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,help:account_edi_efatura.field_cv_transport_document__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr ""
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,help:account_edi_efatura.field_cv_transport_document__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr ""
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,help:account_edi_efatura.field_cv_transport_document__message_has_error
+#: model:ir.model.fields,help:account_edi_efatura.field_cv_transport_document__message_has_sms_error
+msgid "If checked, some messages have a delivery error."
+msgstr ""
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,help:account_edi_efatura.field_account_debit_note__journal_id
+msgid "If empty, uses the journal of the journal entry to be debited."
+msgstr ""
+"Se deixado em branco, usa o diário do lançamento de diário a ser debitado."
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,help:account_edi_efatura.field_efatura_test_invoice_wizard__quantity_integer
+msgid "If enabled, quantities will be generated as integers."
+msgstr ""
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,help:account_edi_efatura.field_efatura_test_invoice_wizard__price_integer
+msgid "If enabled, unit prices will be generated as integers."
+msgstr ""
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.view_efatura_test_invoice_wizard_form
+msgid ""
+"If no products are selected, all saleable\n"
+"                            products will be used."
+msgstr ""
+"Caso não seja selecionado nenhum produto, serão utilizados todos os produtos"
+" disponíveis para venda."
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_bank_statement_line__imported
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_move__imported
+msgid "Imported Move"
+msgstr "Movimento Importado"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields.selection,name:account_edi_efatura.selection__cv_transport_route__transport_mode_code__8
+msgid "Inland Waterway"
+msgstr "Via navegável interior"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_test_invoice_wizard__quantity_integer
+msgid "Integer Quantities"
+msgstr "Quantidades Inteiro"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_test_invoice_wizard__price_integer
+msgid "Integer Unit Prices"
+msgstr "Preços Unitários Inteiro"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields.selection,name:account_edi_efatura.selection__cv_transport_route__location_type__intermediate
+msgid "Intermediate"
+msgstr "Intermédio"
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.view_efatura_test_invoice_wizard_form
+msgid "Invoice"
+msgstr "Fatura"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_test_invoice_wizard__invoice_date
+msgid "Invoice Date"
+msgstr "Data Fatura"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_bank_statement_line__invoice_delivered
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_move__invoice_delivered
+msgid "Invoice Delivered?"
+msgstr "Fatura Entregue?"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_contingency__invoice_id
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_event__invoice_id
+msgid "Invoice ID"
+msgstr "ID Fatura"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_bank_statement_line__dfe_issue_status
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_move__dfe_issue_status
+msgid "Invoice Issue Status"
+msgstr "Estado Emissão de Fatura"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_bank_statement_line__dfe_reason_id
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_move__dfe_reason_id
+msgid "Invoice Reversal Reason"
+msgstr "Motivo Emissão NCE"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_bank_statement_line__invoice_sent
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_move__invoice_sent
+msgid "Invoice Sent?"
+msgstr "Fatura Enviada?"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_journal__invoice_receipt_payment_journal
+msgid "Invoice-Receipt Payment Journal"
+msgstr "Diário Pagamento Fatura-Recibo"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_bank_statement_line__invoice_date
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_move__invoice_date
+msgid "Invoice/Bill Date"
+msgstr "Data da Fatura/Conta"
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.view_account_move_efatura_graph
+msgid "Invoices"
+msgstr "Faturas"
+
+#. module: account_edi_efatura
+#: model:ir.actions.act_window,name:account_edi_efatura.action_move_out_invoice_receipt_type
+#: model:ir.ui.menu,name:account_edi_efatura.menu_move_out_invoice_receipt_type
+msgid "Invoices-Receipts"
+msgstr "Faturas-Recibo"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_document__message_is_follower
+msgid "Is Follower"
+msgstr "É um seguidor"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_bank_statement_line__invoice_receipt
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_move__invoice_receipt
+msgid "Is Invoice-Receipt"
+msgstr "É uma Fatura-Recibo"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_bank_statement_line__is_return_note
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_move__is_return_note
+msgid "Is Return Note"
+msgstr "É uma Nota de Devolução"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_bank_statement_line__sales_receipt
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_move__sales_receipt
+msgid "Is Sales Receipt"
+msgstr "É um Talão de Venda"
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.view_cv_transport_document_form
+msgid "Issuance"
+msgstr "Emissão"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_document__issue_date
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.view_cv_transport_document_search
+msgid "Issue Date"
+msgstr "Data Emissão"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_document__issue_mode
+msgid "Issue Mode"
+msgstr "Modo Emissão"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_document__issue_time
+msgid "Issue Time"
+msgstr "Hora Emissão"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields.selection,name:account_edi_efatura.selection__account_move__dfe_issue_status__issued
+#: model:ir.model.fields.selection,name:account_edi_efatura.selection__account_payment__dfe_payment_issue_status__issued
+#: model:ir.model.fields.selection,name:account_edi_efatura.selection__cv_transport_document__dfe_issue_status__issued
+msgid "Issued"
+msgstr "Emitido"
+
+#. module: account_edi_efatura
+#. odoo-python
+#: code:addons/account_edi_efatura/models/account_move.py:0
+#: code:addons/account_edi_efatura/models/account_payment.py:0
+#: code:addons/account_edi_efatura/wizard/account_payment_register.py:0
+msgid "Issuer Contacts missing!"
+msgstr "Falta adicionar um contato do emissor!"
+
+#. module: account_edi_efatura
+#. odoo-python
+#: code:addons/account_edi_efatura/models/account_move.py:0
+#: code:addons/account_edi_efatura/models/account_payment.py:0
+#: code:addons/account_edi_efatura/wizard/account_payment_register.py:0
+msgid "Issuer TIN missing!"
+msgstr "NIF do emissor por preencher!"
+
+#. module: account_edi_efatura
+#. odoo-python
+#: code:addons/account_edi_efatura/models/account_move.py:0
+#: code:addons/account_edi_efatura/models/account_payment.py:0
+#: code:addons/account_edi_efatura/wizard/account_payment_register.py:0
+msgid "Issuer address missing!"
+msgstr "Endereço do emissor por preencher!"
+
+#. module: account_edi_efatura
+#. odoo-python
+#: code:addons/account_edi_efatura/models/account_move.py:0
+#: code:addons/account_edi_efatura/models/account_payment.py:0
+#: code:addons/account_edi_efatura/wizard/account_payment_register.py:0
+msgid "Issuer country missing!"
+msgstr "País do emissor por preencher!"
+
+#. module: account_edi_efatura
+#. odoo-python
+#: code:addons/account_edi_efatura/models/account_move.py:0
+#: code:addons/account_edi_efatura/models/account_payment.py:0
+#: code:addons/account_edi_efatura/wizard/account_payment_register.py:0
+msgid "Issuer location missing!"
+msgstr "Localização do emissor por preencher!"
+
+#. module: account_edi_efatura
+#: model:ir.model,name:account_edi_efatura.model_account_journal
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_payment_register__journal_id
+msgid "Journal"
+msgstr "Diário"
+
+#. module: account_edi_efatura
+#: model:ir.model,name:account_edi_efatura.model_account_move
+#: model:ir.model.fields.selection,name:account_edi_efatura.selection__account_payment_register__move_type__entry
+msgid "Journal Entry"
+msgstr "Lançamento de Diário"
+
+#. module: account_edi_efatura
+#: model:ir.model,name:account_edi_efatura.model_account_move_line
+msgid "Journal Item"
+msgstr "Item do Diário"
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.account_move_efatura_extended_form
+msgid "Journal Items"
+msgstr "Ítens do Diário"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_payment__journal_led_id
+msgid "Journal LED"
+msgstr "LED do Diário"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_efatura_udn_event__led_id
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_journal__dfe_led_id
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_event__led_id
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.view_efatura_led_form
+msgid "LED"
+msgstr ""
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_journal__dfe_led_code
+msgid "LED Code"
+msgstr "Código LED"
+
+#. module: account_edi_efatura
+#: model:ir.actions.act_window,name:account_edi_efatura.act_open_efatura_led_view
+#: model:ir.model,name:account_edi_efatura.model_efatura_led
+#: model:ir.ui.menu,name:account_edi_efatura.menu_leds_sub
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.view_efatura_led_search
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.view_efatura_led_tree
+msgid "LEDs"
+msgstr ""
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_efatura_document__write_uid
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_efatura_request__write_uid
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_efatura_udn_event__write_uid
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_document__write_uid
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_document_line__write_uid
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_route__write_uid
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_contingency__write_uid
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_domain__write_uid
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_domain_type__write_uid
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_event__write_uid
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_led__write_uid
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_nif_search__write_uid
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_nif_search_line__write_uid
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_test_invoice_wizard__write_uid
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_update_parter_name__write_uid
+msgid "Last Updated by"
+msgstr "Última Atualização por"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_efatura_document__write_date
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_efatura_request__write_date
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_efatura_udn_event__write_date
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_document__write_date
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_document_line__write_date
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_route__write_date
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_contingency__write_date
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_domain__write_date
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_domain_type__write_date
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_event__write_date
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_led__write_date
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_nif_search__write_date
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_nif_search_line__write_date
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_test_invoice_wizard__write_date
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_update_parter_name__write_date
+msgid "Last Updated on"
+msgstr "Última Atualização em"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_document_line__line_type_code
+msgid "Line Type Code"
+msgstr "Código Tipo Linha"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_document__line_ids
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.view_cv_transport_document_form
+msgid "Lines"
+msgstr "Linhas"
+
+#. module: account_edi_efatura
+#. odoo-python
+#: code:addons/account_edi_efatura/models/cv_transport_document.py:0
+msgid "Lines filled"
+msgstr "Linhas preenchidas"
+
+#. module: account_edi_efatura
+#. odoo-python
+#: code:addons/account_edi_efatura/models/cv_transport_document.py:0
+msgid "Lines have been filled from the transfer."
+msgstr "As linhas foram preenchidas da transferência."
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_test_invoice_wizard__lines_per_invoice
+msgid "Lines per Invoice"
+msgstr "Linhas por Fatura"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields.selection,name:account_edi_efatura.selection__cv_transport_route__location_type__loading
+msgid "Loading"
+msgstr "Carregando"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_product_product__dfe_location_id
+#: model:ir.model.fields,field_description:account_edi_efatura.field_product_template__dfe_location_id
+#: model:ir.model.fields,field_description:account_edi_efatura.field_tms_room__dfe_location_id
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.view_cv_transport_document_form
+msgid "Location"
+msgstr "Localização"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_route__partner_id
+msgid "Location Partner"
+msgstr ""
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_route__location_type
+msgid "Location Type"
+msgstr "Localização Parceiro"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_bank_statement_line__manual_reversed_entry_id
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_move__manual_reversed_entry_id
+msgid "Manual Reversal of"
+msgstr "Reversão manual de"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields.selection,name:account_edi_efatura.selection__cv_transport_route__transport_mode_code__1
+msgid "Maritime"
+msgstr "Marítimo"
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.account_move_efatura_extended_form
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.account_payment_efatura_form
+msgid "Mark as Sent"
+msgstr "Marcar como enviado"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_test_invoice_wizard__discount_max
+msgid "Maximum Discount (%)"
+msgstr "Desconto máximo (%)"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_test_invoice_wizard__quantity_max
+msgid "Maximum Quantity"
+msgstr "Quantidade Máxima"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_test_invoice_wizard__price_max
+msgid "Maximum Unit Price"
+msgstr "Preço Unitário Máximo"
+
+#. module: account_edi_efatura
+#. odoo-python
+#: code:addons/account_edi_efatura/wizard/efatura_test_invoice_wizard.py:0
+msgid "Maximum discount cannot be lower than minimum discount."
+msgstr "O desconto máximo não pode ser inferior ao desconto mínimo."
+
+#. module: account_edi_efatura
+#. odoo-python
+#: code:addons/account_edi_efatura/wizard/efatura_test_invoice_wizard.py:0
+msgid "Maximum price cannot be lower than minimum price."
+msgstr "O preço máximo não pode ser inferior ao preço mínimo."
+
+#. module: account_edi_efatura
+#. odoo-python
+#: code:addons/account_edi_efatura/wizard/efatura_test_invoice_wizard.py:0
+msgid "Maximum quantity cannot be lower than minimum quantity."
+msgstr "A quantidade máxima não pode ser inferior à quantidade mínima."
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_efatura_request__message_code
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_efatura_udn_event__message_code
+msgid "Message Code"
+msgstr "Código Mensagem"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_efatura_request__message_datetime
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_efatura_udn_event__message_datetime
+msgid "Message Datetime"
+msgstr "Hora da Mensagem"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_document__message_has_error
+msgid "Message Delivery error"
+msgstr ""
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_efatura_request__message_description
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_efatura_udn_event__message_description
+msgid "Message Description"
+msgstr "Descrição da Mensagem"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_efatura_request__message_source
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_efatura_udn_event__message_source
+msgid "Message Source"
+msgstr "Origem da Mensagem"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_efatura_request__message_type
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_efatura_udn_event__message_type
+msgid "Message Type"
+msgstr "Tipo de Mensagem"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_document__message_ids
+msgid "Messages"
+msgstr "Mensagens"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_test_invoice_wizard__discount_min
+msgid "Minimum Discount (%)"
+msgstr "Desconto Mínimo (%)"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_test_invoice_wizard__quantity_min
+msgid "Minimum Quantity"
+msgstr "Quantidade Mínima"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_test_invoice_wizard__price_min
+msgid "Minimum Unit Price"
+msgstr "Preço Unitário Mínimo"
+
+#. module: account_edi_efatura
+#. odoo-python
+#: code:addons/account_edi_efatura/wizard/efatura_test_invoice_wizard.py:0
+msgid "Minimum price cannot be negative."
+msgstr "Preço mínimo não pode ser negativo."
+
+#. module: account_edi_efatura
+#. odoo-python
+#: code:addons/account_edi_efatura/wizard/efatura_test_invoice_wizard.py:0
+msgid "Minimum quantity must be greater than zero."
+msgstr "Quantidade mínima deve ser maior do que zero."
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_efatura_document__move_id
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_efatura_request__move_id
+msgid "Move"
+msgstr "Movimento"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_payment_register__move_type
+msgid "Move Type"
+msgstr "Tipo de Movimento"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields.selection,name:account_edi_efatura.selection__cv_transport_route__transport_mode_code__6
+msgid "Multimodal"
+msgstr ""
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_document__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr ""
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_nif_search__nif
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_nif_search_line__tax_id
+msgid "NIF"
+msgstr ""
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_res_company__dfe_nif_search_url
+#: model:ir.model.fields,field_description:account_edi_efatura.field_res_config_settings__dfe_nif_search_url
+msgid "NIF SEARCH URL"
+msgstr "URL Pesquisa NIF"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_nif_search_line__nif_search_id
+msgid "NIF Search"
+msgstr "Pesquisa de NIF"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_nif_search__search_nif_line
+msgid "NIF Search Results"
+msgstr "Resultados Pesquisa de NIF"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_efatura_document__name
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_domain__name
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_domain_type__name
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_led__name
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_nif_search__name
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_nif_search_line__name
+msgid "Name"
+msgstr "Nome"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_res_partner__name_old
+#: model:ir.model.fields,field_description:account_edi_efatura.field_res_users__name_old
+#: model:ir.model.fields,field_description:account_edi_efatura.field_tms_property__name_old
+msgid "Name Old"
+msgstr "Nome Antigo"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_document_line__net_total
+msgid "Net Total"
+msgstr "Total Líquido"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_document__activity_calendar_event_id
+msgid "Next Activity Calendar Event"
+msgstr ""
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_document__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr ""
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_document__activity_summary
+msgid "Next Activity Summary"
+msgstr ""
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_document__activity_type_id
+msgid "Next Activity Type"
+msgstr ""
+
+#. module: account_edi_efatura
+#. odoo-python
+#: code:addons/account_edi_efatura/wizard/efatura_test_invoice_wizard.py:0
+msgid "No saleable products were found. Please select at least one product."
+msgstr "Nenhum produto à venda foi encontrado. Selecione pelo menos um produto."
+
+#. module: account_edi_efatura
+#: model:ir.model.fields.selection,name:account_edi_efatura.selection__cv_transport_document__issue_mode__1
+#: model:ir.model.fields.selection,name:account_edi_efatura.selection__cv_transport_document_line__line_type_code__n
+msgid "Normal"
+msgstr ""
+
+#. module: account_edi_efatura
+#: model:ir.model.fields.selection,name:account_edi_efatura.selection__account_move__dfe_issue_status__not_issued
+#: model:ir.model.fields.selection,name:account_edi_efatura.selection__account_payment__dfe_payment_issue_status__not_issued
+#: model:ir.model.fields.selection,name:account_edi_efatura.selection__cv_transport_document__dfe_issue_status__not_issued
+msgid "Not Issued"
+msgstr "Não Emitido"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields.selection,name:account_edi_efatura.selection__cv_transport_route__transport_mode_code__0
+msgid "Not Specified"
+msgstr "Não Especificado"
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.account_move_efatura_extended_form
+msgid "Note"
+msgstr "Nota"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_document__notes
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_route__notes
+msgid "Notes"
+msgstr "Notas"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_document__message_needaction_counter
+msgid "Number of Actions"
+msgstr ""
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_test_invoice_wizard__invoice_count
+msgid "Number of Invoices"
+msgstr "Nº de Ações"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_document__message_has_error_counter
+msgid "Number of errors"
+msgstr "Nº de Erros"
+
+#. module: account_edi_efatura
+#. odoo-python
+#: code:addons/account_edi_efatura/wizard/efatura_test_invoice_wizard.py:0
+msgid "Number of invoices must be greater than zero."
+msgstr "O número de faturas deve ser superior a zero."
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.report_dfa
+msgid "Number of items:"
+msgstr "Nº de Itens"
+
+#. module: account_edi_efatura
+#. odoo-python
+#: code:addons/account_edi_efatura/wizard/efatura_test_invoice_wizard.py:0
+msgid "Number of lines must be greater than zero."
+msgstr "O número de linhas deve ser superior a zero."
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,help:account_edi_efatura.field_cv_transport_document__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr ""
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,help:account_edi_efatura.field_cv_transport_document__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr ""
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_bank_statement_line__invoice_number_old
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_move__invoice_number_old
+msgid "Old Document Number"
+msgstr "Nº Doc. Antigo"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_bank_statement_line__is_old_document
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_debit_note__is_old_document
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_move__is_old_document
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_move_reversal__is_old_document
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_payment__is_old_document
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_document__is_old_document
+msgid "Old Document?"
+msgstr "Documento Antigo?"
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.view_efatura_test_invoice_wizard_form
+msgid "Options"
+msgstr "Opções"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_domain__ordering
+msgid "Ordering"
+msgstr "Ordem"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields.selection,name:account_edi_efatura.selection__cv_transport_document__transport_document_type_code__3
+msgid "Own Assets Movement Guide"
+msgstr "Guia de Movimentação de Ativos Próprios"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,help:account_edi_efatura.field_cv_transport_route__partner_id
+msgid "Partner associated with this transport location."
+msgstr "Parceiro associado a este local de transporte."
+
+#. module: account_edi_efatura
+#: model:ir.model,name:account_edi_efatura.model_account_payment_register
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.account_move_efatura_extended_form
+msgid "Pay"
+msgstr "Pagar"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_efatura_document__payment_id
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_efatura_request__payment_id
+msgid "Payment"
+msgstr "Pagamento"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_contingency__payment_id
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_event__payment_id
+msgid "Payment ID"
+msgstr "ID Pagamento"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_payment__dfe_payment_issue_status
+msgid "Payment Issue Status"
+msgstr "Estado Emissão Pagamento"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_bank_statement_line__payment_journal_id
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_move__payment_journal_id
+msgid "Payment Journal"
+msgstr "Diário de Pagamento"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_payment__payment_sent
+msgid "Payment Sent?"
+msgstr "Pagamento Enviado?"
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.account_move_efatura_extended_form
+msgid "Payment Terms"
+msgstr "Termos de Pagamento"
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.account_move_efatura_extended_form
+msgid "Payment terms"
+msgstr "Termos de Pagamento"
+
+#. module: account_edi_efatura
+#. odoo-python
+#: code:addons/account_edi_efatura/wizard/account_payment_register.py:0
+#: model:ir.model,name:account_edi_efatura.model_account_payment
+msgid "Payments"
+msgstr "Pagamentos"
+
+#. module: account_edi_efatura
+#. odoo-python
+#: code:addons/account_edi_efatura/models/cv_transport_document.py:0
+msgid "Please select a transfer first."
+msgstr "Por favor, selecione primeiro uma forma de transferência."
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_test_invoice_wizard__post_invoices
+msgid "Post Invoices"
+msgstr "Publicar Faturas"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields.selection,name:account_edi_efatura.selection__cv_transport_route__transport_mode_code__5
+msgid "Postal"
+msgstr ""
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_route__postal_code
+msgid "Postal Code"
+msgstr "Código Postal"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,help:account_edi_efatura.field_efatura_test_invoice_wizard__reference_prefix
+msgid "Prefix used in the invoice reference field."
+msgstr ""
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.view_account_move_filter_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.view_account_payment_filter_efatura
+msgid "Previous Month"
+msgstr "Mês Anterior"
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.account_move_efatura_extended_form
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.view_efatura_test_invoice_wizard_form
+msgid "Price"
+msgstr "Preço"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_document_line__price
+msgid "Price (after discount)"
+msgstr "Preço (após desconto)"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_document_line__price_extension
+msgid "Price Extension"
+msgstr ""
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.account_move_efatura_extended_form
+msgid "Print DFA"
+msgstr "Imprimir DFA"
+
+#. module: account_edi_efatura
+#: model:ir.model,name:account_edi_efatura.model_product_template
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_document_line__product_id
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.view_account_move_filter_efatura
+msgid "Product"
+msgstr "Produto"
+
+#. module: account_edi_efatura
+#. odoo-python
+#: code:addons/account_edi_efatura/models/account_move.py:0
+msgid "Product %s is missing internal reference"
+msgstr "Produto %s não tem o código preenchido!"
+
+#. module: account_edi_efatura
+#: model:ir.ui.menu,name:account_edi_efatura.menu_product_category_config_efatura
+msgid "Product Categories"
+msgstr "Categorias de Produtos"
+
+#. module: account_edi_efatura
+#: model:ir.model,name:account_edi_efatura.model_product_category
+msgid "Product Category"
+msgstr "Categoria de Artigo"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_test_invoice_wizard__product_ids
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.view_efatura_test_invoice_wizard_form
+msgid "Products"
+msgstr "Produtos"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,help:account_edi_efatura.field_efatura_test_invoice_wizard__product_ids
+msgid "Products that can be randomly selected for invoice lines."
+msgstr "Produtos que podem ser selecionados aleatoriamente para linhas de fatura."
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.account_move_efatura_extended_form
+msgid "Professional %"
+msgstr "Profissional %"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields.selection,name:account_edi_efatura.selection__account_payment_register__move_type__in_receipt
+msgid "Purchase Receipt"
+msgstr "Recibo de Compra"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_bank_statement_line__qr_code
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_move__qr_code
+msgid "QR Code"
+msgstr "Código QR"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_document_line__quantity
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.view_efatura_test_invoice_wizard_form
+msgid "Quantity"
+msgstr "Quantidade"
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.account_move_efatura_extended_form
+msgid "Quantity:"
+msgstr "Quantidade:"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields.selection,name:account_edi_efatura.selection__cv_transport_route__transport_mode_code__2
+msgid "Rail"
+msgstr "Ferrovia"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_test_invoice_wizard__discount_enabled
+msgid "Random Discount"
+msgstr "Desconto Aleatório"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_document__rating_ids
+msgid "Ratings"
+msgstr "Classificações"
+
+#. module: account_edi_efatura
+#. odoo-python
+#: code:addons/account_edi_efatura/wizard/account_debit_note.py:0
+msgid "Reason must have at least 10 characters."
+msgstr "O motivo deve conter pelo menos 10 caracteres"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_move_line__dfe_reason_not_settlement_tax_id
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_move_line__dfe_reason_not_settlement_tax_mandatory
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_document_line__dfe_reason_not_settlement_tax_id
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_document_line__dfe_reason_not_settlement_tax_mandatory
+msgid "Reasons for Non-Settlement of Tax"
+msgstr "Motivos para isenção de imposto"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_payment__dfe_receipt_type_id
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_payment_register__dfe_receipt_type_id
+msgid "Receipt Type"
+msgstr "Tipo de Recibo"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_payment__dfe_receipt_type_code
+msgid "Receipt Type Code"
+msgstr "Código Tipo Recibo"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_document__partner_id
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.view_cv_transport_document_search
+msgid "Receiver"
+msgstr "Recetor"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_document__receiver_type_code
+msgid "Receiver Type"
+msgstr "Tipo Recetor"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_payment__dfe_reference_period
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_payment_register__dfe_reference_period
+msgid "Reference Period"
+msgstr "Período de Referência"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_test_invoice_wizard__reference_prefix
+msgid "Reference Prefix"
+msgstr "Prefixo Referência"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_bank_statement_line__references_iud
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_move__references_iud
+msgid "Reference a IUD Document"
+msgstr "Referencia um DFE"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_route__region
+msgid "Region"
+msgstr "Região"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields.selection,name:account_edi_efatura.selection__cv_transport_document__state__rejected
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.view_cv_transport_document_form
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.view_cv_transport_document_search
+msgid "Rejected"
+msgstr "Rejeitado"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_payment__dfe_rent_fields_mandatory
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_payment_register__dfe_rent_fields_mandatory
+msgid "Rent Fields Mandatory"
+msgstr "Campos Renda Obrigatórios"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_payment__dfe_rent_purpose_id
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_payment_register__dfe_rent_purpose_id
+msgid "Rent Purpose"
+msgstr "Finalidade de Renda "
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_bank_statement_line__repository_pe
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_move__repository_pe
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_payment__repository_pe
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_document__repository_pe
+#: model:ir.model.fields,field_description:account_edi_efatura.field_res_company__dfe_repository_pe
+#: model:ir.model.fields,field_description:account_edi_efatura.field_res_config_settings__dfe_repository_pe
+msgid "Repository PE"
+msgstr "Repositório PE"
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.account_move_efatura_extended_form
+msgid "Reset to Draft"
+msgstr "Enviar para Rascunho"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_document__activity_user_id
+msgid "Responsible User"
+msgstr "Utilizador Responsável"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields.selection,name:account_edi_efatura.selection__cv_transport_document__transport_document_type_code__5
+msgid "Return Guide issued by the customer"
+msgstr "Guia de Devolução emitido pelo cliente"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_move_reversal__is_return_note
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.account_move_efatura_extended_form
+msgid "Return Note"
+msgstr "Nota de Devolução"
+
+#. module: account_edi_efatura
+#: model:ir.actions.act_window,name:account_edi_efatura.action_move_out_return_note_type
+#: model:ir.ui.menu,name:account_edi_efatura.menu_move_out_return_note_type
+msgid "Return Notes"
+msgstr "Notas de Devolução"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_debit_note__reason_id
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_move_reversal__reason_id
+msgid "Reversal Reason"
+msgstr "Motivo de Reversão"
+
+#. module: account_edi_efatura
+#. odoo-python
+#: code:addons/account_edi_efatura/wizard/account_move_reversal.py:0
+msgid "Reversal Reason must have at least 10 characters."
+msgstr ""
+"O motivo da emissão da nota de crédito deve conter pelo menos 10 caracteres"
+
+#. module: account_edi_efatura
+#. odoo-python
+#: code:addons/account_edi_efatura/wizard/account_move_reversal.py:0
+msgid "Reversal of: %(move_name)s, %(reason)s"
+msgstr "Reversão de: %(move_name)s, %(reason)s"
+
+#. module: account_edi_efatura
+#. odoo-python
+#: code:addons/account_edi_efatura/wizard/account_move_reversal.py:0
+msgid "Reversal of: %s"
+msgstr "Reversão de: %s"
+
+
+#. module: account_edi_efatura
+#: model:ir.model.fields.selection,name:account_edi_efatura.selection__cv_transport_route__transport_mode_code__3
+msgid "Road"
+msgstr "Estrada"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_document__route_count
+msgid "Route Locations"
+msgstr "Locais da Rota"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_document__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr ""
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_test_invoice_wizard__journal_id
+msgid "Sales Journal"
+msgstr "Diário de Vendas"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields.selection,name:account_edi_efatura.selection__account_payment_register__move_type__out_receipt
+msgid "Sales Receipt"
+msgstr "Talões de Venda"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_journal__sales_receipt_payment_journal
+msgid "Sales Receipt Payment Journal"
+msgstr "Diário Pagamento do Talão"
+
+#. module: account_edi_efatura
+#: model:ir.actions.act_window,name:account_edi_efatura.action_move_out_invoice_sales_slip_type
+msgid "Sales Receipts"
+msgstr "Talões de Venda"
+
+#. module: account_edi_efatura
+#: model:ir.ui.menu,name:account_edi_efatura.menu_move_out_sales_slip_type
+msgid "Sales Slips"
+msgstr "Talões de Venda"
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.wizard_efatura_nif_search_form
+msgid "Search"
+msgstr "Pesquisar"
+
+#. module: account_edi_efatura
+#: model:ir.actions.act_window,name:account_edi_efatura.wizard_efatura_nif_search_action
+#: model:ir.ui.menu,name:account_edi_efatura.menu_update_search_nif_sub
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.wizard_efatura_nif_search_form
+msgid "Search NIF"
+msgstr "Pesquisa de NIF"
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.wizard_efatura_nif_search_form
+msgid "Search Results"
+msgstr "Resultados Pesquisa"
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.view_cv_transport_document_search
+msgid "Search Transport Documents"
+msgstr "Pesquisar Documentos de Transporte"
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.account_move_efatura_extended_form
+msgid "Section"
+msgstr "Secção"
+
+#. module: account_edi_efatura
+#. odoo-python
+#: code:addons/account_edi_efatura/models/account_move.py:0
+#: code:addons/account_edi_efatura/models/account_payment.py:0
+#: code:addons/account_edi_efatura/models/cv_transport_document.py:0
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.account_move_efatura_extended_form
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.account_payment_efatura_form
+msgid "Send DFE"
+msgstr "Envio em Contingência"
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.account_payment_efatura_form
+msgid "Send DFE Online"
+msgstr "Enviar DFE Online"
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.view_cv_transport_document_form
+msgid "Send DFE in contingency"
+msgstr "Enviar DFE em contingência"
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.view_cv_transport_document_form
+msgid "Send to DNRE"
+msgstr "Enviar à DNRE"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields.selection,name:account_edi_efatura.selection__account_efatura_document__state__sent
+#: model:ir.model.fields.selection,name:account_edi_efatura.selection__cv_transport_document__state__sent
+msgid "Sent"
+msgstr "Enviado"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_document_line__sequence
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_route__sequence
+msgid "Sequence"
+msgstr "Sequência"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_led__serie
+msgid "Serie"
+msgstr "Série"
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.report_dfa
+msgid "Serie:"
+msgstr "Série:"
+
+#. module: account_edi_efatura
+#: model:ir.actions.act_window,name:account_edi_efatura.action_account_edi_efatura_config
+msgid "Settings"
+msgstr "Definições"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_domain__shortdesc
+msgid "Short description"
+msgstr "Descrição Curta"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_domain__shortcut
+msgid "Shortcut"
+msgstr "Atalho"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_bank_statement_line__show_cancel_button
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_move__show_cancel_button
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_payment__show_cancel_payment_button
+msgid "Show Cancel Button"
+msgstr "Mostrar Botão Cancelar"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_payment__show_online_payment_button
+msgid "Show Payment Button"
+msgstr "Mostrar Botão Pagamento"
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.account_edi_efatura_res_config_settings_form_account_inherit
+msgid "Software and Endpoints"
+msgstr "Software e Endpoints"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_res_company__software_code
+#: model:ir.model.fields,field_description:account_edi_efatura.field_res_config_settings__software_code
+msgid "Sofware Code"
+msgstr "Código Software"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_res_company__software_name
+#: model:ir.model.fields,field_description:account_edi_efatura.field_res_config_settings__software_name
+msgid "Sofware Name"
+msgstr "Nome Software"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_res_company__software_version
+#: model:ir.model.fields,field_description:account_edi_efatura.field_res_config_settings__software_version
+msgid "Sofware Version"
+msgstr "Versão Software"
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.account_move_efatura_extended_form
+msgid "Source Document"
+msgstr "Documento Origem"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_route__start_datetime
+msgid "Start Date/Time"
+msgstr "Data/Hora Início"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_efatura_document__state
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_document__state
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_route__state_id
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.view_cv_transport_document_search
+msgid "State"
+msgstr "Estado"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_efatura_request__state
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_efatura_udn_event__state
+msgid "Status"
+msgstr "Estado"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,help:account_edi_efatura.field_cv_transport_document__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr ""
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_efatura_document__stock_picking_id
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_efatura_request__stock_picking_id
+msgid "Stock Picking"
+msgstr ""
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_route__street
+msgid "Street"
+msgstr "Rua"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_route__street_detail
+msgid "Street Detail"
+msgstr "Detalhes da Rua"
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.account_move_efatura_extended_form
+msgid "Subsection"
+msgstr "Subsecção"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_document_line__price_subtotal
+msgid "Subtotal"
+msgstr ""
+
+#. module: account_edi_efatura
+#: model:ir.model.fields.selection,name:account_edi_efatura.selection__account_efatura_request__state__success
+#: model:ir.model.fields.selection,name:account_edi_efatura.selection__account_efatura_udn_event__state__success
+msgid "Success"
+msgstr "Sucesso"
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.report_dfa
+msgid "TIN:"
+msgstr "NIF:"
+
+#. module: account_edi_efatura
+#: model:ir.model,name:account_edi_efatura.model_account_tax
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.account_move_efatura_extended_form
+msgid "Tax"
+msgstr "Imposto"
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.report_dfa
+msgid "Tax 15%"
+msgstr "IVA 15%"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_document_line__price_tax
+msgid "Tax Amount"
+msgstr "Montante Impostos"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_move_line__tax_id
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_document_line__tax_id
+msgid "Tax ID"
+msgstr "NIF"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_document_line__tax_percentage
+msgid "Tax Percentage"
+msgstr "Percentagem Impostos"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_document_line__tax_type_code
+msgid "Tax Type Code"
+msgstr "Código Tipo Imposto"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_document_line__tax_ids
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_test_invoice_wizard__tax_ids
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.view_efatura_test_invoice_wizard_form
+msgid "Taxes"
+msgstr "Impostos"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,help:account_edi_efatura.field_efatura_test_invoice_wizard__tax_ids
+msgid "Taxes applied to generated invoice lines."
+msgstr "Impostos aplicados às linhas da fatura gerada."
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.report_dfa
+msgid "Taxes:"
+msgstr "Impostos:"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,help:account_edi_efatura.field_account_efatura_document__attachment_id
+msgid "The file generated when the invoice is posted."
+msgstr "O ficheiro gerado quando a fatura é lançada."
+
+#. module: account_edi_efatura
+#. odoo-python
+#: code:addons/account_edi_efatura/wizard/account_payment_register.py:0
+msgid "The memo must have at least 10 characters."
+msgstr "O memo deve conter pelo menos 10 caracteres"
+
+#. module: account_edi_efatura
+#. odoo-python
+#: code:addons/account_edi_efatura/models/account_move.py:0
+#: code:addons/account_edi_efatura/models/account_payment.py:0
+#: code:addons/account_edi_efatura/models/cv_transport_document.py:0
+#: code:addons/account_edi_efatura/models/res_partner.py:0
+#: code:addons/account_edi_efatura/models/stock_picking_old.py:0
+#: code:addons/account_edi_efatura/wizard/contingency.py:0
+#: code:addons/account_edi_efatura/wizard/dfe_event.py:0
+#: code:addons/account_edi_efatura/wizard/search_nif.py:0
+#: code:addons/account_edi_efatura/wizard/update_partner_name.py:0
+msgid "The server returned error 401. Please, try again!"
+msgstr "O servidor retornou o erro 401. Por favor, tente novamente!"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,help:account_edi_efatura.field_account_efatura_request__message_description
+#: model:ir.model.fields,help:account_edi_efatura.field_account_efatura_udn_event__message_description
+msgid ""
+"The text of the error that happened during Electronic Invoice operation."
+msgstr ""
+"O texto do erro ocorrido durante o funcionamento da Factura Eletrónica."
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,help:account_edi_efatura.field_account_efatura_document__error
+msgid ""
+"The text of the last error that happened during Electronic Invoice "
+"operation."
+msgstr ""
+"O texto do último erro ocorrido durante a operação de Fatura Eletrónica."
+
+#. module: account_edi_efatura
+#. odoo-python
+#: code:addons/account_edi_efatura/models/account_move.py:0
+msgid "There is a line without a product!"
+msgstr "Existe uma linha sem produto/serviço associado!"
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.view_account_move_filter_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.view_account_payment_filter_efatura
+msgid "This Month"
+msgstr "Este Mês"
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.view_account_move_filter_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.view_account_payment_filter_efatura
+msgid "This Year"
+msgstr "Este Ano"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields.selection,name:account_edi_efatura.selection__account_efatura_document__state__to_cancel
+msgid "To Cancel"
+msgstr "Por Cancelar"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields.selection,name:account_edi_efatura.selection__account_efatura_document__state__to_send
+msgid "To Send"
+msgstr "Por Enviar"
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.view_account_move_filter_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.view_account_payment_filter_efatura
+msgid "Today"
+msgstr "Hoje"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_document_line__price_total
+msgid "Total"
+msgstr ""
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.report_dfa
+msgid "Total Amount:"
+msgstr "Montante Total:"
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.view_efatura_test_invoice_wizard_form
+msgid "Total generated"
+msgstr "Total gerado"
+
+#. module: account_edi_efatura
+#: model:ir.model,name:account_edi_efatura.model_stock_picking
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_document__picking_id
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.view_cv_transport_document_search
+msgid "Transfer"
+msgstr "Transferência"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_bank_statement_line__dfe_transmission_mode_id
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_move__dfe_transmission_mode_id
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_payment__dfe_transmission_mode_id
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_document__dfe_transmission_mode_id
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_contingency__dfe_transmission_mode_id
+msgid "Transmission Mode"
+msgstr "Modo de Transmissão"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_res_company__dfe_transmitter_id
+#: model:ir.model.fields,field_description:account_edi_efatura.field_res_config_settings__dfe_transmitter_id
+msgid "Transmitter"
+msgstr "Transmissor"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_res_company__dfe_transmitter_key
+#: model:ir.model.fields,field_description:account_edi_efatura.field_res_config_settings__dfe_transmitter_key
+msgid "Transmitter Key"
+msgstr "Chave Transmissor"
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.account_edi_efatura_res_config_settings_form_account_inherit
+msgid "Transmitter and Client"
+msgstr "Transmissor e Cliente"
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.view_cv_transport_document_form
+msgid "Transport"
+msgstr "Transporte"
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.view_stock_picking_form_inherit_transport
+msgid "Transport Docs"
+msgstr "Documentos de Transporte"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_efatura_document__transport_document_id
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_efatura_request__transport_document_id
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_route__transport_document_id
+#: model:ir.model.fields.selection,name:account_edi_efatura.selection__cv_transport_document__document_type_code__7
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.view_cv_transport_document_form
+msgid "Transport Document"
+msgstr "Documento de Transporte"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_contingency__transport_document_id
+msgid "Transport Document ID"
+msgstr "ID Documento de Transporte"
+
+#. module: account_edi_efatura
+#: model:ir.model,name:account_edi_efatura.model_cv_transport_document_line
+msgid "Transport Document Line"
+msgstr "Linha Documento de Transporte"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_document__transport_document_type_code
+msgid "Transport Document Type"
+msgstr "Tipo Documento de Transporte"
+
+#. module: account_edi_efatura
+#: model:ir.actions.act_window,name:account_edi_efatura.action_cv_transport_document
+#: model:ir.model.fields,field_description:account_edi_efatura.field_stock_picking__transport_document_ids
+#: model:ir.ui.menu,name:account_edi_efatura.menu_cv_transport_document
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.view_cv_transport_document_tree
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.view_stock_picking_form_inherit_transport
+msgid "Transport Documents"
+msgstr "Documentos de Transporte"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_stock_picking__transport_document_count
+msgid "Transport Documents Count"
+msgstr "Nº Documentos de Transporte"
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.view_cv_transport_document_form
+msgid "Transport Duration"
+msgstr "Duração do Transporte"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields.selection,name:account_edi_efatura.selection__cv_transport_document__transport_document_type_code__2
+msgid "Transport Guide"
+msgstr "Guia de Transporte"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_route__transport_mode_code
+msgid "Transport Mode"
+msgstr "Modo de Transporte"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_document__route_ids
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.view_cv_transport_document_form
+msgid "Transport Route"
+msgstr "Rota de Transporte"
+
+#. module: account_edi_efatura
+#: model:ir.model,name:account_edi_efatura.model_cv_transport_route
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.view_cv_transport_document_form
+msgid "Transport Route Location"
+msgstr "Localização Rota de Transporte"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_document__transporter_id
+msgid "Transport Service Provider"
+msgstr "Provedor do Serviço de Transporte"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,help:account_edi_efatura.field_cv_transport_document__transporter_id
+msgid "Transport service provider (optional)"
+msgstr "Provedor do Serviço de Transporte (opcional)"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_efatura_request__type
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.view_efatura_domain_search
+msgid "Type"
+msgstr "Tipo"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_nif_search_line__type_code
+msgid "Type Code"
+msgstr "Código Tipo"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_nif_search_line__type_description
+msgid "Type Description"
+msgstr "Descrição Tipo"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_payment__dfe_rent_type_id
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_payment_register__dfe_rent_type_id
+msgid "Type of Rent"
+msgstr "Tipo de Renda"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_payment__dfe_rent_type_contract_id
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_payment_register__dfe_rent_type_contract_id
+msgid "Type of Rent Contract"
+msgstr "Tipo de contrato de renda"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,help:account_edi_efatura.field_cv_transport_document__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr ""
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.view_account_efatura_udn_event_form
+msgid "UDN Event"
+msgstr "Evento UDN"
+
+#. module: account_edi_efatura
+#: model:ir.actions.act_window,name:account_edi_efatura.act_open_account_efatura_udn_event_view
+#: model:ir.ui.menu,name:account_edi_efatura.menu_udn_events_sub
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.view_account_efatura_udn_event_search
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.view_account_efatura_udn_event_tree
+msgid "UDN Events"
+msgstr "Eventos UDN"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields.selection,name:account_edi_efatura.selection__cv_transport_document__receiver_type_code__3
+msgid "Undetermined receiver - global guide"
+msgstr "Receptor indeterminado - guia global"
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.report_dfa
+msgid "Unit"
+msgstr "Unidade"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_document_line__price_unit
+msgid "Unit Price"
+msgstr "Preço Unitário"
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.account_move_efatura_extended_form
+msgid "Unit Price:"
+msgstr "Preço Unitário:"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields.selection,name:account_edi_efatura.selection__cv_transport_route__location_type__unloading
+msgid "Unloading"
+msgstr "Descarregamento"
+
+#. module: account_edi_efatura
+#: model:ir.actions.act_window,name:account_edi_efatura.wizard_view_efatura_update_partner_names_event_action
+#: model:ir.model,name:account_edi_efatura.model_efatura_update_parter_name
+#: model:ir.ui.menu,name:account_edi_efatura.menu_update_partners_names_sub
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.wizard_view_efatura_update_partner_names_event_form
+msgid "Update Partners Names"
+msgstr "Atualizar nomes de parceiros"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_debit_note__journal_id
+msgid "Use Specific Journal"
+msgstr "Usar diário específico"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_route__vehicle_registration_code
+msgid "Vehicle Registration"
+msgstr "Registo do Veículo"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,help:account_edi_efatura.field_cv_transport_route__vehicle_registration_code
+msgid "Vehicle registration number used for the transport."
+msgstr "Número de matrícula do veículo utilizado para o transporte."
+
+#. module: account_edi_efatura
+#: model:ir.model.fields.selection,name:account_edi_efatura.selection__account_payment_register__move_type__in_invoice
+msgid "Vendor Bill"
+msgstr "Fatura de Fornecedor"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields.selection,name:account_edi_efatura.selection__account_payment_register__move_type__in_refund
+msgid "Vendor Credit Note"
+msgstr "Nota de Crédito de Fornecedor"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_cv_transport_document__website_message_ids
+msgid "Website Messages"
+msgstr ""
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,help:account_edi_efatura.field_cv_transport_document__website_message_ids
+msgid "Website communication history"
+msgstr ""
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.view_stock_picking_search_inherit_transport
+msgid "With Transport Docs"
+msgstr "Com documentos de transporte"
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.view_stock_picking_search_inherit_transport
+msgid "Without Transport Docs"
+msgstr "Sem documentos de transporte"
+
+#. module: account_edi_efatura
+#: model:ir.model.fields,field_description:account_edi_efatura.field_account_efatura_udn_event__year
+#: model:ir.model.fields,field_description:account_edi_efatura.field_efatura_event__year
+msgid "Year"
+msgstr "Ano"
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.view_account_move_filter_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.view_account_payment_filter_efatura
+msgid "Yesterday"
+msgstr "Ontem"
+
+#. module: account_edi_efatura
+#. odoo-python
+#: code:addons/account_edi_efatura/models/account_move.py:0
+msgid "You can only register payment for posted journal entries."
+msgstr "Só pode registar o pagamento de lançamentos contabilísticos já realizados."
+
+#. module: account_edi_efatura
+#. odoo-python
+#: code:addons/account_edi_efatura/models/account_move.py:0
+msgid ""
+"You can't create payments for entries belonging to different companies."
+msgstr ""
+"Não é possível criar pagamentos para entradas pertencentes a empresas diferentes."
+
+#. module: account_edi_efatura
+#. odoo-python
+#: code:addons/account_edi_efatura/models/account_move.py:0
+msgid ""
+"You can't register a payment because there is nothing left to pay on the "
+"selected journal items."
+msgstr ""
+"Não é possível registar um pagamento porque não há mais nada a pagar nos "
+"artigos de diário selecionados."
+
+#. module: account_edi_efatura
+#. odoo-python
+#: code:addons/account_edi_efatura/models/account_move.py:0
+msgid ""
+"You can't register payments for journal items being either all inbound, "
+"either all outbound."
+msgstr ""
+"Não pode registar pagamentos para artigos de diário que sejam todos de entrada, "
+"ou todos de saída."
+
+#. module: account_edi_efatura
+#. odoo-python
+#: code:addons/account_edi_efatura/models/account_move.py:0
+msgid "You need to add a line before confirming!"
+msgstr "Tem de inserir uma linha antes de confirmar!"
+
+#. module: account_edi_efatura
+#: model:ir.ui.menu,name:account_edi_efatura.menu_efatura_main
+msgid "eFatura"
+msgstr ""
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.report_dfa
+msgid "https://efatura.cv/consulta"
+msgstr ""
+
+#. module: account_edi_efatura
+#. odoo-python
+#: code:addons/account_edi_efatura/wizard/efatura_test_invoice_wizard.py:0
+msgid "id"
+msgstr ""
+
+#. module: account_edi_efatura
+#: model_terms:ir.ui.view,arch_db:account_edi_efatura.report_dfa
+msgid "units"
+msgstr "unidades"

@@ -1,0 +1,47 @@
+<odoo>
+	<data>
+			
+		<menuitem id="menu_account_financial_statements_sub"
+			parent="account.menu_finance_reports"
+			sequence="199"
+			name="Financial Statements"
+			groups="account.group_account_invoice"
+			/>		
+
+		<menuitem id="menu_account_trial_balance_report_sub"
+			parent="menu_account_financial_statements_sub"
+			sequence="5"
+			name="Trial Balance"
+			action="action_account_trial_balance_report_wizard" groups="account.group_account_invoice"
+			/>		
+
+		<!-- <menuitem id="menu_account_income_statement_report_sub"
+			parent="menu_account_financial_statements_sub"
+			sequence="10"
+			name="Income Statement"
+			action="action_account_income_statement_report_wizard" groups="account.group_account_invoice"
+			/>
+
+		<menuitem id="menu_account_balance_sheet_report_sub"
+			parent="menu_account_financial_statements_sub"
+			sequence="15"
+			name="Balance Sheet"
+			action="action_account_balance_sheet_report_wizard" groups="account.group_account_invoice"
+			/> -->
+
+		<menuitem id="menu_account_account_statement_report_sub"
+			parent="menu_account_financial_statements_sub"
+			sequence="15"
+			name="Accounts Statement"
+			action="action_account_statement_report_wizard" groups="account.group_account_invoice"
+			/>		
+
+		<menuitem id="menu_account_journal_statement_report_sub"
+			parent="menu_account_financial_statements_sub"
+			sequence="20"
+			name="Journals Statement"
+			action="action_journal_statement_report_wizard" groups="account.group_account_invoice"
+			/>		
+
+	</data>
+</odoo>

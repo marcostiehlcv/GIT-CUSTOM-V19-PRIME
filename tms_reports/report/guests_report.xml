@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <template id="guests_report">
+        <t t-call="web.html_container">
+            <t t-call="web.external_layout">
+                <div class="page">
+                    <div class="oe_structure"/>
+                    <h2>Guests Report</h2>
+                    <br></br>
+                    Date from <b><t t-esc="form_data['date_from']"/></b> to <b><t t-esc="form_data['date_to']"/></b>
+                    <br></br><br></br>
+                    <h5>Total of guests: <t t-esc="total_guests_data"/></h5>
+                    <br></br>
+                    <h5>Guests by Age Group</h5>
+                    <table class="table">
+                        <thead class="thead-dark">
+                            <tr>
+                                <th scope="col">Age Group</th>
+                                <th scope="col" style="width: 25%;">Total</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <t t-foreach="age_group_data" t-as="data">
+                                <tr>
+                                    <th scope="row"> Less than 20 </th>
+                                    <td><t t-esc="data['less_20']"/></td>
+                                </tr>
+                                <tr>
+                                    <th scope="row"> 21 to 35 </th>
+                                    <td><t t-esc="data['range_21_35']"/></td>
+                                </tr>
+                                <tr>
+                                    <th scope="row"> 36 to 50 </th>
+                                    <td><t t-esc="data['range_36_50']"/></td>
+                                </tr>
+                                <tr>
+                                    <th scope="row"> 51 to 65 </th>
+                                    <td><t t-esc="data['range_51_65']"/></td>
+                                </tr>
+                                <tr>
+                                    <th scope="row"> More than 65 </th>
+                                    <td><t t-esc="data['more_65']"/></td>
+                                </tr>
+                            </t>
+                        </tbody>
+                    </table>
+
+                    <br></br>
+<!--                    <h5>Guests by Gender</h5>-->
+<!--                    <table class="table">-->
+<!--                        <thead class="thead-dark">-->
+<!--                            <tr>-->
+<!--                                <th scope="col">Gender</th>-->
+<!--                                <th scope="col" style="width: 25%;">Total</th>-->
+<!--                            </tr>-->
+<!--                        </thead>-->
+<!--                        <tbody>-->
+<!--                            <t t-foreach="guests_by_gender" t-as="data">-->
+<!--                                <tr>-->
+<!--                                    <th scope="row"> Male </th>-->
+<!--                                    <td><t t-esc="data['total_male']"/></td>-->
+<!--                                </tr>-->
+<!--                                <tr>-->
+<!--                                    <th scope="row"> Female </th>-->
+<!--                                    <td><t t-esc="data['total_female']"/></td>-->
+<!--                                </tr>-->
+<!--                            </t>-->
+<!--                        </tbody>-->
+<!--                    </table>-->
+<!--                    <br></br>-->
+                    <h5>Guests by Country</h5>
+                    <table class="table">
+                        <thead class="thead-dark">
+                            <tr>
+                                <th scope="col">Country</th>
+                                <th scope="col" style="width: 25%;">Total</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <t t-foreach="guests_country_data" t-as="data">
+                                <tr>
+                                    <td><t t-esc="data['country']"/></td>
+                                    <td><t t-esc="data['total_partners']"/></td>
+                                </tr>
+                            </t>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="footer">
+                    <br></br>
+                    <div class="row" style="font-size: 13px;">
+                        <div class="col-6" style="text-align: left;">
+                          Page <span class="page"/> of <span class="topage"/>
+                        </div>
+                        <div class="col-6" style="text-align: right;">
+                          Report extracted from Prime TMS at
+                        <span t-esc="time.strftime('%Y-%m-%d %H:%M:%S')"/>
+                        </div>
+                    </div>
+                </div>
+            </t>
+        </t>
+    </template>
+</odoo>

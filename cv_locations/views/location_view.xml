@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+	<data>
+
+		<!-- LOCATIONS -->
+        <record id="view_cv_location_tree" model="ir.ui.view">
+            <field name="name">cv.location.tree</field>
+            <field name="model">cv.location</field>
+            <field name="priority" eval="8" />
+            <field name="arch" type="xml">
+                <list string="Locations">
+                    <field name="name" />
+                    <field name="code" />
+					<field name="parent_id" />
+                    <field name="level" />
+                    <field name="country_code" />
+                </list>
+            </field>
+        </record>
+		
+        <record id="view_cv_location_form" model="ir.ui.view">
+            <field name="name">cv.location.form</field>
+            <field name="model">cv.location</field>
+            <field name="priority" eval="8" />
+            <field name="arch" type="xml">
+                <form string="Location" create="false">
+                    <header>
+                        <!-- Post -->
+                        <button name="update_parent_id" string="Update parent" class="oe_highlight" type="object"/>
+					</header>
+                    <sheet>
+						<group name="general_detail">
+							<group>
+								<field name="name" />
+								<field name="parent_id" />
+								<field name="country_code" />
+							</group>
+							<group>
+								<field name="code" />
+								<field name="level" />
+							</group>
+						</group>
+                    </sheet>
+                </form>
+            </field>
+        </record>
+		
+        <record id="view_cv_location_search" model="ir.ui.view">
+            <field name="name">cv.location.search</field>
+            <field name="model">cv.location</field>
+            <field name="arch" type="xml">
+                <search string="Locations">
+                    <field name="name" />
+                    <field name="code" />
+                    <field name="level" />
+                    <group>
+                        <filter string="Level" name="level" domain="" context="{'group_by':'level'}"/>
+                    </group>
+                </search>
+            </field>
+        </record>
+
+        <record model="ir.actions.act_window" id="act_open_cv_location_view">
+            <field name="name">Locations</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">cv.location</field>
+            <field name="view_mode">list,form</field>
+            <field name="search_view_id" ref="view_cv_location_search" />
+			<field name="help" type="html">
+              <p class="o_view_nocontent_smiling_face">
+                Add a new location.
+              </p>
+            </field>
+        </record>
+        <record model="ir.actions.act_window.view" id="act_open_cv_location_view_form">
+            <field name="act_window_id" ref="act_open_cv_location_view" />
+            <field name="sequence" eval="20" />
+            <field name="view_mode">form</field>
+            <field name="view_id" ref="view_cv_location_form" />
+        </record>
+        <record model="ir.actions.act_window.view" id="act_open_cv_location_view_tree">
+            <field name="act_window_id" ref="act_open_cv_location_view" />
+            <field name="sequence" eval="10" />
+            <field name="view_mode">list</field>
+            <field name="view_id" ref="view_cv_location_tree" />
+        </record>
+		
+	</data>
+</odoo>

@@ -1,0 +1,12 @@
+<odoo>
+	<data>
+			
+		<menuitem id="menu_update_accounts_order_sub"
+			parent="account.menu_finance_configuration"
+			sequence="200"
+			name="Update Accounts Order"
+			action="wizard_update_accounts_order_action" groups="account.group_account_invoice"
+			/>		
+
+	</data>
+</odoo>

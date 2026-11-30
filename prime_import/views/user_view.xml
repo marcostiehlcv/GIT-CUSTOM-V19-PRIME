@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <data>
+
+		<!-- Views for user Form View -->
+		<record model="ir.ui.view" id="res_user_prime_import_form">
+			<field name="name">res.users.prime.import.form</field>
+			<field name="model">res.users</field>
+			<field name="inherit_id" ref="base.view_users_form"/>
+			<field name="arch" type="xml">
+                <xpath expr="//notebook" position="before">
+					<group>
+						<field name="original_id" />
+					</group>
+				</xpath>
+			</field>
+		</record>
+
+		<!-- FLAT USER VIEWS -->
+        <record id="view_prime_flat_user_list" model="ir.ui.view">
+            <field name="name">prime.flat.user.list</field>
+            <field name="model">prime.flat.user</field>
+            <field name="priority" eval="8" />
+            <field name="arch" type="xml">
+                <list string="Flat Users">
+                    <field name="partner_original_id" />
+                    <field name="login" />
+                    <field name="original_id" />
+                </list>
+            </field>
+        </record>
+		
+        <record id="view_prime_flat_user_form" model="ir.ui.view">
+            <field name="name">prime.flat.user.form</field>
+            <field name="model">prime.flat.user</field>
+            <field name="priority" eval="8" />
+            <field name="arch" type="xml">
+                <form string="Flat User">
+                    <header>
+                        <button name="action_create_users" string="Create Users" class="oe_highlight" type="object"/>
+                        <!-- <button name="action_update_users" string="Update Users" class="oe_highlight" type="object"/> -->
+					</header>
+                    <sheet>
+						<group col="4" colspan="4" name="general_detail">
+							<field name="partner_original_id" />
+							<field name="login" />
+							<field name="original_id" />
+						</group>
+                    </sheet>
+                </form>
+            </field>
+        </record>
+		
+        <record id="view_prime_flat_user_search" model="ir.ui.view">
+            <field name="name">prime.flat.user.search</field>
+            <field name="model">prime.flat.user</field>
+            <field name="priority" eval="8" />
+            <field name="arch" type="xml">
+                <search string="Flat Users">
+                    <field name="partner_original_id" />
+                    <field name="login" />
+                    <field name="original_id" />
+                </search>
+            </field>
+        </record>
+
+        <record model="ir.actions.act_window" id="act_open_prime_flat_user_view">
+            <field name="name">Flat Users</field>
+            <field name="res_model">prime.flat.user</field>
+            <field name="view_mode">list,form</field>
+            <field name="search_view_id" ref="view_prime_flat_user_search" />
+            <field name="domain">[]</field>
+            <field name="context">{}</field>
+			<field name="help" type="html">
+              <p class="o_view_nocontent_smiling_face">
+                Add a new Flat User.
+              </p>
+            </field>
+        </record>
+        <record model="ir.actions.act_window.view" id="act_open_prime_flat_user_view_form">
+            <field name="act_window_id" ref="act_open_prime_flat_user_view" />
+            <field name="sequence" eval="20" />
+            <field name="view_mode">form</field>
+            <field name="view_id" ref="view_prime_flat_user_form" />
+        </record>
+        <record model="ir.actions.act_window.view" id="act_open_prime_flat_user_view_list">
+            <field name="act_window_id" ref="act_open_prime_flat_user_view" />
+            <field name="sequence" eval="10" />
+            <field name="view_mode">list</field>
+            <field name="view_id" ref="view_prime_flat_user_list" />
+        </record>
+
+    </data>
+</odoo>

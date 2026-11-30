@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <record id="group_tms_invoicing" model="res.groups">
+            <field name="name">Invoicing</field>
+            <!-- <field name="privilege_id" ref="tms_core.module_category_tms"/> -->
+            <field name="implied_ids" eval="[(4, ref('base.group_user'))]"/>
+        </record>
+	
+		<record id="tms_booking_comp_rule" model="ir.rule">
+			<field name="name" >TMS Bookings multi-company</field>
+			<field name="model_id" ref="model_tms_booking"/>
+            <field name="groups"
+                   eval="[(4, ref('tms_core.group_tms_manager')), (4, ref('tms_core.group_tms_hotel'))]"/>
+			<field name="domain_force"> ['|', ('company_id', 'in', company_ids), ('company_id', '=', False)]</field>
+		</record>
+		<record id="tms_booking_line_comp_rule" model="ir.rule">
+			<field name="name" >TMS Booking Lines multi-company</field>
+			<field name="model_id" ref="model_tms_booking_line"/>
+            <field name="groups"
+                   eval="[(4, ref('tms_core.group_tms_manager')), (4, ref('tms_core.group_tms_hotel'))]"/>
+			<field name="domain_force"> ['|', ('company_id', 'in', company_ids), ('company_id', '=', False)]</field>
+		</record>
+		<record id="tms_booking_condition_comp_rule" model="ir.rule">
+			<field name="name" >TMS Booking Conditions multi-company</field>
+			<field name="model_id" ref="model_tms_booking_condition"/>
+            <field name="groups"
+                   eval="[(4, ref('tms_core.group_tms_manager')), (4, ref('tms_core.group_tms_hotel'))]"/>
+			<field name="domain_force"> ['|', ('company_id', 'in', company_ids), ('company_id', '=', False)]</field>
+		</record>
+
+    </data>
+</odoo>

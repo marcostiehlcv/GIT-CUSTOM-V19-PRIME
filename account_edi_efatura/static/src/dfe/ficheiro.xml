@@ -1,0 +1,97 @@
+<?xml version='1.0' encoding='UTF-8'?>
+            
+
+			<Dfe xmlns="urn:cv:efatura:xsd:v1.0" Version="1.0" DocumentTypeCode="1" Id="CV3211204987654321000010100000001127074949008">
+				
+				<Invoice>
+					<LedCode>1</LedCode>
+					<Serie>PC</Serie>
+					<DocumentNumber>11</DocumentNumber>
+					<IssueDate>2021-12-04</IssueDate>
+					<IssueTime>12:28:53</IssueTime>
+					<DueDate>2021-12-04</DueDate>
+					<TaxPointDate>2021-12-04</TaxPointDate>
+					
+					<EmitterParty>
+						<TaxId CountryCode="CV">253147859</TaxId>
+						<Name>Prime Consulting, SA</Name>
+						<Address CountryCode="CV">
+							<AddressDetail>250 Executive Park Blvd, Suite 3400</AddressDetail>
+							<AddressCode>CV77474174103</AddressCode>
+						</Address>
+						<Contacts>
+							<Telephone>2382624040</Telephone>
+							<Mobilephone>23869132778</Mobilephone>
+							<Telefax>2604041</Telefax>
+							<Email>info@prime.cv</Email>
+							<Website>https://www.prime.cv</Website>
+						</Contacts>
+					</EmitterParty>
+					
+					
+					<ReceiverParty>
+						<TaxId CountryCode="CV">112057500</TaxId>
+						<Name>Jerson</Name>
+						<Address CountryCode="CV">
+							
+							<AddressCode>CV774741741037410319</AddressCode>
+						</Address>
+						<Contacts>
+							<Telephone>2624040</Telephone>
+							<Mobilephone>9816050</Mobilephone>
+							
+							
+							<Website>http://jerson.figueiredo@prime.cv</Website>
+						</Contacts>
+					</ReceiverParty>
+
+					<Lines>
+						
+							
+            
+			<Line LineTypeCode="N">
+				<Id>322</Id>
+					<Quantity UnitCode="EA" IsStandardUnitCode="true">1</Quantity>
+					<Price>750</Price>
+					<PriceExtension>750</PriceExtension>
+					<Discount ValueType="P">0</Discount>
+					<NetTotal>750</NetTotal>
+					
+						
+						<Tax TaxTypeCode="IVA">
+							<TaxPercentage>15</TaxPercentage>
+						</Tax>
+										
+					<Item>
+						<Description>Customizable Desk (CONFIG)</Description>
+						<EmitterIdentification>DESK0005</EmitterIdentification>
+					</Item>
+			</Line>			
+        
+						
+					</Lines>
+
+					<Totals>
+						<PriceExtensionTotalAmount>750</PriceExtensionTotalAmount>
+						<DiscountTotalAmount>0</DiscountTotalAmount>
+						<NetTotalAmount>750</NetTotalAmount>
+						<TaxTotalAmount>112.50</TaxTotalAmount>
+						<PayableAmount>862.50</PayableAmount>
+					</Totals>					
+				</Invoice>
+
+				<Transmission>
+					<IssueMode>1</IssueMode>
+					<TransmitterTaxId CountryCode="CV">253147859</TransmitterTaxId>
+					<Software>
+						<Code>PERP</Code>
+						<Name>Prime ERP</Name>
+						<Version>14.0.1</Version>
+					</Software>
+					
+				</Transmission>
+																			
+				<RepositoryCode>3</RepositoryCode>
+			
+			</Dfe>
+        

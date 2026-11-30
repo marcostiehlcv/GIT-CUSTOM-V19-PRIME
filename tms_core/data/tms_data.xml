@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="1">
+        <record id="entity_type_accommodation" model="tms.entity.type">
+            <field name="name">Accommodation</field>
+            <field name="code">ALO</field>
+        </record>
+        <record id="entity_type_catering" model="tms.entity.type">
+            <field name="name">Catering</field>
+            <field name="code">REST</field>
+        </record>
+        <record id="entity_type_avt" model="tms.entity.type">
+            <field name="name">Travel Agency</field>
+            <field name="code">AVT</field>
+        </record>
+        <record id="entity_type_rent_a_car" model="tms.entity.type">
+            <field name="name">Rent-a-Car</field>
+            <field name="code">RENTC</field>
+        </record>		
+        <record id="entity_type_accommodation_1" model="tms.entity.type">
+            <field name="parent_id" ref="entity_type_accommodation"/>
+            <field name="name">Tourist Village</field>
+            <field name="code">ALDTUR</field>
+        </record>
+        <record id="entity_type_accommodation_2" model="tms.entity.type">
+            <field name="parent_id" ref="entity_type_accommodation"/>
+            <field name="name">Aparthotel</field>
+            <field name="code">APHT</field>
+        </record>
+        <record id="entity_type_accommodation_3" model="tms.entity.type">
+            <field name="parent_id" ref="entity_type_accommodation"/>
+            <field name="name">Boutique Hotel</field>
+            <field name="code">BHT</field>
+        </record>
+        <record id="entity_type_accommodation_4" model="tms.entity.type">
+            <field name="parent_id" ref="entity_type_accommodation"/>
+            <field name="name">Tourist Village</field>
+            <field name="code">ALDTUR</field>
+        </record>
+        <record id="entity_type_accommodation_5" model="tms.entity.type">
+            <field name="parent_id" ref="entity_type_accommodation"/>
+            <field name="name">Family House</field>
+            <field name="code">CASFAM</field>
+        </record>
+        <record id="entity_type_accommodation_6" model="tms.entity.type">
+            <field name="parent_id" ref="entity_type_accommodation"/>
+            <field name="name">Tourist House</field>
+            <field name="code">CASATUR</field>
+        </record>
+        <record id="entity_type_accommodation_7" model="tms.entity.type">
+            <field name="parent_id" ref="entity_type_accommodation"/>
+            <field name="name">Tourist Complex</field>
+            <field name="code">COMPT</field>
+        </record>
+        <record id="entity_type_accommodation_8" model="tms.entity.type">
+            <field name="parent_id" ref="entity_type_accommodation"/>
+            <field name="name">Guest House</field>
+            <field name="code">GH</field>
+        </record>
+        <record id="entity_type_accommodation_9" model="tms.entity.type">
+            <field name="parent_id" ref="entity_type_accommodation"/>
+            <field name="name">Hotel</field>
+            <field name="code">HT</field>
+        </record>
+        <record id="entity_type_accommodation_10" model="tms.entity.type">
+            <field name="parent_id" ref="entity_type_accommodation"/>
+            <field name="name">Other</field>
+            <field name="code">ALC</field>
+        </record>
+        <record id="entity_type_accommodation_11" model="tms.entity.type">
+            <field name="parent_id" ref="entity_type_accommodation"/>
+            <field name="name">Parking Camp</field>
+            <field name="code">PQCAMP</field>
+        </record>
+        <record id="entity_type_accommodation_12" model="tms.entity.type">
+            <field name="parent_id" ref="entity_type_accommodation"/>
+            <field name="name">Pension</field>
+            <field name="code">PENS</field>
+        </record>
+        <record id="entity_type_accommodation_13" model="tms.entity.type">
+            <field name="parent_id" ref="entity_type_accommodation"/>
+            <field name="name">Inn</field>
+            <field name="code">POU</field>
+        </record>
+        <record id="entity_type_accommodation_14" model="tms.entity.type">
+            <field name="parent_id" ref="entity_type_accommodation"/>
+            <field name="name">Residential</field>
+            <field name="code">RES</field>
+        </record>
+        <record id="entity_type_accommodation_15" model="tms.entity.type">
+            <field name="parent_id" ref="entity_type_accommodation"/>
+            <field name="name">Resort</field>
+            <field name="code">RESO</field>
+        </record>
+        <record id="entity_type_accommodation_16" model="tms.entity.type">
+            <field name="parent_id" ref="entity_type_accommodation"/>
+            <field name="name">Village</field>
+            <field name="code">VIL</field>
+        </record>
+        <record id="entity_type_catering_1" model="tms.entity.type">
+            <field name="parent_id" ref="entity_type_catering"/>
+            <field name="name">Bar</field>
+            <field name="code">BAR</field>
+        </record>
+        <record id="entity_type_catering_2" model="tms.entity.type">
+            <field name="parent_id" ref="entity_type_catering"/>
+            <field name="name">Cafe</field>
+            <field name="code">CAF</field>
+        </record>
+        <record id="entity_type_catering_3" model="tms.entity.type">
+            <field name="parent_id" ref="entity_type_catering"/>
+            <field name="name">Steakhouse</field>
+            <field name="code">CHUR</field>
+        </record>
+        <record id="entity_type_catering_4" model="tms.entity.type">
+            <field name="parent_id" ref="entity_type_catering"/>
+            <field name="name">Terrace</field>
+            <field name="code">ESP</field>
+        </record>
+        <record id="entity_type_catering_5" model="tms.entity.type">
+            <field name="parent_id" ref="entity_type_catering"/>
+            <field name="name">Restaurant</field>
+            <field name="code">RESTAU</field>
+        </record>
+
+    </data>
+</odoo>

@@ -1,0 +1,5 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_prime_flat_partner_manager,name_prime_flat_partner_manager,model_prime_flat_partner,base.group_system,1,1,1,1
+access_prime_flat_user_manager,name_prime_flat_user_manager,model_prime_flat_user,base.group_system,1,1,1,1
+access_flat_cv_ine_location_manager,name_flat_cv_ine_location_manager,model_flat_cv_ine_location,base.group_system,1,1,1,1
+access_flat_cv_location_manager,name_flat_cv_location_manager,model_flat_cv_location,base.group_system,1,1,1,1

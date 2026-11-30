@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+		
+		<template id="report_payment_custom_prime_document" inherit_id="account.report_payment_receipt_document">
+			<xpath expr="//div[@class='page']" position="before">
+				<div style="margin-bottom:40px;">
+					<strong><div t-if="o.partner_id.name"><span t-field="o.partner_id.name" style="font-weight:bold;"/></div></strong>
+					<div t-if="o.partner_id.street"><span t-field="o.partner_id.street"/></div>
+					<div t-if="o.partner_id.street2 or o.partner_id.city or o.partner_id.country_id">
+						<span t-if="o.partner_id.street2"> <span t-field="o.partner_id.street2"/></span>
+						<span t-if="o.partner_id.city and o.partner_id.street2"> - </span>
+						<span t-if="o.partner_id.city"><span t-field="o.partner_id.city"/></span>
+						<span t-if="o.partner_id.country_id"> - </span>
+						<span t-if="o.partner_id.country_id"><span t-field="o.partner_id.country_id.name"/></span>
+					</div>
+					<div t-if="o.partner_id.nif or o.partner_id.vat">Tax ID <span t-if="o.partner_id.country_id.code == 'CV'" t-field="o.partner_id.nif"/><span t-if="o.partner_id.country_id.code != 'CV'" t-field="o.partner_id.vat"/></div>
+				</div>
+			</xpath>
+
+			<xpath expr="//div[@class='page']" position="replace">
+				<div class="page">
+					<div class="row" id="informations">
+						<div class="col-7">
+							<h4 style="padding-top:15px;text-transform:uppercase;" name="prime_receipt_title"><strong>Receipt <span t-field="o.name"/></strong></h4>
+							<div name="prime_payment_info">
+								<div t-if="o.date" name="payment_date">
+									<span>Payment Date: </span>
+									<span t-field="o.date"/>
+								</div>
+								<div t-if="o.currency_id">
+									<span>Currency: </span>
+									<span t-field="o.currency_id.name"/>
+								</div>
+								<div  t-if="o.code_uid" name="code_uid">
+									<span>IUD: </span>
+									<span t-field="o.code_uid"/>
+								</div>
+							</div>
+						</div>
+						<div class="col-5">
+							<t t-if="o.move_id.dfe_transmission_mode_id.shortcut=='1' or o.move_id.dfe_transmission_mode_id.shortcut=='2'">
+								<div class="text-center">
+									<t t-if="o.code_uid">
+										<img align="right" t-attf-src="data:image/png;base64,#{o.move_id.qr_code}" alt="" t-if="o.move_id.qr_code"/>
+
+									</t>
+								</div>
+							</t>
+						</div>
+					</div>
+					<div style="margin-top:40px;"></div>
+
+					<div name="prime_amount_info">
+						<span>
+							Receipt of payment of the following documents(s), in the total amount of <strong><span style="padding-left: 3px;" t-esc="o.get_amount(o.amount)"/></strong> (<span style="padding-left: 3px;" t-esc="o.get_amount_in_words(o.amount)"/>)
+						</span>
+					</div>
+
+					<div style="margin-top:40px;"></div>
+
+					<t t-set="reconciled_data" t-value="o.move_id._get_reconciled_invoices_partials()"/>
+					<t t-set="invoice_partials" t-value="reconciled_data[0] if reconciled_data else []"/>
+
+					<t t-if="invoice_partials">
+						<table class="o_has_total_table table o_main_table table-borderless mb-0">
+							<thead>
+								<tr>
+									<th style="border-top: 1px solid #FFFFFF;"><span>Document</span></th>
+									<th style="border-top: 1px solid #FFFFFF;"><span>Description</span></th>
+									<th class="text-end" style="border-top: 1px solid #FFFFFF;"><span>Invoice Amount</span></th>
+									<th class="text-end" style="border-top: 1px solid #FFFFFF;"><span>Amount Paid</span></th>
+									<th class="text-end" style="border-top: 1px solid #FFFFFF;"><span>Balance</span></th>
+								</tr>
+							</thead>
+							<tbody>
+								<t t-set="count" t-value="1"/>
+								<t t-set="sum_total_invoices" t-value="0"/>
+								<t t-set="sum_total_paid" t-value="0"/>
+								<t t-set="sum_total_residual" t-value="0"/>
+								
+								<tr t-foreach="invoice_partials" t-as="rec">
+									<!-- rec é uma tupla: (partial, amount, invoice_line) -->
+									<t t-set="amount" t-value="rec[1]"/>
+									<t t-set="inv_line" t-value="rec[2]"/>
+									<t t-set="inv" t-value="inv_line.move_id"/>
+									
+									<t t-if="count==1">
+										<td style="border-top: 1px solid #000000;"><span t-field="inv.name"/></td>
+										<td style="border-top: 1px solid #000000;"><span t-field="inv.ref"/></td>
+										<td style="border-top: 1px solid #000000;" class="text-end"><span t-field="inv.amount_total"/></td>
+										<td style="border-top: 1px solid #000000;" class="text-end">
+											<span t-esc="amount" t-options="{'widget': 'monetary', 'display_currency': inv.currency_id}"/>
+										</td>
+										<td style="border-top: 1px solid #000000;" class="text-end"><span t-field="inv.amount_residual"/></td>
+									</t>
+									<t t-else="">
+										<td><span t-field="inv.name"/></td>
+										<td><span t-field="inv.ref"/></td>
+										<td class="text-end"><span t-field="inv.amount_total"/></td>
+										<td class="text-end">
+											<span t-esc="amount" t-options="{'widget': 'monetary', 'display_currency': inv.currency_id}"/>
+										</td>
+										<td class="text-end"><span t-field="inv.amount_residual"/></td>
+									</t>
+									<t t-set="count" t-value="count+1"/>
+									<t t-set="sum_total_invoices" t-value="sum_total_invoices+inv.amount_total"/>
+									<t t-set="sum_total_paid" t-value="sum_total_paid+amount"/>
+									<t t-set="sum_total_residual" t-value="sum_total_residual+inv.amount_residual"/>
+								</tr>
+								<tr>
+									<td colspan="2" style="border-top: 1px solid #FFFFFF;" class="text-end"><strong>Total (<span t-field="o.currency_id.name"/>)</strong></td>
+									<td class="text-end"><strong><span t-esc="sum_total_invoices"/></strong></td>
+									<td class="text-end"><strong><span t-esc="sum_total_paid"/></strong></td>
+									<td class="text-end"><strong><span t-esc="sum_total_residual"/></strong></td>
+								</tr>
+							</tbody>
+						</table>
+					</t>
+
+					<div style="margin-top:40px;"></div>
+
+					<!-- <div t-if="o.old_invoice_number" name="old_invoice_info">
+						<span>
+							<strong>Reference:</strong> <span t-esc="o.old_invoice_number"/>
+						</span>
+					</div> -->
+					
+					<div name="prime_journal_info">
+						<span>
+							Payment made through <span t-esc="o.journal_id.name"/>
+						</span>
+					</div>
+
+					<div style="margin-top:15px;">
+						<div t-if="o.code_uid" name="efatura_data">
+							<strong>Serie:</strong> <span t-field="o.dfe_serie"/><br/>
+							<strong>Document Type:</strong> <span t-field="o.move_id.dfe_document_type"/><br/>
+							<strong>Document Number:</strong> <span t-field="o.dfe_number"/><br/>
+							<strong>Date:</strong> <span t-field="o.dfe_invoice_date"/><br/>
+						</div>
+					</div>
+
+					<hr t-if="o.code_uid and o.dfe_payment_issue_status == 'not_issued'" style="border-top: 1px solid #212529;"/>
+					<t t-if="o.code_uid and o.dfe_payment_issue_status == 'not_issued'">
+						<div class="col-12">
+							<t t-if="o.dfe_transmission_mode_id.shortcut=='2' or (o.dfe_payment_issue_status=='not_issued' and o.dfe_transmission_mode_id.shortcut=='1')">
+								<h5 style="text-align:center;font-size:14px;font-weight:600;">ISSUED IN OFFLINE CONTINGENCY</h5>
+							</t>
+							<t t-if="o.dfe_transmission_mode_id.shortcut=='3'">
+								<h5 style="text-align:center;font-size:14px;font-weight:600;">ISSUED IN CONTINGENCY OFF</h5>
+								<h5 style="text-align:center;font-size:14px;font-weight:600;">IUC ____/________</h5>
+							</t>
+							<p style="text-align:center;">Authorization Pending</p>
+						</div>
+					</t>
+
+					<div t-if="o.move_id.code_uid and o.dfe_payment_issue_status == 'not_issued'" style="font-size:12px;margin-top:10px;">
+						<span t-field="o.company_id.dfe_dfa_footer_text"/>
+					</div>
+				
+				</div>
+			</xpath>
+			
+        </template>
+
+    </data>
+</odoo>

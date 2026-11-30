@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="s_prime_hero" name="Hero Prime">
+        <section class="s_prime_hero" data-snippet="s_prime_hero" data-name="Hero Prime" data-interval="6">
+            <div class="sph-stage">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-lg-6 sph-copy">
+                            <h1 class="sph-title">Duas décadas<br/>a concretizar<br/>o futuro digital<br/>das organizações.</h1>
+                            <p class="sph-lead">Desde 2008, desenvolvemos soluções digitais que modernizam organizações e conectam o setor público, o privado e a academia.</p>
+                            <div class="sph-actions">
+                                <a href="/solucoes" class="btn btn-primary btn-lg">Conheça as soluções →</a>
+                                <a href="/contactus" class="btn btn-outline-secondary btn-lg sph-btn-ghost">Fale connosco</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="sph-screen">
+                <div class="sph-slide sph-active" data-sph-index="0">
+                    <img class="img img-fluid" src="/website_prime_hero/static/src/img/ecra-1-primehotel.webp" alt="primeHotel · Planning de quartos" loading="eager" fetchpriority="high" decoding="async"/>
+                </div>
+                <div class="sph-slide" data-sph-index="1">
+                    <img class="img img-fluid" src="/website_prime_hero/static/src/img/ecra-2-primeems.webp" alt="primeEMS · Candidaturas" loading="eager" decoding="async"/>
+                </div>
+                <div class="sph-slide" data-sph-index="2">
+                    <img class="img img-fluid" src="/website_prime_hero/static/src/img/ecra-3-primergm.webp" alt="primeRGM · Registo de garantias" loading="eager" decoding="async"/>
+                </div>
+                </div>
+            </div>
+            <div class="sph-seam">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-lg-6 sph-seam-left">
+                            <span class="sph-arrow" aria-hidden="true">↓</span>
+                        </div>
+                        <div class="col-lg-6 sph-tabs">
+                            <button type="button" class="sph-tab sph-active" data-sph-index="0">
+                                <span class="sph-bar"><span class="sph-bar-fill"></span></span>
+                                <span class="sph-tab-name">primeHotel</span>
+                                <span class="sph-tab-sub">Planning de quartos</span>
+                            </button>
+                            <button type="button" class="sph-tab" data-sph-index="1">
+                                <span class="sph-bar"><span class="sph-bar-fill"></span></span>
+                                <span class="sph-tab-name">primeEMS</span>
+                                <span class="sph-tab-sub">Candidaturas</span>
+                            </button>
+                            <button type="button" class="sph-tab" data-sph-index="2">
+                                <span class="sph-bar"><span class="sph-bar-fill"></span></span>
+                                <span class="sph-tab-name">primeRGM</span>
+                                <span class="sph-tab-sub">Registo de garantias</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </template>
+
+    <template id="prime_hero_snippets" inherit_id="website.snippets" name="Hero Prime · registo">
+        <xpath expr="//snippets[@id='snippet_structure']" position="inside">
+            <t t-snippet="website_prime_hero.s_prime_hero" string="Hero Prime" group="intro" t-thumbnail="/website_prime_hero/static/src/img/thumbnail.svg"/>
+        </xpath>
+    </template>
+</odoo>

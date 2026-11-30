@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+	<data>
+
+		<record model="ir.ui.view" id="product_category_efatura_form">
+			<field name="name">product.category.efatura.form</field>
+			<field name="model">product.category</field>
+			<field name="inherit_id" ref="product.product_category_form_view"/>
+			<field name="arch" type="xml">
+				<field name="parent_id" position="after">
+					<field name="code" />
+				</field> 
+			</field>
+		</record>
+
+		<!-- Views for Product Template Form View -->
+
+		<record model="ir.ui.view" id="product_template_original_efatura_form">
+			<field name="name">product.template.original.efatura.form</field>
+			<field name="model">product.template</field>
+			<field name="inherit_id" ref="product.product_template_form_view"/>
+			<field name="arch" type="xml">
+				<field name="attribute_line_ids" position="after">
+					<field name="categ_code" invisible="1" />
+					<field name="address_mandatory" invisible="1" />
+					<field name="dfe_reason_not_settlement_tax_mandatory" invisible="1" />
+				</field> 
+			</field>
+		</record>
+
+		<record model="ir.ui.view" id="product_template_efatura_form">
+			<field name="name">product.template.efatura.form</field>
+			<field name="model">product.template</field>
+			<field name="inherit_id" ref="product.product_template_only_form_view"/>
+			<field name="arch" type="xml">
+				<field name="default_code" position="replace">
+					<field name="default_code" required="1" />
+				</field> 
+				<field name="default_code" position="after">
+					<field name="dfe_location_id" domain="[('selectable', '=', True)]" />
+					<field name="address" required = "address_mandatory == True" />
+				</field> 
+				<field name="taxes_id" position="after">
+					<field name="dfe_reason_not_settlement_tax_id" string="Exempt Reason" required="dfe_reason_not_settlement_tax_mandatory == True" invisible="dfe_reason_not_settlement_tax_mandatory != True" force_save="1" options="{'no_create': True,'no_create_edit': True}"/>
+				</field> 
+			</field>
+		</record>
+
+		<!-- Views for Customer and Vendor Products -->
+		<record model="ir.ui.view" id="product_template_purchasable_efatura_tree">
+			<field name="name">product.template.purchasable.efatura.tree</field>
+			<field name="model">product.template</field>
+			<field name="inherit_id" ref="account.product_template_list_view_purchasable_inherit"/>
+			<field name="arch" type="xml">
+				<field name="supplier_taxes_id" position="after">
+					<field name="property_account_income_id" />
+					<field name="property_account_expense_id" />
+				</field> 
+			</field>
+		</record>
+		<record model="ir.ui.view" id="product_template_sellable_efatura_tree">
+			<field name="name">product.template.sellable.efatura.tree</field>
+			<field name="model">product.template</field>
+			<field name="inherit_id" ref="account.product_template_list_view_sellable_inherit"/>
+			<field name="arch" type="xml">
+				<field name="taxes_id" position="after">
+					<field name="property_account_income_id" />
+					<field name="property_account_expense_id" />
+				</field> 
+			</field>
+		</record>
+		 		
+	</data>
+</odoo>

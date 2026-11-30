@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <record id="wizard_view_efatura_contingency" model="ir.ui.view">
+            <field name="name">wizard.efatura.contingency.form</field>
+            <field name="model">efatura.contingency</field>
+            <field name="arch" type="xml">
+                <form string="DFE contingency">
+					<group>
+						<group>
+							<field name="dfe_transmission_mode_id" required="1"/>
+							<field name="dfe_contingency_description" required = "dfe_contingency_desc_mandatory == True"/>
+							<field name="dfe_contingency_desc_mandatory" invisible="1" />
+						</group>
+						<group>
+							<field name="dfe_contingency_id" required="1" context="{'contingency_reasons':1,'dfe_transmission_mode':dfe_transmission_mode_id}"/>
+							<field name="invoice_id" invisible="1"/>
+							<field name="payment_id" invisible="1"/>
+							<field name="transport_document_id" invisible="1"/>
+						</group>
+					</group>
+                    <footer>
+                        <button string='Confirm' name="send_efatura" type="object" class="btn-primary"/>
+                        <button string="Cancel" class="btn-secondary" special="cancel"/>
+                    </footer>
+               </form>
+            </field>
+        </record>
+
+    </data>
+</odoo>

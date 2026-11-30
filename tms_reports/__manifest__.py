@@ -1,0 +1,37 @@
+# -*- coding: utf-8 -*-
+
+{
+    'name': 'TMS Reports',
+    'version': '19.0.0.1',
+    'category': 'Tourism',
+    'author': 'Primce Consulting, SA',
+    'website': 'http://www.prime.cv',
+    'license' : 'LGPL-3', 
+    'depends': [
+        'tms_reservation',
+        'tms_core',
+    ],
+    'data': [
+        'views/folio_view.xml',
+        'views/booking_view.xml',
+        'security/ir.model.access.csv',
+        'report/report_booking_folio.xml',
+        'report/report_booking.xml',
+        "report/report_menu.xml",
+        'data/mail_data.xml',
+        'wizard/guests_report.xml',
+        'wizard/rooms_report.xml',
+        'wizard/bookings_report.xml',
+        'wizard/tourist_tax_report.xml',
+        'report/report.xml',
+        'report/gender_report.xml',
+        'report/guests_report.xml',
+        'report/rooms_report.xml',
+        'report/bookings_report.xml',
+        'report/tourist_tax_report.xml',
+        'menu/tms_reports_menu.xml',        
+    ],
+    'installable': True,
+    'auto_install': False,
+    'application': True,
+}

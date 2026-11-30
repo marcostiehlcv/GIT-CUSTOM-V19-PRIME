@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+		<template id="report_invoice_footer_primeerp" inherit_id="web.external_layout_standard">
+			<xpath expr="//div[hasclass('o_footer_content')]" position="replace">
+				<div class="text-center" style="border-top: 1px solid black;">
+					<div style="margin-top:20px;font-size:14px;">
+						<strong>Processed by software Prime ERP © Prime Consulting, SA by: <span t-esc="company.get_current_user()"/> </strong>
+					</div>
+				</div>
+			
+			</xpath>
+        </template>
+
+    </data>
+</odoo>

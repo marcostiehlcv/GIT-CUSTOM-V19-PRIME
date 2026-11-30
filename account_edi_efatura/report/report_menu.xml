@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+
+        <!-- DFA -->
+        <record id="action_report_dfa" model="ir.actions.report">
+            <field name="name">DFA</field>
+            <field name="model">account.move</field>
+            <field name="binding_model_id" eval="False"/>
+            <field name="report_type">qweb-pdf</field>
+            <field name="report_name">account_edi_efatura.report_dfa</field>
+            <field name="report_file">account_edi_efatura.report_dfa</field>
+            <field name="print_report_name">('DFA')</field>
+        </record>
+
+    </data>
+</odoo>

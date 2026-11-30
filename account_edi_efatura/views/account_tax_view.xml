@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+	<data>
+
+		<!-- Views for Account Tax Form View -->
+		<record model="ir.ui.view" id="account_tax_efatura_form">
+			<field name="name">account.tax.efatura.form</field>
+			<field name="model">account.tax</field>
+			<field name="inherit_id" ref="account.view_tax_form"/>
+			<field name="arch" type="xml">
+				<field name="amount_type" position="after">
+					<field name="dfe_code_type_tax_id" required="1" />
+				</field> 
+			</field>
+		</record>
+
+		<!-- Views for Account Tax Group Form View -->
+		<record model="ir.ui.view" id="account_tax_group_efatura_retention_form">
+			<field name="name">account.tax.group.efatura.retention.form</field>
+			<field name="model">account.tax.group</field>
+			<field name="inherit_id" ref="account.view_tax_group_form"/>
+			<field name="arch" type="xml">
+				<field name="preceding_subtotal" position="after">
+					<field name="retention_tax" />
+					<field name="iva_tax" />
+				</field> 
+			</field>
+		</record>
+		 		
+	</data>
+</odoo>

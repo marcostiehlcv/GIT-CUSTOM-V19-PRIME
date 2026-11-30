@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <record id="wizard_update_accounts_order_form" model="ir.ui.view">
+            <field name="name">wizard.update.accounts.order.form</field>
+            <field name="model">update.accounts.order</field>
+            <field name="arch" type="xml">
+                <form string="Update Accounts Order">
+                    <footer>
+                        <button string='Confirm' name="action_update_accounts_order" type="object" class="btn-primary"/>
+                        <button string="Cancel" class="btn-secondary" special="cancel"/>
+                    </footer>
+               </form>
+            </field>
+        </record>
+
+		<record id="wizard_update_accounts_order_action" model="ir.actions.act_window">
+			<field name="name">Update Accounts Order</field>
+			<field name="res_model">update.accounts.order</field>
+			<field name="view_mode">form</field>
+			<field name="target">new</field>
+		</record>
+
+    </data>
+</odoo>

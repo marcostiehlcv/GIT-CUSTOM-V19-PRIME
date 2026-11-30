@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <record id="view_product_pricelist_tms_inherit" model="ir.ui.view">
+            <field name="name">product.pricelist.booking.inherit</field>
+			<field name="model">product.pricelist</field>
+			<field name="inherit_id" ref="tms_core.view_product_pricelist_tms_form"/>
+			<field name="arch" type="xml">
+				<field name="day_use" position="after">
+					<field name="pricelist_config" widget="boolean_toggle" />
+				</field>
+				<field name="item_ids" position="replace">
+					<field name="item_ids" nolabel="1" context="{'default_property_id':property_id,'default_applied_on':'2_product_category'}" colspan="4">
+						<list string="Items">
+							<field name="categ_id" domain="[('isroomtype', '=', True)]"/>
+							<field name="booking_condition_id"/>
+							<field name="max_adults"/>
+							<field name="max_occupancy"/>
+							<field name="fixed_price"/>
+							<field name="fixed_price_euros"/>
+							<field name="additional_price"/>
+							<field name="additional_price_euros"/>
+						</list>
+						<form string="Item">
+							<group col="4">
+								<field name="property_id" invisible="1"/>
+								<field name="applied_on"/>
+								<field name="categ_id" domain="[('isroomtype', '=', True)]" context="{'product_category_filter_by_property': True, 'property_id': property_id}"/>
+								<field name="booking_condition_id" domain="[('property_id','=',property_id)]"/>
+								<field name="max_adults"/>
+								<field name="max_occupancy"/>
+								<field name="fixed_price"/>
+								<field name="fixed_price_euros"/>
+								<field name="additional_price"/>
+								<field name="additional_price_euros"/>
+							</group>
+						</form>
+					</field>
+                </field>
+            </field>
+        </record>		
+    </data>
+</odoo>

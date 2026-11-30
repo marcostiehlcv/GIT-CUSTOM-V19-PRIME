@@ -1,0 +1,931 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <data>
+
+        <record id="act_booking_2_folio" model="ir.actions.act_window">
+            <field name="name">Folios</field>
+            <field name="res_model">tms.booking.folio</field>
+            <field name="view_mode">list,form</field>
+            <field name="context">{'search_default_booking_id': [active_id], 'default_booking_id': active_id}</field>
+            <field name="help" type="html">
+                <p class="o_view_nocontent_smiling_face">
+                    Create a new folio, the first step of a new sale!
+                </p>
+            </field>
+        </record>
+
+        <record id="act_booking_2_invoice" model="ir.actions.act_window">
+            <field name="name">Invoices</field>
+            <field name="res_model">account.move</field>
+            <field name="view_mode">list,form</field>
+            <field name="context">{'search_default_booking_id': [active_id], 'default_booking_id': active_id,'search_default_move_type': 'out_invoice'}</field>
+            <field name="help" type="html">
+                <p class="o_view_nocontent_smiling_face">
+                    Create a new invoice!
+                </p>
+            </field>
+        </record>
+
+        <record id="view_tms_booking_condition_tree" model="ir.ui.view">
+            <field name="name">tms.booking.condition.tree</field>
+            <field name="model">tms.booking.condition</field>
+            <field name="priority" eval="8"/>
+            <field name="arch" type="xml">
+                <list string="Booking Conditions">
+                    <field name="name"/>
+                    <field name="property_id"/>
+                </list>
+            </field>
+        </record>
+
+        <record id="view_tms_booking_condition_form" model="ir.ui.view">
+            <field name="name">tms.booking.condition.form</field>
+            <field name="model">tms.booking.condition</field>
+            <field name="priority" eval="8"/>
+            <field name="arch" type="xml">
+                <form string="Booking Conditions">
+                    <sheet>
+                        <group col="4" colspan="4">
+                            <field name="name"/>
+                            <field name="property_id" readonly="has_default_property == True"/>
+                            <field name="has_default_property" invisible="1"/>
+                        </group>
+                        <group>
+                            <field name="description"/>
+                        </group>
+                    </sheet>
+                </form>
+            </field>
+        </record>
+
+        <record id="view_tms_booking_condition_search" model="ir.ui.view">
+            <field name="name">tms.booking.condition.search</field>
+            <field name="model">tms.booking.condition</field>
+            <field name="priority" eval="8"/>
+            <field name="arch" type="xml">
+                <search string="Booking Conditions">
+                    <field name="name"/>
+                    <field name="property_id"/>
+                </search>
+            </field>
+        </record>
+
+        <record model="ir.actions.act_window" id="act_open_tms_booking_condition_view">
+            <field name="name">Booking Conditions</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">tms.booking.condition</field>
+            <field name="view_mode">list,form</field>
+            <field name="search_view_id" ref="view_tms_booking_condition_search"/>
+            <field name="domain">[]</field>
+            <field name="context">{}</field>
+            <field name="help" type="html">
+                <p class="oe_view_nocontent_create">
+                    Click to add new Booking Condition.
+                </p>
+            </field>
+        </record>
+        <record model="ir.actions.act_window.view" id="act_open_tms_booking_condition_view_form">
+            <field name="act_window_id" ref="act_open_tms_booking_condition_view"/>
+            <field name="sequence" eval="20"/>
+            <field name="view_mode">form</field>
+            <field name="view_id" ref="view_tms_booking_condition_form"/>
+        </record>
+        <record model="ir.actions.act_window.view" id="act_open_tms_booking_condition_view_tree">
+            <field name="act_window_id" ref="act_open_tms_booking_condition_view"/>
+            <field name="sequence" eval="10"/>
+            <field name="view_mode">list</field>
+            <field name="view_id" ref="view_tms_booking_condition_tree"/>
+        </record>
+
+        <!-- BOOKING GROUP VIEWS -->
+        <record model="ir.ui.view" id="kanban_view_tms_booking">
+            <field name="name">Booking Kanban</field>
+            <field name="model">tms.booking</field>
+            <field name="arch" type="xml">
+                <kanban class="o_booking_kanban_view">
+                    <field name="checkin"/>
+                    <field name="checkout"/>
+                    <field name="num_guests"/>
+                    <field name="kanban_checkin_day"/>
+                    <field name="kanban_checkin_month_year"/>
+                    <field name="kanban_checkout_day"/>
+                    <field name="kanban_checkout_month_year"/>
+                    <field name="day_use"/>
+                    <templates>
+						<t t-name="card" class="p-0 row">
+                            <t t-value="record.state.raw_value" t-set="state"/>
+                            <div t-attf-class="d-flex flex-column p-0 oe_kanban_card oe_kanban_global_click">
+                                <div class="o_kanban_content p-0 m-0 position-relative row d-flex flex-fill">
+                                    <t t-if="state == 'request'">
+                                        <div class="col-3 o_booking_left_request p-2 text-center d-flex flex-column justify-content-center">
+                                            <div class="o_day"><t t-if="record.checkin.raw_value"><field name="kanban_checkin_day"/></t></div>
+                                            <div style="font-size:12px;">
+                                                <t t-if="record.checkin.raw_value"><field name="kanban_checkin_month_year"/></t>
+                                            </div>
+                                            <div>To</div>
+                                            <div class="o_day"><t t-if="record.checkout.raw_value"><field name="kanban_checkout_day"/></t></div>
+                                            <div style="font-size:12px;">
+                                                <t t-if="record.checkout.raw_value"><field name="kanban_checkout_month_year"/></t>
+                                            </div>
+                                        </div>
+                                    </t>
+                                    <t t-if="state == 'pending'">
+                                        <div class="col-3 o_booking_left_pending p-2 text-center d-flex flex-column justify-content-center">
+                                            <div class="o_day"><t t-if="record.checkin.raw_value"><field name="kanban_checkin_day"/></t></div>
+                                            <div style="font-size:12px;">
+                                                <t t-if="record.checkin.raw_value"><field name="kanban_checkin_month_year"/></t>
+                                            </div>
+                                            <div>To</div>
+                                            <div class="o_day"><t t-if="record.checkout.raw_value"><field name="kanban_checkout_day"/></t></div>
+                                            <div style="font-size:12px;">
+                                                <t t-if="record.checkout.raw_value"><field name="kanban_checkout_month_year"/></t>
+                                            </div>
+                                        </div>
+                                    </t>
+                                    <t t-if="state == 'confirmed'">
+                                        <div class="col-3 o_booking_left_confirmed p-2 text-center d-flex flex-column justify-content-center">
+                                            <div class="o_day"><t t-if="record.checkin.raw_value"><field name="kanban_checkin_day"/></t></div>
+                                            <div style="font-size:12px;">
+                                                <t t-if="record.checkin.raw_value"><field name="kanban_checkin_month_year"/></t>
+                                            </div>
+                                            <div>To</div>
+                                            <div class="o_day"><t t-if="record.checkout.raw_value"><field name="kanban_checkout_day"/></t></div>
+                                            <div style="font-size:12px;">
+                                                <t t-if="record.checkout.raw_value"><field name="kanban_checkout_month_year"/></t>
+                                            </div>
+                                        </div>
+                                    </t>
+                                    <t t-if="state == 'no_show'">
+                                        <div class="col-3 o_booking_left_no_show p-2 text-center d-flex flex-column justify-content-center">
+                                            <div class="o_day"><t t-if="record.checkin.raw_value"><field name="kanban_checkin_day"/></t></div>
+                                            <div style="font-size:12px;">
+                                                <t t-if="record.checkin.raw_value"><field name="kanban_checkin_month_year"/></t>
+                                            </div>
+                                            <div>To</div>
+                                            <div class="o_day"><t t-if="record.checkout.raw_value"><field name="kanban_checkout_day"/></t></div>
+                                            <div style="font-size:12px;">
+                                                <t t-if="record.checkout.raw_value"><field name="kanban_checkout_month_year"/></t>
+                                            </div>
+                                        </div>
+                                    </t>
+                                    <t t-if="state == 'done'">
+                                        <div class="col-3 o_booking_left_checkout p-2 text-center d-flex flex-column justify-content-center">
+                                            <div class="o_day"><t t-if="record.checkin.raw_value"><field name="kanban_checkin_day"/></t></div>
+                                            <div style="font-size:12px;">
+                                                <t t-if="record.checkin.raw_value"><field name="kanban_checkin_month_year"/></t>
+                                            </div>
+                                            <div>To</div>
+                                            <div class="o_day"><t t-if="record.checkout.raw_value"><field name="kanban_checkout_day"/></t></div>
+                                            <div style="font-size:12px;">
+                                                <t t-if="record.checkout.raw_value"><field name="kanban_checkout_month_year"/></t>
+                                            </div>
+                                        </div>
+                                    </t>
+                                    <t t-if="state == 'cancelled'">
+                                        <div class="col-3 o_booking_left_cancelled p-2 text-center d-flex flex-column justify-content-center">
+                                            <div class="o_day"><t t-if="record.checkin.raw_value"><field name="kanban_checkin_day"/></t></div>
+                                            <div style="font-size:12px;">
+                                                <t t-if="record.checkin.raw_value"><field name="kanban_checkin_month_year"/></t>
+                                            </div>
+                                            <div>To</div>
+                                            <div class="o_day"><t t-if="record.checkout.raw_value"><field name="kanban_checkout_day"/></t></div>
+                                            <div style="font-size:12px;">
+                                                <t t-if="record.checkout.raw_value"><field name="kanban_checkout_month_year"/></t>
+                                            </div>
+                                        </div>
+                                    </t>
+
+                                    <div class="col-9 py-2 px-3 d-flex flex-column justify-content-between pt-3">
+                                        <span style="font-size:16px;">
+                                            <span style="font-weight:bold;">Reservation No: </span>
+                                            <field name="reservation_no"/>
+                                        </span>
+                                        <div style="font-size:14px;font-weight:bold;"><field name="property_id"/></div>
+                                        <div>
+                                            <t t-if="record.customer_id.raw_value"><b><field
+                                                    name="customer_id"/></b><br/></t>
+                                            <t t-if="record.state.raw_value"><b>State</b>: <field
+                                                    name="state"/><br/></t>
+                                            <t t-if="record.num_guests.raw_value"><b>Number of guests</b>: <field
+                                                    name="num_guests"/><br/></t>
+                                            <t t-if="record.num_guests.raw_value"><b>Number of rooms</b>: <field
+                                                    name="num_rooms"/><br/></t>
+                                            <div>
+                                                <div style="float:left;">
+                                                    <t t-if="record.amount_total.raw_value"><span class="badge"><field
+                                                            name="amount_total"/> <field
+                                                            name="currency_symbol"/></span></t>
+                                                </div>
+                                                <div style="float:right;">
+                                                    <t t-if="record.day_use.raw_value == true">
+                                                        <img t-att-src='_s + "/tms_reservation/static/img/day_use.png"'
+                                                             style="width:25px; height:25px;" alt="Day Use"/>
+                                                    </t>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </t>
+                    </templates>
+                </kanban>
+            </field>
+        </record>
+
+        <record id="view_tms_booking_tree" model="ir.ui.view">
+            <field name="name">tms.booking.tree</field>
+            <field name="model">tms.booking</field>
+            <field name="priority" eval="8"/>
+            <field name="arch" type="xml">
+                <list string="Bookings">
+                    <field name="reservation_no"/>
+                    <field name="property_id"/>
+                    <field name="customer_id"/>
+                    <field name="booking_date"/>
+                    <field name="checkin"/>
+                    <field name="checkout"/>
+                    <field name="state"/>
+                    <field name="amount_total" sum="Total amount"/>
+                </list>
+            </field>
+        </record>
+
+        <record id="view_tms_booking_form" model="ir.ui.view">
+            <field name="name">tms.booking.form</field>
+            <field name="model">tms.booking</field>
+            <field name="priority" eval="8"/>
+            <field name="arch" type="xml">
+                <form string="Booking">
+                    <field name="id" invisible="1"/>
+                    <header>
+						<button name="action_confirmed" string="Confirm" type="object" invisible="id == False or state not in ['request','pending']" class="oe_highlight"/>
+						<button name="action_no_show" string="No Show" type="object" invisible="show_no_show_action == False or id == False" class="oe_highlight"/>
+						<button name="action_cancelled" type="object" string="Cancel" invisible="show_cancel_action == False or id == False" class="oe_highlight" />
+						<button name="action_hosted" string="Checkin" type="object" invisible="show_checkin_action == False" class="oe_highlight" />
+						<button name="action_checkout" string="Checkout" type="object" invisible="show_checkout_action == False" class="oe_highlight" />
+						<button name="action_invoice" string="Invoice" type="object" invisible ="folio_count == 0" groups="tms_reservation.group_tms_invoicing" class="oe_highlight" />
+                        <field name="state" widget="statusbar" statusbar_visible="request,pending,no_show,confirmed,cancelled,done"/>
+                    </header>
+                    <sheet>
+                        <div class="oe_button_box" name="button_box">
+                            <button class="oe_stat_button" type="action" name="%(tms_reservation.act_booking_2_folio)d" invisible="id == False or history_booking == True"
+                                    id="folio_button" icon="fa-usd">
+                                <field name="folio_count" string="Folios" widget="statinfo"/>
+                            </button>
+                            <button class="oe_stat_button" type="action"
+                                    name="%(tms_reservation.act_booking_2_invoice)d" invisible="id == False or history_booking == True"
+                                    groups="tms_reservation.group_tms_invoicing"
+                                    id="folio_button" icon="fa-usd">
+                                <field name="invoice_count" string="Invoices" widget="statinfo"/>
+                            </button>
+                        </div>
+                        <label for='reservation_no' string="Reservation No"/>
+                        <h1>
+                            <field name="reservation_no" readonly="history_booking != True"
+                                   class="oe_inline"/>
+                        </h1>
+                        <group>
+							<group>
+								<field name="day_use"/>
+								<field name="show_checkin_action" invisible="1"/>
+								<field name="show_no_show_action" invisible="1"/>
+								<field name="company_id" invisible="1"/>
+							</group>
+							<group>
+								<field name="history_booking" invisible="1"/>
+								<field name="show_checkout_action" invisible="1"/>
+								<field name="show_cancel_action" invisible="1"/>
+							</group>
+                        </group>
+                        <notebook>
+                            <page name="general_information" string="General Information">
+                                <group name="general_detail">
+									<group>
+										<field name="property_id" required="1" readonly="has_default_property == True" force_save="1"/>
+										<field name="checkin" readonly="1" force_save="1"/>
+										<field name="duration" readonly="1" string="Nights" force_save="1"/>
+										<field name="num_rooms" readonly="1"/>
+										<field name="num_children" readonly="1"/>
+										<field name="motive" readonly="state in ['pending','no_show','cancelled','checkout']"/>
+										<field name="cancellation_reason_id" invisible="state not in ['cancelled']"/>
+										<field name="has_default_property" invisible="1"/>
+									</group>
+									<group>
+										<field name="booking_date" readonly="history_booking != True"/>
+										<field name="checkout" readonly="1" force_save="1"/>
+										<field name="customer_id" domain="[('company_id','=',company_id)]" readonly="state not in ['request']" 
+											 context="{'default_customer_rank': 1, 'default_company_id': company_id, 'no_quick_create': True}"/>
+										<field name="num_adults" readonly="1"/>
+										<field name="booking_channel_id" required="1"/>
+										<field name="client_language"/>
+										<field name="origin" invisible="1"/>
+									</group>
+								</group>
+                                <separator string="Booking Lines" colspan="4"/>
+                                <field name="booking_line" nolabel="1" colspan="4"
+                                       context="{'default_booking_date':booking_date, 'default_property_id':property_id,'default_checkin':checkin,'default_checkout':checkout,'default_duration':duration,'default_day_use':day_use}"
+                                       readonly="state in ['pending','checkout','no_show','cancelled']">
+                                    <list string="Bookings">
+                                        <field name="room_id"/>
+                                        <field name="booking_condition_id"/>
+                                        <field name="checkin"/>
+                                        <field name="checkout"/>
+                                        <field name="duration"/>
+                                        <field name="price_subtotal"/>
+                                        <field name="price_total"/>
+                                        <field name="state"/>
+
+										<button name="action_confirmed"
+												invisible="state != 'request'"
+												type="object"
+												icon="fa-check text-success"
+												title="Confirm booking"/>
+										<button name="action_cancelled"
+												invisible="state != 'confirmed'"
+												type="object"
+												icon="fa-times-circle text-danger"
+												title="Cancel booking"/>
+										<button name="action_no_show"
+												invisible="state != 'confirmed'"
+												type="object"
+												icon="fa-level-down text-danger"
+												title="Mark as no-show"/>
+										<button name="action_hosted"
+												invisible="state != 'confirmed'"
+												type="object"
+												icon="fa-key text-success"
+												title="Check in"/>
+												
+                                    </list>
+                                    <form string="Booking">
+                                        <header>
+                                            <button name="action_no_show" string="No Show" type="object"
+                                                     invisible="state != 'confirmed'" class="oe_highlight"/>
+                                            <button name="action_cancelled" type="object" string="Cancel"
+                                                    invisible="state not in ['pending','confirmed']" class="oe_highlight"/>
+                                            <button name="action_hosted" string="Checkin" type="object"
+                                                     invisible="state != 'confirmed'" class="oe_highlight"/>
+                                            <button name="action_checkout" string="Checkout" type="object"
+                                                    invisible="state != 'hosted'" class="oe_highlight"/>
+                                            <field name="state" widget="statusbar"
+                                                   statusbar_visible="request,pending,confirmed,no_show,cancelled,hosted,checkout"/>
+                                        </header>
+                                        <sheet>
+                                            <field name="id" invisible="1"/>
+                                            <group>
+												<group>
+													<field name="day_use"/>
+													<field name="history_booking" invisible="1"/>
+												</group>
+												<group>
+													<field name="property_id"/>
+												</group>
+                                            </group>
+                                            <group name="general_detail">
+												<group>
+													<field name="booking_date" readonly="history_booking != True"/>
+													<field name="checkin"/>
+													<field name="room_id" domain="[('property_id','=',property_id)]"
+														   context="{'filter_property_id': property_id, 'filter_checkin':checkin, 'filter_checkout':checkout, 'filter_room_id':room_id}"
+														   options="{'no_create': 1}"/>
+													<field name="booking_condition_id" readonly="1"/>
+													<field name="num_children"/>
+													<field name="extra_beds_amount"/>
+													<field name="tax_id" widget="many2many_tags"
+														   options="{'no_create': True}"
+														   domain="[('type_tax_use','=','sale'),('company_id','=',parent.company_id)]"/>
+													<field name="discount"/>
+													<field name="price_subtotal"/>
+												</group>
+												<group>
+													<field name="duration"/>
+													<field name="checkout"/>
+													<field name="pricelist_id" domain="[('property_id','=',property_id)]"
+														   context="{'filter_property_id': property_id, 'filter_checkin':checkin, 'filter_checkout':checkout,'filter_day_use':day_use}"
+														   options="{'no_create': 1}"/>
+													<field name="pricelist_item_id"
+														   domain="[('pricelist_id','=',pricelist_id)]"
+														   context="{'filter_property_id': property_id,'filter_pricelist_id': pricelist_id, 'filter_checkin':checkin, 'filter_checkout':checkout, 'filter_room_id':room_id}"
+														   options="{'no_create': 1}"/>
+													<field name="num_adults"/>
+													<field name="num_extra_bed"/>
+													<field name="price_unit"/>
+													<field name="price_tax"/>
+													<field name="price_total"/>
+												</group>
+                                            </group>
+                                            <group name="tourist_tax" string="Tourist Tax">
+												<group>
+													<field name="tourist_tax_nights" string="Nights"/>
+													<field name="tourist_tax_guests" string="Number of Guests"/>
+													<field name="guests_names" invisible="1"/>
+												</group>
+												<group>
+													<field name="tourist_tax_amount" string="Unitary Amount"/>
+													<field name="tourist_tax_total" string="Total"/>
+												</group>
+                                            </group>
+                                            <group col="4" name="cancelation" string="Cancelation"
+                                                   invisible="state != 'cancelled'">
+                                                <field name="cancellation_reason_id"/>
+                                            </group>
+                                            <notebook colspan="4">
+                                                <page name="guests" string="Guests">
+                                                    <group string="Guests" name="guests1" col="4">
+                                                        <field name="guest_ids" domain="[('company_id','=',parent.company_id)]" colspan="4" nolabel="1"
+                                                               readonly="state in ['pending','no_show','checkout']"
+															    context="{'default_company_id': parent.company_id}"
+                                                               required="1">
+                                                            <list>
+                                                                <field name="name"/>
+                                                                <field name="email"/>
+                                                                <field name="phone"/>
+                                                                <field name="mobile"/>
+                                                            </list>
+                                                        </field>
+                                                    </group>
+													<group col="4">
+														<field name="guest_folio_id" context="{'filter_booking_guests': 1, 'guest_ids':guest_ids,'customer_id':parent.customer_id}"/>
+													</group>
+                                                </page>
+                                            </notebook>
+                                        </sheet>
+                                    </form>
+                                </field>
+                                <group name="note_group" col="6" class="mt-2 mt-md-0">
+                                    <group colspan="4">
+                                        <field name="note" nolabel="1" placeholder="Notes..."/>
+                                    </group>
+                                    <group class="oe_subtotal_footer oe_right" colspan="2" name="sale_total">
+                                        <field name="amount_untaxed" widget='monetary'
+                                               options="{'currency_field': 'currency_id'}"/>
+                                        <field name="amount_tax" widget='monetary'
+                                               options="{'currency_field': 'currency_id'}"/>
+                                        <div class="oe_subtotal_footer_separator oe_inline o_td_label">
+                                            <label for="amount_total"/>
+                                        </div>
+                                        <field name="amount_total" nolabel="1" class="oe_subtotal_footer_separator"
+                                               widget='monetary' options="{'currency_field': 'currency_id'}"/>
+                                    </group>
+                                    <div class="oe_clear"/>
+                                </group>
+                            </page>
+                            <page name="description" string="Description">
+                                <group col="4" colspan="4">
+                                    <field name="description" nolabel="1"
+                                           readonly="state in ['pending','checkout','no_show','cancelled']"/>
+                                </group>
+                            </page>
+                            <page name="noshow" string="No-Show" invisible="state not in ['no_show']">
+                                <group>
+									<group>
+										<field name="noshow_token" readonly="1"/>
+										<field name="noshow_date" readonly="1"/>
+										<field name="noshow_reason_id" readonly="1"/>
+									</group>
+									<group>
+										<field name="noshow_url" readonly="1"/>
+										<field name="noshow_state" readonly="1"/>
+									</group>
+                                </group>
+                                <separator string="Observations"/>
+                                <group col="4" colspan="4">
+                                    <field name="noshow_obs" nolabel="1"
+                                           readonly="state in ['pending','checkout','no_show','cancelled']"/>
+                                </group>
+                            </page>
+                        </notebook>
+                    </sheet>
+                    <!-- Chatter -->
+                    <chatter reload_on_attachment="True"/>
+                </form>
+            </field>
+        </record>
+
+        <record id="view_tms_booking_search" model="ir.ui.view">
+            <field name="name">tms.booking.search</field>
+            <field name="model">tms.booking</field>
+            <field name="arch" type="xml">
+                <search string="Bookings">
+                    <field name="property_id"/>
+                    <field name="reservation_no"/>
+                    <field name="customer_id"/>
+                    <field name="guest_names"/>
+                    <field name="guest_emails"/>
+                    <field name="date_checkin"/>
+                    <field name="date_checkout"/>
+                    <field name="date_booking"/>
+                    <field name="origin"/>
+                    <field name="state"/>
+                    <filter name="today_checkins" string="Today's checkins"
+                            domain="[('date_checkin', '=', time.strftime('%%Y-%%m-%%d'))]" help="Current date checkin"/>
+                    <filter name="today_checkouts" string="Today's checkouts"
+                            domain="[('date_checkout', '=', time.strftime('%%Y-%%m-%%d'))]"
+                            help="Current date checkout"/>
+                    <filter name="day_use" string="Day Use" help="Day Use" domain="[('day_use','=',True)]"/>
+                    <group>
+                        <filter name="property_id" string="Property" domain="" context="{'group_by':'property_id'}"/>
+                        <filter name="origin" string="Origin" domain="" context="{'group_by':'origin'}"/>
+                        <filter name="state" string="State" domain="" context="{'group_by':'state'}"/>
+                        <filter name="booking_channel_id" string="Booking Channel" domain="" context="{'group_by':'booking_channel_id'}"/>
+                    </group>
+                </search>
+            </field>
+        </record>
+
+        <!-- TIMELINE VIEW -->
+        <record id="timeline_view_reservation" model="ir.ui.view">
+            <field name="name">tms.booking.timeline</field>
+            <field name="type">timeline</field>
+            <field name="model">tms.booking.line</field>
+            <field name="priority" eval="30"/>
+            <field name="arch" type="xml">
+                <timeline
+                        date_start="checkin"
+                        date_stop="checkout"
+                        default_group_by="room_id"
+                        event_open_popup="true"
+                        zoomKey="ctrlKey"
+                        mode="month"
+                        colors="#f5c418: state == 'request'; #f5c418: state == 'pending'; #5bd970: state == 'confirmed'; #7c749a: state == 'no_show';#f40f1a: state == 'cancelled';#3a8d47: state == 'hosted';#373052: state == 'checkout';#C70039: state == 'stop_sale';"
+                >
+                    <field name="state_label"/>
+                    <field name="duration"/>
+                    <field name="checkin_label"/>
+                    <field name="checkout_label"/>
+                    <field name="stop_sale"/>
+                    <field name="reservation_planning_config"/>
+                    <templates>
+                        <t t-name="timeline-item">
+                            <t t-if="record.reservation_planning_config == false">
+                                <div class="o_project_timeline_item" style="color:white !important; font-weight:bold;">
+                                    <div style="float: left;">
+                                        <span name="display_name">
+                                            <t t-if="record.stop_sale == true">
+                                                Stop Sale
+                                            </t>
+                                            <t t-if="record.stop_sale == false">
+                                                <t t-esc="record.state_label"/>
+                                            </t>
+                                        </span>
+                                    </div>
+                                    <br></br>
+                                    <small name="planned_hours" class="text-info ml4"
+                                           style="color:white !important;font-weight: 700;">
+                                        <span t-esc="record.checkin_label"/> to <span
+                                            t-esc="record.checkout_label"/>
+                                        <t t-if="record.stop_sale == false">
+                                            / <t t-esc="record.duration"/>
+                                            <t t-if="record.duration &gt; 1"> nights</t>
+                                            <t t-else=""> night</t>
+                                        </t>
+                                    </small>
+                                </div>
+                            </t>
+                        </t>
+                    </templates>
+                </timeline>
+            </field>
+        </record>
+
+        <record model="ir.actions.act_window" id="act_open_tms_booking_lines_view">
+            <field name="name">Booking Planning</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">tms.booking.line</field>
+            <field name="view_mode">timeline</field>
+            <field name="domain">[]</field>
+            <field name="context">{'is_planning': True}</field>
+        </record>
+
+
+        <record model="ir.actions.act_window" id="act_open_tms_booking_view">
+            <field name="name">Bookings</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">tms.booking</field>
+            <field name="view_mode">list,form</field>
+            <field name="search_view_id" ref="view_tms_booking_search"/>
+            <field name="domain">[('reservation_planning_config', '=', False), ('stop_sale', '=', False)]</field>
+            <field name="context">{}</field>
+        </record>
+        <record model="ir.actions.act_window.view" id="act_open_tms_booking_view_form">
+            <field name="act_window_id" ref="act_open_tms_booking_view"/>
+            <field name="sequence" eval="20"/>
+            <field name="view_mode">form</field>
+            <field name="view_id" ref="view_tms_booking_form"/>
+        </record>
+        <record model="ir.actions.act_window.view" id="act_open_tms_booking_view_tree">
+            <field name="act_window_id" ref="act_open_tms_booking_view"/>
+            <field name="sequence" eval="10"/>
+            <field name="view_mode">list</field>
+            <field name="view_id" ref="view_tms_booking_tree"/>
+
+        </record>
+        <record model="ir.actions.act_window.view" id="act_open_tms_booking_view_kanban">
+            <field name="act_window_id" ref="act_open_tms_booking_view"/>
+            <field name="sequence" eval="5"/>
+            <field name="view_mode">kanban</field>
+            <field name="view_id" ref="kanban_view_tms_booking"/>
+        </record>
+
+        <!-- BOOKINGS HISTORY -->
+
+        <record model="ir.actions.act_window" id="act_open_tms_booking_history_view">
+            <field name="name">Bookings History</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">tms.booking</field>
+            <field name="view_mode">list,form</field>
+            <field name="search_view_id" ref="view_tms_booking_search"/>
+            <field name="domain">[('history_booking', '=', True)]</field>
+            <field name="context">{'default_history_booking': True}</field>
+        </record>
+        <record model="ir.actions.act_window.view" id="act_open_tms_booking_history_view_form">
+            <field name="act_window_id" ref="act_open_tms_booking_history_view"/>
+            <field name="sequence" eval="20"/>
+            <field name="view_mode">form</field>
+            <field name="view_id" ref="view_tms_booking_form"/>
+        </record>
+        <record model="ir.actions.act_window.view" id="act_open_tms_booking_history_view_tree">
+            <field name="act_window_id" ref="act_open_tms_booking_history_view"/>
+            <field name="sequence" eval="10"/>
+            <field name="view_mode">list</field>
+            <field name="view_id" ref="view_tms_booking_tree"/>
+        </record>
+        <record model="ir.actions.act_window.view" id="act_open_tms_booking_history_view_kanban">
+            <field name="act_window_id" ref="act_open_tms_booking_history_view"/>
+            <field name="sequence" eval="5"/>
+            <field name="view_mode">kanban</field>
+            <field name="view_id" ref="kanban_view_tms_booking"/>
+        </record>
+
+        <!-- STAYS VIEWS -->
+        <record id="act_booking_line_2_folio" model="ir.actions.act_window">
+            <field name="name">Folios</field>
+            <field name="res_model">tms.booking.folio</field>
+            <field name="view_mode">list,form</field>
+            <field name="context">{'search_default_booking_line_id': [active_id],
+                                   'default_booking_line_id': active_id}</field>
+            <field name="help" type="html">
+                <p class="o_view_nocontent_smiling_face">
+                    Create a new folio, the first step of a new sale!
+                </p>
+            </field>
+        </record>
+
+        <record model="ir.ui.view" id="kanban_view_booking_line">
+            <field name="name">Stay Kanban</field>
+            <field name="model">tms.booking.line</field>
+            <field name="arch" type="xml">
+                <kanban class="o_booking_kanban_view" create="false">
+                    <field name="checkin"/>
+                    <field name="checkout"/>
+                    <templates>
+						<t t-name="card" class="p-0 row">
+                            <t t-value="record.state.raw_value" t-set="state"/>
+                            <div t-attf-class="d-flex flex-column p-0 oe_kanban_card oe_kanban_global_click">
+                                <div class="o_kanban_content p-0 m-0 position-relative row d-flex flex-fill">
+                                    <t t-if="state == 'hosted'">
+                                        <div class="col-3 o_booking_left_checkin p-2 text-center d-flex flex-column justify-content-center">
+                                            <div class="o_day"><t t-esc="record.checkin.raw_value.getDate()"/></div>
+                                            <div style="font-size:12px;">
+                                                <t t-esc="moment(record.checkin.raw_value).format('MMM')"/>
+                                                <t t-esc="record.checkin.raw_value.getFullYear()"/>
+                                            </div>
+                                            <div>To</div>
+                                            <div class="o_day"><t t-esc="record.checkout.raw_value.getDate()"/></div>
+                                            <div style="font-size:12px;">
+                                                <t t-esc="moment(record.checkout.raw_value).format('MMM')"/>
+                                                <t t-esc="record.checkout.raw_value.getFullYear()"/>
+                                            </div>
+                                        </div>
+                                    </t>
+                                    <t t-if="state == 'checkout'">
+                                        <div class="col-3 o_booking_left_checkout p-2 text-center d-flex flex-column justify-content-center">
+                                            <div class="o_day"><t t-esc="record.checkin.raw_value.getDate()"/></div>
+                                            <div style="font-size:12px;">
+                                                <t t-esc="moment(record.checkin.raw_value).format('MMM')"/>
+                                                <t t-esc="record.checkin.raw_value.getFullYear()"/>
+                                            </div>
+                                            <div>To</div>
+                                            <div class="o_day"><t t-esc="record.checkout.raw_value.getDate()"/></div>
+                                            <div style="font-size:12px;">
+                                                <t t-esc="moment(record.checkout.raw_value).format('MMM')"/>
+                                                <t t-esc="record.checkout.raw_value.getFullYear()"/>
+                                            </div>
+                                        </div>
+                                    </t>
+
+                                    <div class="col-9 py-2 px-3 d-flex flex-column justify-content-between pt-3">
+                                        <span style="font-size:16px;">
+                                            <span style="font-weight:bold;">Reservation No: </span>
+                                            <field name="booking_id"/>
+                                        </span>
+                                        <div style="font-size:14px;font-weight:bold;"><field name="property_id"/></div>
+                                        <div>
+                                            <t t-if="record.guest_ids.raw_value"><b>Guests:</b> <field
+                                                    name="guest_ids"/></t>
+                                            <t t-if="record.room_id.raw_value"><b>Room:</b> <field
+                                                    name="room_id"/><br/></t>
+                                            <t t-if="record.state.raw_value"><b>State</b>: <field
+                                                    name="state"/><br/></t>
+                                            <t t-if="record.price_total.raw_value"><span class="badge"><field
+                                                    name="price_total"/> <field name="currency_symbol"/></span></t>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </t>
+                    </templates>
+                </kanban>
+            </field>
+        </record>
+
+        <record id="view_tms_booking_line_tree" model="ir.ui.view">
+            <field name="name">tms.booking.line.tree</field>
+            <field name="model">tms.booking.line</field>
+            <field name="priority" eval="8"/>
+            <field name="arch" type="xml">
+                <list string="Stays" create="false">
+                    <field name="property_id"/>
+                    <field name="booking_id"/>
+                    <field name="room_id"/>
+                    <field name="booking_date"/>
+                    <field name="checkin"/>
+                    <field name="checkout"/>
+                    <field name="state"/>
+                    <field name="price_total" sum="Amount"/>
+                </list>
+            </field>
+        </record>
+
+        <record id="view_tms_booking_line_form" model="ir.ui.view">
+            <field name="name">tms.booking.line.form</field>
+            <field name="model">tms.booking.line</field>
+            <field name="priority" eval="8"/>
+            <field name="arch" type="xml">
+                <form string="Stay" create="false">
+                    <header>
+                        <button name="action_no_show" string="No Show" type="object" invisible="state != 'confirmed'"
+                                class="oe_highlight"/>
+                        <button name="action_cancelled" type="object" string="Cancel" invisible="state not in ['pending','confirmed']"
+                                class="oe_highlight"/>
+                        <button name="action_hosted" string="Checkin" type="object" invisible="state != 'confirmed'"
+                                class="oe_highlight"/>
+                        <button name="action_checkout" string="Checkout" type="object" invisible="state != 'hosted'"
+                                class="oe_highlight"/>
+                        <field name="state" widget="statusbar"
+                               statusbar_visible="pending,confirmed,cancelled,no_show,hosted,checkout"/>
+                    </header>
+                    <sheet>
+                        <field name="id" invisible="1"/>
+                        <div class="oe_button_box" name="button_box" invisible="state == 'stop_sale'">
+                            <button class="oe_stat_button" type="action"
+                                    name="%(tms_reservation.act_booking_line_2_folio)d"
+                                    id="folio_button" icon="fa-usd">
+                                <field name="folio_count" string="Folios" widget="statinfo"/>
+                            </button>
+                        </div>
+                        <group col="4" name="stop_sale_details" invisible="state != 'stop_sale'">
+                            <field name="checkin" string="Start" readonly="1"/>
+                            <field name="checkout" string="End" readonly="1"/>
+                        </group>
+                        <group col="4" invisible="state == 'stop_sale'">
+                            <field name="day_use"/>
+                        </group>
+                        <group col="4" invisible="state == 'stop_sale'">
+							<field name="company_id" invisible="1"/>
+                            <field name="property_id" required="1"/>
+                            <field name="customer_id" required="1" domain="[('company_id','=',company_id)]" 
+								context="{'default_customer_rank': 1, 'default_company_id': company_id, 'no_quick_create': True}" options="{'no_quick_create': True}"/>
+                            <field name="history_booking" invisible="1"/>
+                        </group>
+                        <group col="4" colspan="4" name="general_detail"
+                               invisible="state == 'stop_sale'">
+                            <field name="booking_date" readonly="history_booking != True"/>
+                            <field name="duration"/>
+                            <field name="checkin"/>
+                            <field name="checkout"/>
+                            <field name="room_id" domain="[('property_id','=',property_id)]"
+                                   context="{'filter_property_id': property_id, 'filter_checkin':checkin, 'filter_checkout':checkout, 'filter_room_id':room_id}"
+                                   options="{'no_create': 1}"/>
+                            <field name="pricelist_id" domain="[('property_id','=',property_id)]"
+                                   context="{'filter_property_id': property_id, 'filter_checkin':checkin, 'filter_checkout':checkout,'filter_day_use':day_use}"
+                                   options="{'no_create': 1}"/>
+                            <field name="pricelist_item_id" domain="[('pricelist_id','=',pricelist_id)]"
+                                   context="{'filter_property_id': property_id,'filter_pricelist_id': pricelist_id, 'filter_checkin':checkin, 'filter_checkout':checkout, 'filter_room_id':room_id}"
+                                   options="{'no_create': 1}"/>
+                            <field name="booking_condition_id" readonly="1"/>
+                            <field name="num_adults"/>
+                            <field name="num_children"/>
+                            <field name="num_extra_bed"/>
+                            <field name="extra_beds_amount"/>
+                            <field name="tax_id" widget="many2many_tags" options="{'no_create': True}"
+                                   domain="[('type_tax_use','=','sale'),('company_id','=',parent.company_id)]"/>
+                            <field name="price_unit"/>
+                            <field name="discount"/>
+                            <field name="price_tax"/>
+                            <field name="price_subtotal"/>
+                            <field name="price_total"/>
+                        </group>
+                        <group col="4" colspan="4" name="tourist_tax" string="Tourist Tax"
+                               invisible="state == 'stop_sale'">
+                            <field name="tourist_tax_nights" string="Nights"/>
+                            <field name="tourist_tax_amount" string="Unitary Amount"/>
+                            <field name="tourist_tax_guests" string="Number of Guests"/>
+                            <field name="tourist_tax_total" string="Total"/>
+                        </group>
+                        <group col="4" name="cancelation" string="Cancelation"
+                               invisible="state != 'cancelled'">
+                            <field name="cancellation_reason_id"/>
+                        </group>
+                        <notebook colspan="4" invisible="state == 'stop_sale'">
+                            <page name="guests" string="Guests">
+                                <group col="4" invisible="state != 'pending'">
+                                    <field name="guest_ids" colspan="4" nolabel="1"
+                                           domain="[('company_id','=',company_id)]"
+                                           context="{'filter_property_id': property_id,'default_is_guest':True,'default_company_id': company_id}"
+                                           readonly="state in ['pending','no_show','checkout']"
+                                           required="1">
+                                        <list>
+                                            <field name="name"/>
+                                            <field name="email"/>
+                                            <field name="phone"/>
+                                            <field name="mobile"/>
+                                        </list>
+                                    </field>
+                                </group>
+                            </page>
+                        </notebook>
+                    </sheet>
+                </form>
+            </field>
+        </record>
+
+        <record id="view_tms_booking_line_search" model="ir.ui.view">
+            <field name="name">tms.booking.line.search</field>
+            <field name="model">tms.booking.line</field>
+            <field name="priority" eval="8"/>
+            <field name="arch" type="xml">
+                <search string="Stays">
+                    <field name="property_id"/>
+                    <field name="room_id"/>
+                    <field name="booking_id"/>
+                    <field name="origin"/>
+                    <field name="checkin"/>
+                    <field name="checkout"/>
+                    <field name="booking_date"/>
+                    <field name="state"/>
+                    <field name="guest_ids"/>
+                    <filter string="Checkin" name="filter_checkin"
+                            domain="[('state', '=', 'hosted')]" help="Rooms Checkin"/>
+                    <filter string="Checkout" name="filter_checkout"
+                            domain="[('state', '=', 'checkout')]" help="Rooms Checkout"/>
+                    <filter name="day_use" string="Day Use" help="Day Use" domain="[('day_use','=',True)]"/>
+                    <newline/>
+                    <group>
+                        <filter name="property_id" string="Property" domain="" context="{'group_by':'property_id'}"/>
+                        <filter name="booking_id" string="Booking Group" domain=""
+                                context="{'group_by':'booking_id'}"/>
+                        <filter name="origin" string="Channel" domain="" context="{'group_by':'origin'}"/>
+                        <filter name="state" string="State" domain="" context="{'group_by':'state'}"/>
+                    </group>
+                </search>
+            </field>
+        </record>
+		
+        <record model="ir.actions.act_window" id="act_open_tms_booking_line_view">
+            <field name="name">Stays</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">tms.booking.line</field>
+            <field name="view_mode">kanban,tree,pivot,form</field>
+            <field name="search_view_id" ref="view_tms_booking_line_search"/>
+            <field name="domain">[('state', 'in', ['hosted', 'checkout']),
+                                  ('reservation_planning_config', '=', False)]</field>
+            <field name="context">{'filter_current_bookings': 'current', "search_default_filter_checkin": 1}</field>
+            <field name="help" type="html">
+                <p class="oe_view_nocontent_create">
+                    Stays.
+                </p>
+            </field>
+        </record>
+        <record model="ir.actions.act_window.view" id="act_open_tms_booking_line_view_form">
+            <field name="act_window_id" ref="act_open_tms_booking_line_view"/>
+            <field name="sequence" eval="20"/>
+            <field name="view_mode">form</field>
+            <field name="view_id" ref="view_tms_booking_line_form"/>
+        </record>
+        <record model="ir.actions.act_window.view" id="act_open_tms_booking_line_view_tree">
+            <field name="act_window_id" ref="act_open_tms_booking_line_view"/>
+            <field name="sequence" eval="10"/>
+            <field name="view_mode">list</field>
+            <field name="view_id" ref="view_tms_booking_line_tree"/>
+        </record>
+        <record model="ir.actions.act_window.view" id="act_open_tms_booking_line_view_kanban">
+            <field name="act_window_id" ref="act_open_tms_booking_line_view"/>
+            <field name="sequence" eval="5"/>
+            <field name="view_mode">kanban</field>
+            <field name="view_id" ref="kanban_view_booking_line"/>
+        </record>
+
+    </data>
+</odoo>

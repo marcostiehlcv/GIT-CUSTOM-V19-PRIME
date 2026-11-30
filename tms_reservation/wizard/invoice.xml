@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+	<record id="view_tms_booking_invoice_wizard" model="ir.ui.view">
+		<field name="name">tms.booking.invoice.wizard.form</field>
+		<field name="model">tms.booking.invoice.wizard</field>
+		<field name="arch" type="xml">
+			<form string="Folio Lines">
+				<p class="oe_grey">This is the list of folio lines you can invoice. If you want to exclude a line from the list, please remove it.</p>
+				<group>
+					<field name="booking_id" required="1" readonly="origin == 'booking'" />
+					<field name="partner_id" required="1"/>
+					<field name="origin" invisible="1"/>
+				</group>
+				<group>
+					<field name="folio_line_ids" colspan="4" nolabel="1" />
+				</group>
+				<footer>
+					<button name="action_invoice" string="OK" type="object" class="btn-primary"/>
+					<button string="Cancel" class="btn-default" special="cancel" />
+				</footer>
+			</form>
+		</field>
+	</record>
+
+	<record id="view_tms_booking_invoice_action" model="ir.actions.act_window">
+		<field name="name">Create Invoice</field>
+		<field name="res_model">tms.booking.invoice.wizard</field>
+		<field name="view_mode">form</field>
+		<field name="target">new</field>
+	</record>
+
+</odoo>

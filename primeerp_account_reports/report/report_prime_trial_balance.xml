@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+	<template id="report_prime_account_trial_balance">
+		<t t-call="web.html_container">
+			<t t-call="web.external_layout">
+				<t t-foreach="docs" t-as="o">
+					<div class="page">
+
+						<h2>Trial Balance</h2>
+
+						<div class="row mt32">
+							<div class="col-4">
+								<p>
+									<t t-if="o.start_date"><strong>Date from :</strong> <span t-field="o.start_date" t-options="{'widget': 'date'}"/><br/></t>
+									<t t-if="o.end_date"><strong>Date to :</strong> <span t-field="o.end_date" t-options="{'widget': 'date'}"/></t>
+								</p>
+							</div>
+						</div>
+					
+						<table class="table table-sm table-reports">
+							<thead>
+								<tr>
+									<th>Code</th>
+									<th>Account</th>
+									<th class="text-right">Debit</th>
+									<th class="text-right">Credit</th>
+									<th t-if="o.balance_type == 'balance'" class="text-right">Balance</th>
+									<th t-if="o.balance_type == 'debit_credit'" class="text-right">Debit Balance</th>
+									<th t-if="o.balance_type == 'debit_credit'" class="text-right">Credit Balance</th>
+								</tr>
+							</thead>
+							<tbody>
+								 <t t-raw="o.get_trial_balance_accounts(o.start_date,o.end_date,o.balance_type,o.opening_movements,o.accounts_types)"/>
+							</tbody>
+						</table>
+
+					</div>						
+				</t>
+			</t>
+		</t>
+	</template>
+</odoo>

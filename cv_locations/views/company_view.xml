@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+	<data>
+
+		<!-- Views for Company Form View -->
+
+		<record model="ir.ui.view" id="res_company_location_form">
+			<field name="name">res.company.location.form</field>
+			<field name="model">res.company</field>
+			<field name="inherit_id" ref="base.view_company_form"/>
+			<field name="arch" type="xml">
+				<field name="country_id" position="before">
+					<field name="location_id" domain="[('level', '=', '6')]" options='{"no_edit": True, "no_create": True,"no_create_edit": True}' />
+				</field> 
+			</field>
+		</record>
+			
+	</data>
+</odoo>

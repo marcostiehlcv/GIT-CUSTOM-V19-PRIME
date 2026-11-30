@@ -1,0 +1,130 @@
+// Hero Prime — todas as regras sob .s_prime_hero para não colidir com o tema
+$sph-blue: #224086;
+$sph-line: #D9DFEA;
+$sph-muted: #6B7489;
+
+.s_prime_hero {
+    background: #fff;
+    position: relative;
+
+    .sph-stage {
+        position: relative;
+        height: 720px;
+        overflow: hidden;
+    }
+    .sph-stage > .container { height: 100%; }
+    .sph-stage > .container > .row { height: 100%; align-items: center; }
+
+    .sph-copy { position: relative; z-index: 2; }
+    .sph-title {
+        color: $sph-blue;
+        font-size: clamp(2.5rem, 4.4vw, 4rem);
+        line-height: 1.05;
+        font-weight: 600;
+        letter-spacing: -0.022em;
+        margin: 0;
+    }
+    .sph-lead {
+        margin: 2rem 0 0;
+        font-size: 1.1875rem;
+        line-height: 1.6;
+        color: #3A4358;
+        max-width: 32.5rem;
+    }
+    .sph-actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 2.5rem; }
+    .sph-btn-ghost { background: #fff; color: #1A2238; border-color: #D5DBE7; }
+    .sph-btn-ghost:hover { background: #fff; color: #1A2238; border-color: $sph-blue; }
+
+    // Ecrã: alinha com a coluna direita e sai pela margem direita / inferior
+    .sph-screen {
+        position: absolute;
+        top: 64px;
+        left: calc(50% + 16px);
+        width: 940px;
+        height: 800px;
+        border: 1px solid #D8DEE9;
+        border-radius: 14px;
+        overflow: hidden;
+        background: #fff;
+        box-shadow: 0 50px 100px -40px rgba(22, 44, 97, .30), 0 2px 8px rgba(22, 44, 97, .06);
+    }
+    .sph-slide {
+        position: absolute;
+        inset: 0;
+        opacity: 0;
+        transition: opacity .6s cubic-bezier(.4, 0, .2, 1);
+        pointer-events: none;
+        will-change: opacity;
+        transform: translateZ(0);
+        backface-visibility: hidden;
+    }
+    .sph-slide.sph-active { opacity: 1; pointer-events: auto; z-index: 1; }
+    .sph-slide img { width: 100%; height: 100%; object-fit: cover; object-position: left top; display: block; max-width: none; }
+
+    // Linha de transição + indicador
+    .sph-seam {
+        position: relative;
+        z-index: 3;
+        border-top: 1px solid $sph-line;
+    }
+    .sph-seam-left { position: relative; }
+    .sph-arrow {
+        position: absolute;
+        top: -20px;
+        left: calc(var(--bs-gutter-x, 1.5rem) * .5);
+        width: 40px; height: 40px;
+        border-radius: 50%;
+        background: #fff;
+        border: 1px solid $sph-line;
+        display: flex; align-items: center; justify-content: center;
+        color: $sph-blue;
+    }
+    .sph-tabs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+    .sph-tab {
+        all: unset;
+        cursor: pointer;
+        position: relative;
+        display: flex; flex-direction: column;
+        padding-top: 18px;
+        min-width: 0;
+    }
+    .sph-tab:focus-visible { outline: 2px solid $sph-blue; outline-offset: 4px; }
+    .sph-bar { position: absolute; left: 0; right: 0; top: -2px; height: 3px; }
+    .sph-bar-fill {
+        display: block; height: 3px; width: 100%;
+        background: $sph-blue;
+        transform: scaleX(0);
+        transform-origin: left center;
+        will-change: transform;
+    }
+    .sph-tab-name { font-size: .875rem; font-weight: 600; color: $sph-muted; }
+    .sph-tab.sph-active .sph-tab-name { color: $sph-blue; }
+    .sph-tab-sub { margin-top: 3px; font-size: .8125rem; color: #8A92A6; }
+
+    @media (max-width: 1199.98px) {
+        .sph-stage { height: 640px; }
+        .sph-screen { width: 820px; height: 698px; top: 56px; }
+    }
+    @media (max-width: 991.98px) {
+        .sph-stage { height: auto; overflow: hidden; padding-top: 3rem; }
+        .sph-stage > .container > .row { height: auto; }
+        .sph-screen {
+            position: relative;
+            top: auto; left: auto;
+            margin: 3rem 0 0 calc(var(--bs-gutter-x, 1.5rem) * .5 + 4vw);
+            width: 130%;
+            height: auto;
+            aspect-ratio: 940 / 800;
+            max-height: 420px;
+            border-bottom: 0;
+            border-radius: 12px 0 0 0;
+        }
+        .sph-seam-left { display: none; }
+        .sph-tab-sub { display: none; }
+        .sph-tabs { padding-bottom: .5rem; }
+    }
+}
+
+// No editor: permitir clicar em cada ecrã para o substituir
+body.editor_enable .s_prime_hero .sph-slide,
+.o_editable .s_prime_hero .sph-slide { transition: none; }

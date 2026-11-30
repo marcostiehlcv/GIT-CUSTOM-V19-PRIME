@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+	<data>
+
+		<!-- Views for Products -->
+		<record id="product_template_form_view_tms" model="ir.ui.view">
+		    <field name="name">product.template.tms.form</field>
+		    <field name="model">product.template</field>
+		    <field name="inherit_id" ref="product.product_template_form_view"/>
+		    <field name="arch" type="xml">
+                <page name="purchase" position="after">
+                    <page string="TMS" name="tms">
+                        <group col="4">
+							<field name="tourist_tax" widget="boolean_toggle"/>
+							<field name="extra_bed" widget="boolean_toggle"/>
+							<field name="is_room" invisible="1"/>
+                        </group>
+                    </page>
+                </page>
+		    </field>
+		</record>
+
+		<!-- Views for Pricelists -->
+
+        <record id="view_product_pricelist_tms_tree" model="ir.ui.view">
+            <field name="name">product.pricelist.tms.tree</field>
+            <field name="model">product.pricelist</field>
+            <field name="priority" eval="8" />
+            <field name="arch" type="xml">
+                <list string="Pricelists">
+                    <field name="name" />
+                    <field name="start_date" />
+                    <field name="end_date" />
+                    <field name="online_pricelist" widget="boolean_toggle" />
+                </list>
+            </field>
+        </record>
+		
+        <record id="view_product_pricelist_tms_form" model="ir.ui.view">
+            <field name="name">product.pricelist.tms.form</field>
+            <field name="model">product.pricelist</field>
+            <field name="priority" eval="8" />
+            <field name="arch" type="xml">
+                <form string="Pricelist">
+                    <sheet>
+						<group col="4" colspan="4" name="general_detail">
+							<field name="name" />
+							<field name="property_id" readonly="has_default_property == True" required="1"/>
+							<field name="start_date" />
+							<field name="end_date" />
+                            <field name="currency_id"/>
+							<field name="online_pricelist" widget="boolean_toggle" />
+							<field name="day_use" widget="boolean_toggle" />
+							<field name="has_default_property" invisible="1"/>
+						</group>
+                        <notebook colspan="4">
+                            <page name="items" string="Items">
+								<group string="Items" name="items">
+									<field name="item_ids" nolabel="1" context="{'default_property_id':property_id}">
+										<list string="Items">
+											<field name="categ_id" domain="[('isroomtype', '=', True)]"/>
+											<field name="max_adults"/>
+											<field name="max_occupancy"/>
+											<field name="fixed_price"/>
+											<field name="fixed_price_euros"/>
+											<field name="additional_price"/>
+											<field name="additional_price_euros"/>
+										</list>
+										<form string="Item">
+											<group col="4">
+												<field name="property_id" invisible="1"/>
+												<field name="applied_on"/>
+												<field name="categ_id" domain="[('isroomtype', '=', True)]" context="{'product_category_filter_by_property': True, 'property_id': property_id}"/>
+												<field name="max_adults"/>
+												<field name="max_occupancy"/>
+												<field name="fixed_price"/>
+												<field name="fixed_price_euros"/>
+												<field name="additional_price"/>
+												<field name="additional_price_euros"/>
+											</group>
+										</form>
+									</field>
+								</group>
+							</page>
+                            <page name="description" string="Pricelist Description">
+								<group>
+									<field name="pricelist_description" nolabel="1" colspan="4" widget="html"/>
+								</group>
+							</page>
+						</notebook>
+					</sheet>
+                </form>
+            </field>
+        </record>
+		
+        <record id="view_product_pricelist_tms_search" model="ir.ui.view">
+            <field name="name">product.pricelist.tms.search</field>
+            <field name="model">product.pricelist</field>
+            <field name="priority" eval="8" />
+            <field name="arch" type="xml">
+                <search string="Pricelists">
+					<field name="name" />
+                </search>
+            </field>
+        </record>
+
+        <record model="ir.actions.act_window" id="act_open_product_pricelist_tms_view">
+            <field name="name">Pricelists</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">product.pricelist</field>
+            <field name="view_mode">list,form</field>
+            <field name="search_view_id" ref="view_product_pricelist_tms_search" />
+            <field name="domain">[('type_code','=','ALO')]</field>
+			<field name="context">{'default_type_code': "ALO"}</field>
+			<field name="help" type="html">
+              <p class="oe_view_nocontent_create">
+                Click to add new Pricelist.
+              </p>
+			</field>
+        </record>
+        <record model="ir.actions.act_window.view" id="act_open_product_pricelist_tms_view_form">
+            <field name="act_window_id" ref="act_open_product_pricelist_tms_view" />
+            <field name="sequence" eval="20" />
+            <field name="view_mode">form</field>
+            <field name="view_id" ref="view_product_pricelist_tms_form" />
+        </record>
+        <record model="ir.actions.act_window.view" id="act_open_product_pricelist_tms_view_tree">
+            <field name="act_window_id" ref="act_open_product_pricelist_tms_view" />
+            <field name="sequence" eval="10" />
+            <field name="view_mode">list</field>
+            <field name="view_id" ref="view_product_pricelist_tms_tree" />
+        </record>
+		
+	</data>
+</odoo>

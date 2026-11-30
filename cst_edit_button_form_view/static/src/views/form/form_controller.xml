@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<templates xml:space="preserve">
+    <t t-inherit="web.FormView" t-inherit-mode="extension">
+        <xpath expr="//t[@t-set-slot='control-panel-create-button']//button[@t-if='canCreate']"
+               position="after">
+            <t t-if="canEdit and isReadOnly()">
+                <button type="button" class="btn btn-outline-primary o_form_button_edit" data-hotkey="j"
+                         t-on-click="onClickEditBtn">
+                    Edit
+                </button>
+            </t>
+        </xpath>
+        </t>
+</templates>

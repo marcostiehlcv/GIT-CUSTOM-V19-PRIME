@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- data/account_journal_data.xml -->
+<odoo noupdate="1">
+
+    <!-- Sequência para Documento de Transporte -->
+    <record id="seq_cv_transport_doc" model="ir.sequence">
+        <field name="name">CV Transport Document</field>
+        <field name="code">cv.transport.document</field>
+        <field name="prefix">DT/%(year)s/</field>
+        <field name="padding">6</field>
+        <field name="company_id" eval="1"/>
+    </record>
+
+</odoo>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+	<data>
+		<!-- Views for Users Form View -->
+		<record model="ir.ui.view" id="res_users_extend_form">
+			<field name="name">res.users.extend.form</field>
+			<field name="model">res.users</field>
+			<field name="inherit_id" ref="base.view_users_form"/>
+			<field name="arch" type="xml">
+                <xpath expr="//notebook" position="before">
+					<group>
+						<field name="user_alias" required="0"/>
+					</group>
+				</xpath>
+			</field>
+		</record>
+			
+	</data>
+</odoo>

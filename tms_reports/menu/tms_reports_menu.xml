@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <data>
+
+        <menuitem id="menu_reports_wizard_root" name="TMS Reports" parent="tms_core.menu_tms_prime_hotel_root" sequence="90" groups="tms_core.group_tms_hotel" />
+
+        <menuitem id="menu_guests_report_wizard" name="Guests Report" parent="menu_reports_wizard_root" sequence="2" action="view_tms_guests_report_wizard_action" groups="tms_core.group_tms_hotel" />
+
+        <menuitem id="menu_rooms_report_wizard" name="Rooms Report" parent="menu_reports_wizard_root" sequence="3" action="view_tms_rooms_report_wizard_action" groups="tms_core.group_tms_hotel" />
+
+        <menuitem id="menu_bookings_report_wizard" name="Bookings Report" parent="menu_reports_wizard_root" sequence="3" action="view_tms_bookings_report_wizard_action" groups="tms_core.group_tms_hotel" />
+
+        <menuitem id="menu_tourist_tax_report_wizard" name="Tourist Tax Report" parent="menu_reports_wizard_root" sequence="5" action="view_tms_tourist_tax_report_wizard_action" groups="tms_core.group_tms_hotel" />
+
+    </data>
+</odoo>

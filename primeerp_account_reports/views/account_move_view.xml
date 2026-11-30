@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+	<data>
+
+		<!-- Views for move Form View -->
+
+		<record model="ir.ui.view" id="account_move_reports_form">
+			<field name="name">account.move.reports.form</field>
+			<field name="model">account.move</field>
+			<field name="inherit_id" ref="account.view_move_form"/>
+			<field name="arch" type="xml">
+				<field name="amount_residual" position="before">
+					<field name="amount_total_euros" string="Total (€)" invisible="amount_tax != 0" />
+					<field name="amount_total_euros" string="Total (€)" class="oe_subtotal_footer_separator" invisible="amount_tax == 0" />
+				</field> 
+			</field>
+		</record>
+		 		
+	</data>
+</odoo>

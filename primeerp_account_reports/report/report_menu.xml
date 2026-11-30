@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+	
+        <record id="action_report_prime_account_trial_balance" model="ir.actions.report">
+            <field name="name">Trial Balance</field>
+            <field name="model">account.trial.balance.report</field>
+            <field name="binding_model_id" eval="False"/>
+            <field name="report_type">qweb-pdf</field>
+            <field name="report_name">primeerp_account_reports.report_prime_account_trial_balance</field>
+            <field name="report_file">primeerp_account_reports.report_prime_account_trial_balance</field>
+            <field name="print_report_name">'Trial Balance'</field>
+        </record>
+
+        <record id="action_report_prime_account_income_statement" model="ir.actions.report">
+            <field name="name">Income Statement</field>
+            <field name="model">account.income.statement.report</field>
+            <field name="binding_model_id" eval="False"/>
+            <field name="report_type">qweb-pdf</field>
+            <field name="report_name">primeerp_account_reports.report_prime_account_income_statement</field>
+            <field name="report_file">primeerp_account_reports.report_prime_account_income_statement</field>
+            <field name="print_report_name">'Income Statement'</field>
+        </record>
+
+        <record id="action_report_prime_account_statement" model="ir.actions.report">
+            <field name="name">Account Statement</field>
+            <field name="model">account.statement.report</field>
+            <field name="binding_model_id" eval="False"/>
+            <field name="report_type">qweb-pdf</field>
+            <field name="report_name">primeerp_account_reports.report_prime_account_statement</field>
+            <field name="report_file">primeerp_account_reports.report_prime_account_statement</field>
+            <field name="print_report_name">'Account Statement'</field>
+        </record>
+
+        <record id="action_report_prime_journal_statement" model="ir.actions.report">
+            <field name="name">Journal Statement</field>
+            <field name="model">journal.statement.report</field>
+            <field name="binding_model_id" eval="False"/>
+            <field name="report_type">qweb-pdf</field>
+            <field name="report_name">primeerp_account_reports.report_prime_journal_statement</field>
+            <field name="report_file">primeerp_account_reports.report_prime_journal_statement</field>
+            <field name="print_report_name">'Journal Statement'</field>
+        </record>
+
+    </data>
+</odoo>

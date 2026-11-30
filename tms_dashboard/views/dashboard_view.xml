@@ -1,0 +1,13 @@
+<odoo>
+    <data>
+
+        <record id="action_tms_all_dashboard" model="ir.actions.client">
+            <field name="name">TMS</field>
+            <field name="tag">tms_dashboard</field>
+        </record>
+
+        <menuitem name="Dashboard" id="menu_tms_dashboard_new" parent="tms_core.menu_tms_prime_hotel_root"
+                  sequence="0" action="action_tms_all_dashboard"/>
+				  
+    </data>
+</odoo>

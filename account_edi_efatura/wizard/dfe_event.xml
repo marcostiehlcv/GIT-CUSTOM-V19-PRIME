@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <record id="wizard_view_efatura_event" model="ir.ui.view">
+            <field name="name">wizard.efatura.event.form</field>
+            <field name="model">efatura.event</field>
+            <field name="arch" type="xml">
+                <form string="DFE Event">
+					<group col="4">
+						<field name="invoice_id" invisible="1"/>
+						<field name="payment_id" invisible="1"/>
+						<field name="event_type"/>
+						<field name="dfe_event_type_id" domain="[('domain', '=', 'tipo_de_evento'),('shortcut','=','FDC')]" options="{'no_open':True,'no_create': True, 'no_create_edit': True}" required="1"/>
+						<field name="event_reason_description" required="1"/>
+					</group>
+                    <footer>
+                        <button string='Confirm' name="create_event" type="object" class="btn-primary"/>
+                        <button string="Cancel" class="btn-secondary" special="cancel"/>
+                    </footer>
+               </form>
+            </field>
+        </record>
+
+        <record id="wizard_view_efatura_event_udn" model="ir.ui.view">
+            <field name="name">wizard.efatura.event.udn.form</field>
+            <field name="model">efatura.event</field>
+            <field name="arch" type="xml">
+                <form string="DFE Event UDN">
+					<group col="4">
+						<field name="event_type"/>
+						<field name="dfe_event_type_id" domain="[('domain', '=', 'tipo_de_evento'),('shortcut','=','UDN')]" options="{'no_open':True,'no_create': True, 'no_create_edit': True}" required="1"/>
+						<field name="year" required="1"/>
+						<field name="led_id" options="{'no_open':True,'no_create': True, 'no_create_edit': True}" required="1"/>
+						<field name="dfe_document_type_id" options="{'no_open':True,'no_create': True, 'no_create_edit': True}" required="1"/>
+						<field name="event_start_number"/>
+						<field name="event_end_number"/>
+						<field name="event_reason_description" required="1"/>
+					</group>
+                    <footer>
+                        <button string='Confirm' name="create_event" type="object" class="btn-primary"/>
+                        <button string="Cancel" class="btn-secondary" special="cancel"/>
+                    </footer>
+               </form>
+            </field>
+        </record>
+
+		<record id="wizard_efatura_event_udn_action" model="ir.actions.act_window">
+			<field name="name">Event UDN</field>
+			<field name="res_model">efatura.event</field>
+			<field name="view_mode">form</field>
+			<field name="target">new</field>
+            <field name="context">{'dfe_event_type': 'UDN'}</field>
+		</record>
+        <record model="ir.actions.act_window.view" id="wizard_efatura_event_udn_view_form">
+            <field name="act_window_id" ref="wizard_efatura_event_udn_action" />
+            <field name="sequence" eval="20" />
+            <field name="view_mode">form</field>
+            <field name="view_id" ref="wizard_view_efatura_event_udn" />
+        </record>
+
+    </data>
+</odoo>

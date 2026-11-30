@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+	<data>
+
+		<!-- Views for Company Form View -->
+
+		<record model="ir.ui.view" id="res_company_reports_form">
+			<field name="name">res.company.reports.form</field>
+			<field name="model">res.company</field>
+			<field name="inherit_id" ref="base.view_company_form"/>
+			<field name="arch" type="xml">
+				<page name="general_info" position="after">
+					<page string="Payment Information" name="payment_info">
+						<field name="payment_info" placeholder="Bank Payment Info..." class="oe_inline" nolabel="1"/>
+					</page> 
+				</page> 
+			</field>
+		</record>
+		 		
+	</data>
+</odoo>

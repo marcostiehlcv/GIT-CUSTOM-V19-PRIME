@@ -1,0 +1,3284 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* tms_reservation
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 17.0-20240628\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-01-12 12:53+0000\n"
+"PO-Revision-Date: 2025-01-12 12:53+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: tms_reservation
+#: model_terms:ir.ui.view,arch_db:tms_reservation.page
+msgid "&amp;times;"
+msgstr ""
+
+#. module: tms_reservation
+#: model_terms:ir.ui.view,arch_db:tms_reservation.kanban_view_booking_line
+msgid "<b>Guests:</b>"
+msgstr "<b>Hóspedes:</b>"
+
+#. module: tms_reservation
+#: model_terms:ir.ui.view,arch_db:tms_reservation.kanban_view_tms_booking
+msgid "<b>Number of guests</b>:"
+msgstr "<b>Nº de Hóspedes</b>:"
+
+#. module: tms_reservation
+#: model_terms:ir.ui.view,arch_db:tms_reservation.kanban_view_tms_booking
+msgid "<b>Number of rooms</b>:"
+msgstr "<b>Nº de Quartos</b>:"
+
+#. module: tms_reservation
+#: model_terms:ir.ui.view,arch_db:tms_reservation.kanban_view_booking_line
+msgid "<b>Room:</b>"
+msgstr "<b>Quarto:</b>"
+
+#. module: tms_reservation
+#: model_terms:ir.ui.view,arch_db:tms_reservation.kanban_view_booking_line
+#: model_terms:ir.ui.view,arch_db:tms_reservation.kanban_view_tms_booking
+msgid "<b>State</b>:"
+msgstr "<b>Estado</b>:"
+
+#. module: tms_reservation
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_calculate_occupancy_rate_wizard_form
+msgid "<span class=\"o_form_label oe_inline\">%</span>"
+msgstr ""
+
+#. module: tms_reservation
+#: model_terms:ir.ui.view,arch_db:tms_reservation.kanban_view_booking_line
+#: model_terms:ir.ui.view,arch_db:tms_reservation.kanban_view_tms_booking
+msgid "<span style=\"font-weight:bold;\">Reservation No: </span>"
+msgstr ""
+
+#. module: tms_reservation
+#: model_terms:ir.ui.view,arch_db:tms_reservation.page
+msgid "A problem has occured"
+msgstr "Ocorreu um problema"
+
+#. module: tms_reservation
+#: model:ir.model.fields,help:tms_reservation.field_tms_booking_folio_line__product_type
+msgid ""
+"A storable product is a product for which you manage stock. The Inventory app has to be installed.\n"
+"A consumable product is a product for which stock is not managed.\n"
+"A service is a non-material product you provide."
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_view_fares__api_key
+#: model:ir.model.fields,field_description:tms_reservation.field_view_properties_accomodation__api_key
+#: model:ir.model.fields,field_description:tms_reservation.field_view_properties_restaurant__api_key
+msgid "API Key"
+msgstr "Chave API"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio__access_warning
+msgid "Access warning"
+msgstr "Aviso de acesso"
+
+#. module: tms_reservation
+#: model:ir.model.fields,help:tms_reservation.field_tms_booking_folio_line__qty_delivered_method
+msgid ""
+"According to product configuration, the delivered quantity can be automatically computed by mechanism:\n"
+"  - Manual: the quantity is set manually on the line\n"
+"  - Analytic From expenses: the quantity is the quantity sum from posted expenses\n"
+"  - Timesheet: the quantity is the sum of hours recorded on tasks linked to this sale line\n"
+"  - Stock Moves: the quantity comes from confirmed pickings\n"
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking__message_needaction
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio__message_needaction
+msgid "Action Needed"
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio__activity_ids
+msgid "Activities"
+msgstr "Atividades"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio__activity_state
+msgid "Activity State"
+msgstr "Estado da Atividade"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio__activity_type_icon
+msgid "Activity Type Icon"
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_view_fares__additional_price
+msgid "Additional Price"
+msgstr "Preço Adicional"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_view_fares__additional_price_euros
+msgid "Additional Price (Euros)"
+msgstr "Preço Adicional (Euros)"
+
+#. module: tms_reservation
+#: model:ir.model.fields.selection,name:tms_reservation.selection__tms_booking__booking_channel__agency
+msgid "Agency"
+msgstr "Agência"
+
+#. module: tms_reservation
+#: model:ir.model.fields.selection,name:tms_reservation.selection__tms_booking_line__origin__agency
+msgid "Agency Site"
+msgstr "Site Agência"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio__amount_invoiced
+msgid "Already invoiced"
+msgstr "Já Faturado"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_line__amount
+#: model:ir.model.fields,field_description:tms_reservation.field_view_fares__amount
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_booking_line_tree
+msgid "Amount"
+msgstr "Montante"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_view_fares__amount_euros
+msgid "Amount (Euros)"
+msgstr "Montante (Euros)"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio__amount_undiscounted
+msgid "Amount Before Discount"
+msgstr "Montante antes do desconto"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio__amount_paid
+msgid "Amount Paid"
+msgstr "Montante Pagp"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio__amount_to_invoice
+msgid "Amount to invoice"
+msgstr "Montante a faturar"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio__analytic_account_id
+msgid "Analytic Account"
+msgstr "Conta Analítica"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio_line__analytic_distribution
+msgid "Analytic Distribution"
+msgstr "Distribuição Analítica"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio_line__analytic_distribution_search
+msgid "Analytic Distribution Search"
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio_line__analytic_precision
+msgid "Analytic Precision"
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio_line__analytic_line_ids
+msgid "Analytic lines"
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model.fields.selection,name:tms_reservation.selection__tms_booking__noshow_state__answered
+msgid "Answered"
+msgstr "Respondido"
+
+#. module: tms_reservation
+#: model:ir.model.fields.selection,name:tms_reservation.selection__tms_property_occupancy_rate__month_string__4
+msgid "April"
+msgstr "Abril"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking__message_attachment_count
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio__message_attachment_count
+msgid "Attachment Count"
+msgstr "Nº Anexos"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio_line__product_template_attribute_value_ids
+msgid "Attribute Values"
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model.fields.selection,name:tms_reservation.selection__tms_property_occupancy_rate__month_string__8
+msgid "August"
+msgstr "Agosto"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio__authorized_transaction_ids
+msgid "Authorized Transactions"
+msgstr "Transações Autorizadas"
+
+#. module: tms_reservation
+#: model:ir.model.fields.selection,name:tms_reservation.selection__view_rooms_status__status__available
+msgid "Available"
+msgstr "Disponível"
+
+#. module: tms_reservation
+#: model:ir.model,name:tms_reservation.model_tms_booking
+#: model:ir.model.fields,field_description:tms_reservation.field_account_bank_statement_line__booking_id
+#: model:ir.model.fields,field_description:tms_reservation.field_account_move__booking_id
+#: model:ir.model.fields,field_description:tms_reservation.field_account_payment__booking_id
+#: model:ir.model.fields,field_description:tms_reservation.field_sale_order__booking_id
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_cancel_wizard__booking_id
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_cancel_wizard__booking_ids
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_checkin_wizard__booking_id
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_checkin_wizard__booking_ids
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_checkout_wizard__booking_id
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_checkout_wizard__booking_ids
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio__booking_id
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio_line__booking_id
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_guest__booking_id
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_invoice_wizard__booking_id
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_line__booking_id
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_no_show_wizard__booking_id
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_no_show_wizard__booking_ids
+#: model:ir.model.fields.selection,name:tms_reservation.selection__tms_booking__booking_channel__booking
+#: model:ir.model.fields.selection,name:tms_reservation.selection__tms_booking_invoice_wizard__origin__booking
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_booking_form
+msgid "Booking"
+msgstr "Reserva"
+
+#. module: tms_reservation
+#: model:ir.model,name:tms_reservation.model_tms_booking_api_wizard
+msgid "Booking API Wizard"
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model,name:tms_reservation.model_tms_booking_channel
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking__booking_channel
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking__booking_channel_id
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_booking_search
+msgid "Booking Channel"
+msgstr "Canal de Reserva"
+
+#. module: tms_reservation
+#: model:ir.model,name:tms_reservation.model_tms_booking_channel_type
+msgid "Booking Channel Type"
+msgstr "Tipo de Canal de Reserva"
+
+#. module: tms_reservation
+#: model:ir.actions.act_window,name:tms_reservation.act_open_tms_booking_channel_view
+#: model:ir.ui.menu,name:tms_reservation.menu_tms_booking_channel_sub
+msgid "Booking Channels"
+msgstr "Canais de Reserva"
+
+#. module: tms_reservation
+#: model:ir.actions.act_window,name:tms_reservation.act_open_tms_booking_channel_type_view
+#: model:ir.ui.menu,name:tms_reservation.menu_tms_booking_channel_type_sub
+msgid "Booking Channels Types"
+msgstr "Tipos de Canais de Reserva"
+
+#. module: tms_reservation
+#: model:ir.model,name:tms_reservation.model_tms_booking_condition
+#: model:ir.model.fields,field_description:tms_reservation.field_product_pricelist_item__booking_condition_id
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_line__booking_condition_id
+msgid "Booking Condition"
+msgstr "Condição de Reserva"
+
+#. module: tms_reservation
+#: model:ir.actions.act_window,name:tms_reservation.act_open_tms_booking_condition_view
+#: model:ir.ui.menu,name:tms_reservation.menu_tms_booking_condition_hotel_sub
+#: model:ir.ui.menu,name:tms_reservation.menu_tms_booking_condition_sub
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_booking_condition_form
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_booking_condition_search
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_booking_condition_tree
+msgid "Booking Conditions"
+msgstr "Condições de Reserva"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking__booking_date
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_line__booking_date
+msgid "Booking Date"
+msgstr "Data da Reserva"
+
+#. module: tms_reservation
+#: model:ir.model,name:tms_reservation.model_tms_booking_folio
+msgid "Booking Folios"
+msgstr "Folios da Reserva"
+
+#. module: tms_reservation
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_booking_line_search
+msgid "Booking Group"
+msgstr "Grupo Reserva"
+
+#. module: tms_reservation
+#: model:ir.model,name:tms_reservation.model_tms_booking_line
+#: model:ir.model.fields,field_description:tms_reservation.field_sale_order__booking_line_id
+#: model:ir.model.fields,field_description:tms_reservation.field_sale_order_line__booking_line_id
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking__booking_line
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio__booking_line_id
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio_line__booking_line_id
+msgid "Booking Line"
+msgstr "Linha de Reserva"
+
+#. module: tms_reservation
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_booking_cancel_wizard
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_booking_checkin_wizard
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_booking_checkout_wizard
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_booking_form
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_booking_no_show_wizard
+msgid "Booking Lines"
+msgstr "Linhas de Reserva"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_view_fares__condition_id
+msgid "Booking condition"
+msgstr "Condição de Reserva"
+
+#. module: tms_reservation
+#: model:ir.model,name:tms_reservation.model_tms_booking_folio_line
+msgid "Booking folio lines"
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model.fields,help:tms_reservation.field_tms_booking_folio__folio_lines
+msgid "Booking folio lines."
+msgstr ""
+
+#. module: tms_reservation
+#. odoo-python
+#: code:addons/tms_reservation/models/booking.py:0
+#: code:addons/tms_reservation/models/booking.py:0
+#: code:addons/tms_reservation/models/booking.py:0
+#: code:addons/tms_reservation/models/booking.py:0
+#, python-format
+msgid "Booking lines"
+msgstr ""
+
+#. module: tms_reservation
+#. odoo-python
+#: code:addons/tms_reservation/models/api.py:0
+#, python-format
+msgid "Booking registered successfully. Booking Id: %s"
+msgstr "Reserva registada com sucesso. Id Reserva: %s"
+
+#. module: tms_reservation
+#: model:ir.actions.act_window,name:tms_reservation.act_open_tms_booking_view
+#: model:ir.ui.menu,name:tms_reservation.menu_tms_booking
+#: model:ir.ui.menu,name:tms_reservation.menu_tms_booking_prime_hotel_root
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_booking_form
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_booking_search
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_booking_tree
+msgid "Bookings"
+msgstr "Reservas"
+
+#. module: tms_reservation
+#: model:ir.actions.act_window,name:tms_reservation.act_open_tms_booking_history_view
+msgid "Bookings History"
+msgstr "Histórico de Reservas"
+
+#. module: tms_reservation
+#: model:ir.model.fields.selection,name:tms_reservation.selection__tms_booking__motive__business
+msgid "Business"
+msgstr "Negócios"
+
+#. module: tms_reservation
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_calculate_occupancy_rate_wizard_form
+msgid "Calculate"
+msgstr "Calcular"
+
+#. module: tms_reservation
+#: model:ir.actions.act_window,name:tms_reservation.view_tms_calculate_occupancy_rate_wizard_action
+#: model:ir.ui.menu,name:tms_reservation.menu_calculate_occupancy_rate
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_calculate_occupancy_rate_wizard_form
+msgid "Calculate Occupancy Rate"
+msgstr "Calcular Taxa de Ocupação"
+
+#. module: tms_reservation
+#: model:ir.model,name:tms_reservation.model_tms_calculate_occupancy_rate_wizard
+msgid "Calculate Occupancy Rate Wizard"
+msgstr "Assistente - Calcular Taxa de Ocupação"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio__campaign_id
+msgid "Campaign"
+msgstr "Campanha"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio_line__product_updatable
+msgid "Can Edit Product"
+msgstr "Pode Editar Produto"
+
+#. module: tms_reservation
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_booking_api_search_rooms_availability_wizard_form
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_booking_cancel_wizard
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_booking_checkin_wizard
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_booking_checkout_wizard
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_booking_form
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_booking_invoice_wizard
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_booking_line_form
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_booking_no_show_wizard
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_calculate_occupancy_rate_wizard_form
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_create_room_from_product_wizard_form
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_pricelist_config_wizard
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_reservation_planning_config_wizard
+msgid "Cancel"
+msgstr "Cancelar"
+
+#. module: tms_reservation
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_booking_form
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_booking_line_form
+msgid "Cancelation"
+msgstr "Cancelamento"
+
+#. module: tms_reservation
+#: model:ir.model,name:tms_reservation.model_tms_booking_cancellation_reason
+#: model:ir.ui.menu,name:tms_reservation.menu_tms_booking_cancellation_reason_sub
+msgid "Cancellation Reasons"
+msgstr "Motivos de Cancelamento"
+
+#. module: tms_reservation
+#: model:ir.model.fields.selection,name:tms_reservation.selection__tms_booking__state__cancelled
+#: model:ir.model.fields.selection,name:tms_reservation.selection__tms_booking_line__state__cancelled
+msgid "Cancelled"
+msgstr "Cancelado"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio_line__product_uom_category_id
+msgid "Category"
+msgstr "Categoria"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking__origin
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_line__origin
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_booking_line_search
+msgid "Channel"
+msgstr "Canal"
+
+#. module: tms_reservation
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_booking_channel_form
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_booking_channel_tree
+msgid "Channels"
+msgstr "Canais"
+
+#. module: tms_reservation
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_booking_channel_type_form
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_booking_channel_type_tree
+msgid "Channels Types"
+msgstr "Tipos de Canais"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_folio_room_line__check_in
+msgid "Check In Date"
+msgstr "Data Check In"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_folio_room_line__check_out
+msgid "Check Out Date"
+msgstr "Data Check Out"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_api_wizard__checkin
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_line__checkin
+#: model:ir.model.fields.selection,name:tms_reservation.selection__tms_booking_line__state__hosted
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_booking_form
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_booking_line_form
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_booking_line_search
+msgid "Checkin"
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_line__checkin_label
+msgid "Checkin Label"
+msgstr "Rótulo Checkin"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_line__checkin_valid
+msgid "Checkin Valid"
+msgstr "Checkin Válido"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_reservation_planning_config_wizard__booking_date
+msgid "Checkin/Checkout Date"
+msgstr "Data Checkin/Checkout"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_api_wizard__checkout
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_line__checkout
+#: model:ir.model.fields.selection,name:tms_reservation.selection__tms_booking_line__state__checkout
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_booking_form
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_booking_line_form
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_booking_line_search
+msgid "Checkout"
+msgstr ""
+
+#. module: tms_reservation
+#. odoo-python
+#: code:addons/tms_reservation/models/booking.py:0
+#: code:addons/tms_reservation/models/booking.py:0
+#, python-format
+msgid "Checkout Date must be greater then Checkin."
+msgstr "A data de checkout deve ser posterior à data de checkin."
+
+#. module: tms_reservation
+#. odoo-python
+#: code:addons/tms_reservation/models/booking.py:0
+#, python-format
+msgid "Checkout Date must be on same day as Checkin."
+msgstr "A data de checkout deve ser no mesmo dia da data de checkin."
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_line__checkout_label
+msgid "Checkout Label"
+msgstr ""
+
+#. module: tms_reservation
+#. odoo-python
+#: code:addons/tms_reservation/models/booking.py:0
+#, python-format
+msgid "Checkout date should be greater than Checkin date."
+msgstr "A data de checkout deve ser posterior à data de checkin."
+
+#. module: tms_reservation
+#. odoo-python
+#: code:addons/tms_reservation/models/booking.py:0
+#: code:addons/tms_reservation/models/booking.py:0
+#: code:addons/tms_reservation/wizard/checkin.py:0
+#, python-format
+msgid "Checkout date should be greater than the Checkin date"
+msgstr "A data de checkout deve ser posterior à data de checkin."
+
+#. module: tms_reservation
+#: model_terms:ir.actions.act_window,help:tms_reservation.act_open_tms_booking_condition_view
+msgid "Click to add new Booking Condition."
+msgstr "Clique para adicionar nova condição de reserva."
+
+#. module: tms_reservation
+#: model_terms:ir.actions.act_window,help:tms_reservation.act_open_tms_booking_channel_type_view
+msgid "Click to add new channel type."
+msgstr "Clique para adicionar novo tipo de canal."
+
+#. module: tms_reservation
+#: model_terms:ir.actions.act_window,help:tms_reservation.act_open_tms_booking_channel_view
+msgid "Click to add new channel."
+msgstr "Clique para adicionar novo canal."
+
+#. module: tms_reservation
+#: model_terms:ir.actions.act_window,help:tms_reservation.act_open_tms_noshow_reason_view
+msgid "Click to add new no show reason."
+msgstr "Clique para adicionar novo motivo de no show."
+
+#. module: tms_reservation
+#: model_terms:ir.actions.act_window,help:tms_reservation.act_open_tms_booking_cancellation_reason_view
+#: model_terms:ir.actions.act_window,help:tms_reservation.act_open_tms_reason_travel_view
+msgid "Click to add new reason."
+msgstr "Clique para adicionar novo motivo."
+
+#. module: tms_reservation
+#: model_terms:ir.actions.act_window,help:tms_reservation.act_open_tms_stop_sales_view
+msgid "Click to add new stop sales."
+msgstr "Clique para adicionar stop sales."
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking__client_language
+msgid "Client Language (Notifications)"
+msgstr "Idioma do cliente (notificações)"
+
+#. module: tms_reservation
+#: model_terms:ir.ui.view,arch_db:tms_reservation.page
+msgid "Close"
+msgstr "Fechar"
+
+#. module: tms_reservation
+#: model:ir.model.fields.selection,name:tms_reservation.selection__tms_booking__state__done
+msgid "Closed"
+msgstr "Fechado"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_channel__code
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_channel_type__code
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_noshow_reason__code
+msgid "Code"
+msgstr "Código"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_view_properties_accomodation__code_county
+#: model:ir.model.fields,field_description:tms_reservation.field_view_properties_restaurant__code_county
+msgid "Code County"
+msgstr "Código Concelho"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_view_ebusiness_accomodation__code_island
+#: model:ir.model.fields,field_description:tms_reservation.field_view_ebusiness_restaurant__code_island
+#: model:ir.model.fields,field_description:tms_reservation.field_view_fares__code_island
+#: model:ir.model.fields,field_description:tms_reservation.field_view_properties_accomodation__code_island
+#: model:ir.model.fields,field_description:tms_reservation.field_view_properties_restaurant__code_island
+msgid "Code Island"
+msgstr "Código Ilha"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_view_properties_accomodation__code_parish
+#: model:ir.model.fields,field_description:tms_reservation.field_view_properties_restaurant__code_parish
+msgid "Code Parish"
+msgstr "Código Freguesia"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_view_properties_accomodation__code_place
+#: model:ir.model.fields,field_description:tms_reservation.field_view_properties_restaurant__code_place
+msgid "Code Place"
+msgstr "Código Lugar"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_view_properties_accomodation__code_zone
+#: model:ir.model.fields,field_description:tms_reservation.field_view_properties_restaurant__code_zone
+msgid "Code Zone"
+msgstr "Código Zona"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_view_ebusiness_accomodation__code_county
+#: model:ir.model.fields,field_description:tms_reservation.field_view_ebusiness_restaurant__code_county
+#: model:ir.model.fields,field_description:tms_reservation.field_view_fares__code_county
+msgid "Code county"
+msgstr "Código Concelho"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_view_ebusiness_accomodation__code_type_ebusiness
+#: model:ir.model.fields,field_description:tms_reservation.field_view_ebusiness_restaurant__code_type_ebusiness
+#: model:ir.model.fields,field_description:tms_reservation.field_view_properties_accomodation__code_type_ebusiness
+#: model:ir.model.fields,field_description:tms_reservation.field_view_properties_restaurant__code_type_ebusiness
+msgid "Code type ebusiness"
+msgstr "Código Tipo Ebusiness"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking__company_id
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_channel__company_id
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_condition__company_id
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio__company_id
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio_line__company_id
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_line__company_id
+msgid "Company"
+msgstr "Empresa"
+
+#. module: tms_reservation
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_pricelist_config_wizard
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_reservation_planning_config_wizard
+msgid "Config Planning"
+msgstr "Configuração Planning"
+
+#. module: tms_reservation
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_booking_folio_form
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_booking_api_search_rooms_availability_wizard_form
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_booking_form
+msgid "Confirm"
+msgstr "Confirmar"
+
+#. module: tms_reservation
+#: model:ir.model.fields.selection,name:tms_reservation.selection__tms_booking__state__confirmed
+#: model:ir.model.fields.selection,name:tms_reservation.selection__tms_booking_line__state__confirmed
+msgid "Confirmed"
+msgstr "Confirmado"
+
+#. module: tms_reservation
+#: model:ir.model,name:tms_reservation.model_res_partner
+msgid "Contact"
+msgstr "Contacto"
+
+#. module: tms_reservation
+#: model:ir.model.fields,help:tms_reservation.field_tms_booking_folio_line__product_uom_category_id
+msgid ""
+"Conversion between Units of Measure can only occur if they belong to the "
+"same category. The conversion will be made based on the ratios."
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio__country_code
+msgid "Country code"
+msgstr "Código País"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_view_ebusiness_accomodation__country_id
+#: model:ir.model.fields,field_description:tms_reservation.field_view_ebusiness_restaurant__country_id
+#: model:ir.model.fields,field_description:tms_reservation.field_view_fares__country_id
+#: model:ir.model.fields,field_description:tms_reservation.field_view_properties_accomodation__country_id
+#: model:ir.model.fields,field_description:tms_reservation.field_view_properties_restaurant__country_id
+msgid "Country id"
+msgstr "País"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_view_ebusiness_accomodation__county
+#: model:ir.model.fields,field_description:tms_reservation.field_view_ebusiness_restaurant__county
+#: model:ir.model.fields,field_description:tms_reservation.field_view_fares__county
+#: model:ir.model.fields,field_description:tms_reservation.field_view_properties_accomodation__county
+#: model:ir.model.fields,field_description:tms_reservation.field_view_properties_restaurant__county
+msgid "County"
+msgstr "Concelho"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_view_ebusiness_accomodation__county_id
+#: model:ir.model.fields,field_description:tms_reservation.field_view_ebusiness_restaurant__county_id
+#: model:ir.model.fields,field_description:tms_reservation.field_view_fares__county_id
+#: model:ir.model.fields,field_description:tms_reservation.field_view_properties_accomodation__county_id
+#: model:ir.model.fields,field_description:tms_reservation.field_view_properties_restaurant__county_id
+msgid "County id"
+msgstr "Concelho"
+
+#. module: tms_reservation
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_create_room_from_product_wizard_form
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_pricelist_config_wizard
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_reservation_planning_config_wizard
+msgid "Create"
+msgstr "Criar"
+
+#. module: tms_reservation
+#: model:ir.actions.act_window,name:tms_reservation.view_tms_booking_invoice_action
+#: model:ir.ui.menu,name:tms_reservation.menu_tms_booking_create_invoice
+msgid "Create Invoice"
+msgstr "Criar Fatura"
+
+#. module: tms_reservation
+#: model:ir.model,name:tms_reservation.model_tms_create_room_from_product_wizard
+msgid "Create Room From Product Wizard"
+msgstr "Assistente - Criar quarto a partir de produto"
+
+#. module: tms_reservation
+#: model:ir.actions.act_window,name:tms_reservation.view_tms_create_room_from_product_wizard_action
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_create_room_from_product_wizard_form
+msgid "Create Rooms"
+msgstr "Criar Quartos"
+
+#. module: tms_reservation
+#: model:ir.ui.menu,name:tms_reservation.menu_tms_create_room_from_product_sub
+msgid "Create Rooms from Products"
+msgstr "Criar quartos a partir de produtos"
+
+#. module: tms_reservation
+#: model_terms:ir.actions.act_window,help:tms_reservation.act_booking_2_folio
+#: model_terms:ir.actions.act_window,help:tms_reservation.act_booking_line_2_folio
+msgid "Create a new folio, the first step of a new sale!"
+msgstr "Criar um novo folio, o primeiro passo de uma nova venda."
+
+#. module: tms_reservation
+#: model_terms:ir.actions.act_window,help:tms_reservation.act_booking_2_invoice
+#: model_terms:ir.actions.act_window,help:tms_reservation.act_folio_2_invoice
+msgid "Create a new invoice!"
+msgstr "Criar uma nova fatura!"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking__create_uid
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_api_wizard__create_uid
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_cancel_wizard__create_uid
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_cancellation_reason__create_uid
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_channel__create_uid
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_channel_type__create_uid
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_checkin_wizard__create_uid
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_checkout_wizard__create_uid
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_condition__create_uid
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio__create_uid
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio_line__create_uid
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_guest__create_uid
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_invoice_wizard__create_uid
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_line__create_uid
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_no_show_wizard__create_uid
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_calculate_occupancy_rate_wizard__create_uid
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_create_room_from_product_wizard__create_uid
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_folio_room_line__create_uid
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_noshow_reason__create_uid
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_pricelist_config_wizard__create_uid
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_property_occupancy_rate__create_uid
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_reason_travel__create_uid
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_reservation_planning_config_wizard__create_uid
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_stop_sales__create_uid
+msgid "Created by"
+msgstr "Criado por"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking__create_date
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_api_wizard__create_date
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_cancel_wizard__create_date
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_cancellation_reason__create_date
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_channel__create_date
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_channel_type__create_date
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_checkin_wizard__create_date
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_checkout_wizard__create_date
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_condition__create_date
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio__create_date
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio_line__create_date
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_guest__create_date
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_invoice_wizard__create_date
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_line__create_date
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_no_show_wizard__create_date
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_calculate_occupancy_rate_wizard__create_date
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_create_room_from_product_wizard__create_date
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_folio_room_line__create_date
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_noshow_reason__create_date
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_pricelist_config_wizard__create_date
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_property_occupancy_rate__create_date
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_reason_travel__create_date
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_reservation_planning_config_wizard__create_date
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_stop_sales__create_date
+msgid "Created on"
+msgstr "Criado em"
+
+#. module: tms_reservation
+#: model:ir.model.fields,help:tms_reservation.field_tms_booking_folio__date_order
+msgid ""
+"Creation date of draft/sent orders,\n"
+"Confirmation date of confirmed orders."
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking__currency_id
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio__currency_id
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio_line__currency_id
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_line__currency_id
+msgid "Currency"
+msgstr "Moeda"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio__currency_rate
+msgid "Currency Rate"
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking__currency_symbol
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_line__currency_symbol
+#: model:ir.model.fields,field_description:tms_reservation.field_view_fares__currency_symbol
+msgid "Currency Symbol"
+msgstr "Símbolo Moeda"
+
+#. module: tms_reservation
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_booking_search
+msgid "Current date checkin"
+msgstr "Data atual do checkin"
+
+#. module: tms_reservation
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_booking_search
+msgid "Current date checkout"
+msgstr "Data atual do checkout"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio_line__product_custom_attribute_value_ids
+msgid "Custom Values"
+msgstr "Valores Personalizados"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_sale_order_line__customer_id
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio__partner_id
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio_line__customer_id
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio_line__order_partner_id
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_invoice_wizard__partner_id
+msgid "Customer"
+msgstr "Cliente"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking__customer_id
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_line__customer_id
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_booking_folio_form
+msgid "Customer Name"
+msgstr "Nome Cliente"
+
+#. module: tms_reservation
+#: model:ir.model.fields,help:tms_reservation.field_tms_booking_folio__access_url
+msgid "Customer Portal URL"
+msgstr "URL Portal Cliente"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio__client_order_ref
+msgid "Customer Reference"
+msgstr "Referência do Cliente"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking__date_booking
+msgid "Date Booking"
+msgstr "Data Reserva"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking__date_checkin
+msgid "Date Checkin"
+msgstr "Data Checkin"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking__date_checkout
+msgid "Date Checkout"
+msgstr "Data Checkout"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_pricelist_config_wizard__pricelist_date
+msgid "Date Start"
+msgstr "Data Início"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking__day_use
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_line__day_use
+#: model_terms:ir.ui.view,arch_db:tms_reservation.kanban_view_tms_booking
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_booking_line_search
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_booking_search
+msgid "Day Use"
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model.fields.selection,name:tms_reservation.selection__tms_property_occupancy_rate__month_string__12
+msgid "December"
+msgstr "Dezembro"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_line__guest_folio_id
+msgid "Default Guest Folio"
+msgstr "Fólio do hóspede predefinido"
+
+#. module: tms_reservation
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_booking_folio_form
+msgid "Delivered"
+msgstr "Entregue"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio__partner_shipping_id
+msgid "Delivery Address"
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio__commitment_date
+msgid "Delivery Date"
+msgstr "Data Entrega"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio_line__qty_delivered
+msgid "Delivery Quantity"
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model.fields,help:tms_reservation.field_tms_booking_folio__expected_date
+msgid ""
+"Delivery date you can promise to the customer, computed from the minimum "
+"lead time of the order lines."
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking__description
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_condition__description
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio_line__name
+#: model:ir.model.fields,field_description:tms_reservation.field_view_fares__description
+#: model:ir.model.fields,field_description:tms_reservation.field_view_properties_accomodation__description
+#: model:ir.model.fields,field_description:tms_reservation.field_view_properties_restaurant__description
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_booking_form
+msgid "Description"
+msgstr "Descrição"
+
+#. module: tms_reservation
+#: model:ir.model.fields.selection,name:tms_reservation.selection__tms_booking__booking_channel__direct
+msgid "Direct"
+msgstr "Direto"
+
+#. module: tms_reservation
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_booking_folio_form
+msgid "Disc.%"
+msgstr "Desc.%"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio_line__discount
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_line__discount
+msgid "Discount (%)"
+msgstr "Desconto (%)"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking__display_name
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_api_wizard__display_name
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_cancel_wizard__display_name
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_cancellation_reason__display_name
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_channel__display_name
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_channel_type__display_name
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_checkin_wizard__display_name
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_checkout_wizard__display_name
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_condition__display_name
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio__display_name
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio_line__display_name
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_guest__display_name
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_invoice_wizard__display_name
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_line__display_name
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_no_show_wizard__display_name
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_calculate_occupancy_rate_wizard__display_name
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_create_room_from_product_wizard__display_name
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_folio_room_line__display_name
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_noshow_reason__display_name
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_pricelist_config_wizard__display_name
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_property_occupancy_rate__display_name
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_reason_travel__display_name
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_reservation_planning_config_wizard__display_name
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_stop_sales__display_name
+#: model:ir.model.fields,field_description:tms_reservation.field_view_ebusiness_accomodation__display_name
+#: model:ir.model.fields,field_description:tms_reservation.field_view_ebusiness_restaurant__display_name
+#: model:ir.model.fields,field_description:tms_reservation.field_view_fares__display_name
+#: model:ir.model.fields,field_description:tms_reservation.field_view_properties_accomodation__display_name
+#: model:ir.model.fields,field_description:tms_reservation.field_view_properties_restaurant__display_name
+#: model:ir.model.fields,field_description:tms_reservation.field_view_rooms_status__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio_line__display_type
+msgid "Display Type"
+msgstr "Tipo de exibição"
+
+#. module: tms_reservation
+#: model:ir.model.fields,help:tms_reservation.field_tms_booking_folio_line__is_downpayment
+msgid ""
+"Down payments are made when creating invoices from a sales order. They are "
+"not copied when duplicating a sales order."
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking__duration
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_line__duration
+msgid "Duration"
+msgstr "Duração"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_view_ebusiness_accomodation__ebusiness_id
+#: model:ir.model.fields,field_description:tms_reservation.field_view_ebusiness_restaurant__ebusiness_id
+#: model:ir.model.fields,field_description:tms_reservation.field_view_properties_accomodation__ebusiness_id
+#: model:ir.model.fields,field_description:tms_reservation.field_view_properties_restaurant__ebusiness_id
+msgid "Ebusiness"
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_condition__type_code
+msgid "Ebusiness Type Code"
+msgstr "Código Tipo Ebusiness"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_view_ebusiness_accomodation__type_id
+#: model:ir.model.fields,field_description:tms_reservation.field_view_ebusiness_restaurant__type_id
+#: model:ir.model.fields,field_description:tms_reservation.field_view_properties_accomodation__type_id
+#: model:ir.model.fields,field_description:tms_reservation.field_view_properties_restaurant__type_id
+msgid "Ebusiness type"
+msgstr "Tipo de Ebusiness"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_guest__email
+msgid "Email"
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking__checkout
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_calculate_occupancy_rate_wizard__end
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_booking_line_form
+msgid "End"
+msgstr "Fim"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_stop_sales__end_date
+msgid "End Date"
+msgstr "Data Fim"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_view_fares__end_date
+msgid "End date"
+msgstr "Data Fim"
+
+#. module: tms_reservation
+#. odoo-python
+#: code:addons/tms_reservation/models/stop_sales.py:0
+#, python-format
+msgid "End date should be equal or greater than Start date."
+msgstr "A data de fim deve ser posterior à data de início."
+
+#. module: tms_reservation
+#: model:ir.model.fields.selection,name:tms_reservation.selection__tms_booking__client_language__en
+msgid "English"
+msgstr "Inglês"
+
+#. module: tms_reservation
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_booking_folio_form
+msgid "Enterprise"
+msgstr "Empreendimento"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio__expected_date
+msgid "Expected Date"
+msgstr "Data prevista"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio__validity_date
+msgid "Expiration"
+msgstr "Validade"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_line__extra_beds_amount
+msgid "Extra Beds Amount"
+msgstr "Montante Cama Extra"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_sale_order_line__price_extra_bed
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio_line__price_extra_bed
+msgid "Extra Beds Price"
+msgstr "Preço Cama Extra"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio_line__product_no_variant_attribute_value_ids
+msgid "Extra Values"
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model.fields.selection,name:tms_reservation.selection__tms_property_occupancy_rate__month_string__2
+msgid "February"
+msgstr "Fevereiro"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio__fiscal_position_id
+msgid "Fiscal Position"
+msgstr "Posição Fiscal"
+
+#. module: tms_reservation
+#: model:ir.model.fields,help:tms_reservation.field_tms_booking_folio__fiscal_position_id
+msgid ""
+"Fiscal positions are used to adapt taxes and accounts for particular "
+"customers or sales orders/invoices.The default value comes from the "
+"customer."
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio_line__folio_id
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_invoice_wizard__folio_id
+#: model:ir.model.fields.selection,name:tms_reservation.selection__tms_booking_invoice_wizard__origin__folio
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_account_move_filter_tms_booking
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_booking_folio_form
+msgid "Folio"
+msgstr "Fólio"
+
+#. module: tms_reservation
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_account_move_filter_tms_booking
+msgid "Folio Invoices"
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_account_move_line__folio_line_id
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking__folio_line
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_invoice_wizard__folio_line_ids
+#: model_terms:ir.ui.view,arch_db:tms_reservation.tms_booking_folio_line_view_form_readonly
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_booking_folio_form
+msgid "Folio Line"
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio__folio_lines
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_line__folio_line_ids
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_booking_folio_form
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_booking_invoice_wizard
+msgid "Folio Lines"
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_account_bank_statement_line__folio_number
+#: model:ir.model.fields,field_description:tms_reservation.field_account_move__folio_number
+#: model:ir.model.fields,field_description:tms_reservation.field_account_payment__folio_number
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio__name
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_folio_room_line__folio_id
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_booking_folio_form
+msgid "Folio Number"
+msgstr "Nº Fólio"
+
+#. module: tms_reservation
+#. odoo-python
+#: code:addons/tms_reservation/models/booking.py:0
+#: code:addons/tms_reservation/models/folio.py:0
+#, python-format
+msgid "Folio lines"
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.actions.act_window,name:tms_reservation.act_booking_2_folio
+#: model:ir.actions.act_window,name:tms_reservation.act_booking_line_2_folio
+#: model:ir.actions.act_window,name:tms_reservation.act_open_tms_booking_folio_view
+#: model:ir.model.fields,field_description:tms_reservation.field_account_bank_statement_line__folio_ids
+#: model:ir.model.fields,field_description:tms_reservation.field_account_move__folio_ids
+#: model:ir.model.fields,field_description:tms_reservation.field_account_payment__folio_ids
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_line__folio_line
+#: model:ir.ui.menu,name:tms_reservation.menu_tms_booking_folio
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_booking_folio_search
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_booking_folio_tree
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_booking_form
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_booking_line_form
+msgid "Folios"
+msgstr "Fólios"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking__message_follower_ids
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio__message_follower_ids
+msgid "Followers"
+msgstr "Seguidores"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking__message_partner_ids
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio__message_partner_ids
+msgid "Followers (Partners)"
+msgstr "Seguidores (Parceiros)"
+
+#. module: tms_reservation
+#: model:ir.model.fields,help:tms_reservation.field_tms_booking_folio__activity_type_icon
+msgid "Font awesome icon e.g. fa-tasks"
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model.fields.selection,name:tms_reservation.selection__tms_booking__client_language__fr
+msgid "French"
+msgstr "Francês"
+
+#. module: tms_reservation
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_booking_form
+msgid "General Information"
+msgstr "Informações Gerais"
+
+#. module: tms_reservation
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_booking_line_search
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_booking_search
+msgid "Group By..."
+msgstr "Agrupar Por..."
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_guest__partner_id
+msgid "Guest"
+msgstr "Hóspede"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking__guest_emails
+msgid "Guest Emails"
+msgstr "Emails de Hóspedes"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking__guest_names
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_line__guest_ids
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_line__guests_names
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_booking_form
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_booking_line_form
+msgid "Guests"
+msgstr "Hóspedes"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio__has_active_pricelist
+msgid "Has Active Pricelist"
+msgstr "Tem Lista de Preços Ativa"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking__has_default_property
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_condition__has_default_property
+msgid "Has Default Property"
+msgstr "Has Empreendimento por defeito"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio__show_update_fpos
+msgid "Has Fiscal Position Changed"
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking__has_message
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio__has_message
+msgid "Has Message"
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio__show_update_pricelist
+msgid "Has Pricelist Changed"
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_line__history_booking
+msgid "History Booking"
+msgstr "Reserva de Histórico"
+
+#. module: tms_reservation
+#: model:ir.ui.menu,name:tms_reservation.menu_tms_booking_history
+msgid "History Bookings"
+msgstr "Histórico de Reservas"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking__history_booking
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_cancel_wizard__history_booking
+msgid "History?"
+msgstr "Histórico?"
+
+#. module: tms_reservation
+#: model:ir.model,name:tms_reservation.model_tms_folio_room_line
+msgid "Hotel Room Booking"
+msgstr "Reserva de Quarto de Hotel"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking__id
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_api_wizard__id
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_cancel_wizard__id
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_cancellation_reason__id
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_channel__id
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_channel_type__id
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_checkin_wizard__id
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_checkout_wizard__id
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_condition__id
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio__id
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio_line__id
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_guest__id
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_invoice_wizard__id
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_line__id
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_no_show_wizard__id
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_calculate_occupancy_rate_wizard__id
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_create_room_from_product_wizard__id
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_folio_room_line__id
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_noshow_reason__id
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_pricelist_config_wizard__id
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_property_occupancy_rate__id
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_reason_travel__id
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_reservation_planning_config_wizard__id
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_stop_sales__id
+#: model:ir.model.fields,field_description:tms_reservation.field_view_ebusiness_accomodation__id
+#: model:ir.model.fields,field_description:tms_reservation.field_view_ebusiness_restaurant__id
+#: model:ir.model.fields,field_description:tms_reservation.field_view_fares__id
+#: model:ir.model.fields,field_description:tms_reservation.field_view_properties_accomodation__id
+#: model:ir.model.fields,field_description:tms_reservation.field_view_properties_restaurant__id
+#: model:ir.model.fields,field_description:tms_reservation.field_view_rooms_status__id
+msgid "ID"
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_view_fares__property_id
+#: model:ir.model.fields,field_description:tms_reservation.field_view_rooms_status__property_id
+msgid "ID Property"
+msgstr "ID Empreendimento"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio__activity_exception_icon
+msgid "Icon"
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model.fields,help:tms_reservation.field_tms_booking_folio__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model.fields,help:tms_reservation.field_tms_booking__message_needaction
+#: model:ir.model.fields,help:tms_reservation.field_tms_booking_folio__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model.fields,help:tms_reservation.field_tms_booking__message_has_error
+#: model:ir.model.fields,help:tms_reservation.field_tms_booking__message_has_sms_error
+#: model:ir.model.fields,help:tms_reservation.field_tms_booking_folio__message_has_error
+#: model:ir.model.fields,help:tms_reservation.field_tms_booking_folio__message_has_sms_error
+msgid "If checked, some messages have a delivery error."
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model.fields,help:tms_reservation.field_tms_booking_folio__journal_id
+msgid ""
+"If set, the SO will invoice in this journal; otherwise the sales journal "
+"with the lowest sequence is used."
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model.fields,help:tms_reservation.field_tms_booking_folio__pricelist_id
+msgid "If you change the pricelist, only newly added lines will be affected."
+msgstr ""
+
+#. module: tms_reservation
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_booking_folio_form
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_booking_form
+msgid "Invoice"
+msgstr "Fatura"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio__partner_invoice_id
+msgid "Invoice Address"
+msgstr "Endereço Fatura"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking__invoice_line
+msgid "Invoice Line"
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio_line__invoice_lines
+msgid "Invoice Lines"
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio__invoice_status
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio_line__invoice_status
+msgid "Invoice Status"
+msgstr "Status Fatura"
+
+#. module: tms_reservation
+#: model:ir.model.fields.selection,name:tms_reservation.selection__tms_booking_folio_line__status__invoiced
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_booking_folio_form
+msgid "Invoiced"
+msgstr "Faturado"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio_line__qty_invoiced
+msgid "Invoiced Quantity"
+msgstr "Quantidade Faturada"
+
+#. module: tms_reservation
+#. odoo-python
+#: code:addons/tms_reservation/wizard/invoice.py:0
+#: model:ir.actions.act_window,name:tms_reservation.act_booking_2_invoice
+#: model:ir.actions.act_window,name:tms_reservation.act_folio_2_invoice
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio__invoice_ids
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_booking_folio_form
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_booking_form
+#, python-format
+msgid "Invoices"
+msgstr "Faturas"
+
+#. module: tms_reservation
+#: model:res.groups,name:tms_reservation.group_tms_invoicing
+msgid "Invoicing"
+msgstr "Faturação"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio__journal_id
+msgid "Invoicing Journal"
+msgstr "Diário"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio__is_expired
+msgid "Is Expired"
+msgstr "Está expirado"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking__message_is_follower
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio__message_is_follower
+msgid "Is Follower"
+msgstr "É Seguidor"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio_line__is_reserved
+msgid "Is Reserved"
+msgstr "Está reservado"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio_line__is_downpayment
+msgid "Is a down payment"
+msgstr "É um adiantamento"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio_line__is_expense
+msgid "Is expense"
+msgstr "É uma despesa"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_account_bank_statement_line__folio_invoice
+#: model:ir.model.fields,field_description:tms_reservation.field_account_move__folio_invoice
+#: model:ir.model.fields,field_description:tms_reservation.field_account_payment__folio_invoice
+msgid "Is folio invoice?"
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking__stop_sale
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_line__stop_sale
+msgid "Is stop sale?"
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio_line__is_configurable_product
+msgid "Is the product configurable?"
+msgstr "É um produto configurável?"
+
+#. module: tms_reservation
+#: model:ir.model.fields,help:tms_reservation.field_tms_booking_folio_line__is_expense
+msgid ""
+"Is true if the sales order line comes from an expense or a vendor bills"
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_view_ebusiness_accomodation__island
+#: model:ir.model.fields,field_description:tms_reservation.field_view_ebusiness_restaurant__island
+#: model:ir.model.fields,field_description:tms_reservation.field_view_fares__island
+#: model:ir.model.fields,field_description:tms_reservation.field_view_properties_accomodation__island
+#: model:ir.model.fields,field_description:tms_reservation.field_view_properties_restaurant__island
+msgid "Island"
+msgstr "Ilha"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_view_ebusiness_accomodation__island_id
+#: model:ir.model.fields,field_description:tms_reservation.field_view_ebusiness_restaurant__island_id
+#: model:ir.model.fields,field_description:tms_reservation.field_view_fares__island_id
+#: model:ir.model.fields,field_description:tms_reservation.field_view_properties_accomodation__island_id
+#: model:ir.model.fields,field_description:tms_reservation.field_view_properties_restaurant__island_id
+msgid "Island id"
+msgstr "ID Ilha"
+
+#. module: tms_reservation
+#. odoo-python
+#: code:addons/tms_reservation/models/folio.py:0
+#, python-format
+msgid "It is not allowed to confirm an order in the following states: %s"
+msgstr ""
+
+#. module: tms_reservation
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_product_pricelist_tms_inherit
+msgid "Item"
+msgstr ""
+
+#. module: tms_reservation
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_product_pricelist_tms_inherit
+msgid "Items"
+msgstr "Itens"
+
+#. module: tms_reservation
+#: model:ir.model.fields.selection,name:tms_reservation.selection__tms_property_occupancy_rate__month_string__1
+msgid "January"
+msgstr "Janeiro"
+
+#. module: tms_reservation
+#: model:ir.model,name:tms_reservation.model_account_move
+msgid "Journal Entry"
+msgstr "Entrada do Diário"
+
+#. module: tms_reservation
+#: model:ir.model,name:tms_reservation.model_account_move_line
+msgid "Journal Item"
+msgstr "Item do Diário"
+
+#. module: tms_reservation
+#: model:ir.model.fields.selection,name:tms_reservation.selection__tms_property_occupancy_rate__month_string__7
+msgid "July"
+msgstr "Julho"
+
+#. module: tms_reservation
+#: model:ir.model.fields.selection,name:tms_reservation.selection__tms_property_occupancy_rate__month_string__6
+msgid "June"
+msgstr "Junho"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking__write_uid
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_api_wizard__write_uid
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_cancel_wizard__write_uid
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_cancellation_reason__write_uid
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_channel__write_uid
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_channel_type__write_uid
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_checkin_wizard__write_uid
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_checkout_wizard__write_uid
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_condition__write_uid
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio__write_uid
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio_line__write_uid
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_guest__write_uid
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_invoice_wizard__write_uid
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_line__write_uid
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_no_show_wizard__write_uid
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_calculate_occupancy_rate_wizard__write_uid
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_create_room_from_product_wizard__write_uid
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_folio_room_line__write_uid
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_noshow_reason__write_uid
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_pricelist_config_wizard__write_uid
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_property_occupancy_rate__write_uid
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_reason_travel__write_uid
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_reservation_planning_config_wizard__write_uid
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_stop_sales__write_uid
+msgid "Last Updated by"
+msgstr "Última Atualização por"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking__write_date
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_api_wizard__write_date
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_cancel_wizard__write_date
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_cancellation_reason__write_date
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_channel__write_date
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_channel_type__write_date
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_checkin_wizard__write_date
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_checkout_wizard__write_date
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_condition__write_date
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio__write_date
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio_line__write_date
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_guest__write_date
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_invoice_wizard__write_date
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_line__write_date
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_no_show_wizard__write_date
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_calculate_occupancy_rate_wizard__write_date
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_create_room_from_product_wizard__write_date
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_folio_room_line__write_date
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_noshow_reason__write_date
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_pricelist_config_wizard__write_date
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_property_occupancy_rate__write_date
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_reason_travel__write_date
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_reservation_planning_config_wizard__write_date
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_stop_sales__write_date
+msgid "Last Updated on"
+msgstr "Última Atualização em"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_view_fares__latitude
+#: model:ir.model.fields,field_description:tms_reservation.field_view_properties_accomodation__latitude
+#: model:ir.model.fields,field_description:tms_reservation.field_view_properties_restaurant__latitude
+msgid "Latitude"
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio_line__customer_lead
+msgid "Lead Time"
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_view_fares__zone_name
+msgid "Local/Zone"
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio__locked
+msgid "Locked"
+msgstr "Bloqueado"
+
+#. module: tms_reservation
+#: model:ir.model.fields,help:tms_reservation.field_tms_booking_folio__locked
+msgid "Locked orders cannot be modified."
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_view_fares__longitude
+#: model:ir.model.fields,field_description:tms_reservation.field_view_properties_accomodation__longitude
+#: model:ir.model.fields,field_description:tms_reservation.field_view_properties_restaurant__longitude
+msgid "Longitude"
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model.fields.selection,name:tms_reservation.selection__tms_property_occupancy_rate__month_string__3
+msgid "March"
+msgstr "Março"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_view_fares__max_adults
+msgid "Max adults"
+msgstr "Máx. Adultos"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_view_fares__max_children
+msgid "Max children"
+msgstr "Máx. Crianças"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_view_fares__max_occupancy
+msgid "Maximum Occupancy"
+msgstr "Ocupação Máxima"
+
+#. module: tms_reservation
+#: model:ir.model.fields.selection,name:tms_reservation.selection__tms_property_occupancy_rate__month_string__5
+msgid "May"
+msgstr "Maio"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio__medium_id
+msgid "Medium"
+msgstr "Médio"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking__message_has_error
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio__message_has_error
+msgid "Message Delivery error"
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking__message_ids
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio__message_ids
+msgid "Messages"
+msgstr "Mensagens"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio_line__qty_delivered_method
+msgid "Method to update delivered qty"
+msgstr ""
+
+#. module: tms_reservation
+#. odoo-python
+#: code:addons/tms_reservation/models/api.py:0
+#, python-format
+msgid "Missing Rooms details."
+msgstr "Detalhes do quarto em falta."
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_guest__mobile
+msgid "Mobile"
+msgstr "Telemóvel"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_property_occupancy_rate__month_string
+msgid "Month"
+msgstr "Mês"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_property_occupancy_rate__month
+msgid "Month Number"
+msgstr "Nº Mês"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking__motive
+msgid "Motive"
+msgstr "Motivo"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_cancellation_reason__name
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_channel__name
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_channel_type__name
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_condition__name
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_noshow_reason__name
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_reason_travel__name
+msgid "Name"
+msgstr "Nome"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_view_fares__name_property
+#: model:ir.model.fields,field_description:tms_reservation.field_view_properties_accomodation__name_property
+#: model:ir.model.fields,field_description:tms_reservation.field_view_properties_restaurant__name_property
+msgid "Name Property"
+msgstr "Nome Empreendimento"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_view_fares__name_condition
+msgid "Name condition"
+msgstr "Nome condição"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_view_fares__name_room_type
+msgid "Name room type"
+msgstr "Nome tipologia de quarto"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_view_ebusiness_accomodation__name_type_ebusiness
+#: model:ir.model.fields,field_description:tms_reservation.field_view_ebusiness_restaurant__name_type_ebusiness
+#: model:ir.model.fields,field_description:tms_reservation.field_view_properties_accomodation__name_type_ebusiness
+#: model:ir.model.fields,field_description:tms_reservation.field_view_properties_restaurant__name_type_ebusiness
+msgid "Name type ebusiness"
+msgstr "Nome tipo ebusiness"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_view_fares__name_type_property
+#: model:ir.model.fields,field_description:tms_reservation.field_view_properties_accomodation__name_type_property
+#: model:ir.model.fields,field_description:tms_reservation.field_view_properties_restaurant__name_type_property
+msgid "Name type property"
+msgstr "Nome tipo empreendimento"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_guest__nationality_id
+msgid "Nationality"
+msgstr "Nacionalidade"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio__activity_summary
+msgid "Next Activity Summary"
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio__activity_type_id
+msgid "Next Activity Type"
+msgstr ""
+
+#. module: tms_reservation
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_booking_form
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_booking_line_form
+msgid "Nights"
+msgstr "Noites"
+
+#. module: tms_reservation
+#: model:ir.model.fields.selection,name:tms_reservation.selection__tms_booking__state__no_show
+#: model:ir.model.fields.selection,name:tms_reservation.selection__tms_booking_line__state__no_show
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_booking_form
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_booking_line_form
+msgid "No Show"
+msgstr "No Show"
+
+#. module: tms_reservation
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_booking_form
+msgid "No-Show"
+msgstr "No-Show"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking__noshow_date
+msgid "No-Show Date"
+msgstr "Data No-Show"
+
+#. module: tms_reservation
+#: model_terms:ir.ui.view,arch_db:tms_reservation.page
+msgid "No-Show Survey"
+msgstr "Questionário No-Show"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking__noshow_token
+msgid "No-Show Token"
+msgstr "Token No-Show"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking__noshow_url
+msgid "No-Show URL"
+msgstr "URL No-Show"
+
+#. module: tms_reservation
+#: model:ir.model.fields.selection,name:tms_reservation.selection__tms_booking_folio_line__status__not_invoiced
+msgid "Not Invoiced"
+msgstr "Não Faturado"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking__note
+msgid "Notes"
+msgstr "Notas"
+
+#. module: tms_reservation
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_booking_folio_form
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_booking_form
+msgid "Notes..."
+msgstr "Notas..."
+
+#. module: tms_reservation
+#: model:ir.model.fields.selection,name:tms_reservation.selection__tms_property_occupancy_rate__month_string__11
+msgid "November"
+msgstr "Novembro"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_cancel_wizard__num_bookings
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_checkout_wizard__num_bookings
+msgid "Num Bookings"
+msgstr "Nº Reservas"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_view_fares__num_adults
+msgid "Num adults"
+msgstr "Nº Adultos"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking__message_needaction_counter
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio__message_needaction_counter
+msgid "Number of Actions"
+msgstr "Nº Ações"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking__folio_count
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_line__folio_count
+msgid "Number of Folios"
+msgstr "Nº Fólios"
+
+#. module: tms_reservation
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_booking_form
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_booking_line_form
+msgid "Number of Guests"
+msgstr "Nº Hospedes"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_line__tourist_tax_guests
+msgid "Number of Guests (Tourist Tax)"
+msgstr "Nº Hospedes (Taxa Turística)"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking__invoice_count
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio__invoice_count
+msgid "Number of Invoices"
+msgstr "Nº Faturas"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_line__tourist_tax_nights
+msgid "Number of Nights (Tourist Tax)"
+msgstr "Nº Noites (Taxa Turística)"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking__num_adults
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_line__num_adults
+msgid "Number of adults"
+msgstr "Nº Adultos"
+
+#. module: tms_reservation
+#. odoo-python
+#: code:addons/tms_reservation/models/booking.py:0
+#, python-format
+msgid "Number of adults is mandatory and should be greater than zero."
+msgstr "O número de adultos é obrigatório e deve ser maior que zero."
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_view_properties_accomodation__number_beds
+#: model:ir.model.fields,field_description:tms_reservation.field_view_properties_restaurant__number_beds
+msgid "Number of beds"
+msgstr "Nº de camas"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking__num_children
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_line__num_children
+msgid "Number of children"
+msgstr "Nº Crianças"
+
+#. module: tms_reservation
+#: model:ir.model.fields,help:tms_reservation.field_tms_booking_folio_line__customer_lead
+msgid ""
+"Number of days between the order confirmation and the shipping of the "
+"products to the customer"
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking__message_has_error_counter
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio__message_has_error_counter
+msgid "Number of errors"
+msgstr "Nº Erros"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking__num_extra_bed
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_line__num_extra_bed
+msgid "Number of extra beds"
+msgstr "Nº Camas Extra"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking__num_guests
+msgid "Number of guests"
+msgstr "Nº Hóspedes"
+
+#. module: tms_reservation
+#: model:ir.model.fields,help:tms_reservation.field_tms_booking__message_needaction_counter
+#: model:ir.model.fields,help:tms_reservation.field_tms_booking_folio__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model.fields,help:tms_reservation.field_tms_booking__message_has_error_counter
+#: model:ir.model.fields,help:tms_reservation.field_tms_booking_folio__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking__num_rooms
+#: model:ir.model.fields,field_description:tms_reservation.field_view_properties_accomodation__number_rooms
+#: model:ir.model.fields,field_description:tms_reservation.field_view_properties_restaurant__number_rooms
+msgid "Number of rooms"
+msgstr "Nº Quartos"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_view_properties_accomodation__number_stars
+#: model:ir.model.fields,field_description:tms_reservation.field_view_properties_restaurant__number_stars
+msgid "Number of stars"
+msgstr "Nº Estrelas"
+
+#. module: tms_reservation
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_booking_cancel_wizard
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_booking_checkin_wizard
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_booking_checkout_wizard
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_booking_invoice_wizard
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_booking_no_show_wizard
+msgid "OK"
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking__noshow_obs
+#: model_terms:ir.ui.view,arch_db:tms_reservation.page
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_booking_form
+msgid "Observations"
+msgstr "Observações"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_calculate_occupancy_rate_wizard__occupancy_rate
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_property_occupancy_rate__occupancy_rate
+msgid "Occupancy Rate"
+msgstr "Taxa de Ocupação"
+
+#. module: tms_reservation
+#: model:ir.model.fields.selection,name:tms_reservation.selection__tms_property_occupancy_rate__month_string__10
+msgid "October"
+msgstr "Outubro"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio__require_payment
+msgid "Online payment"
+msgstr "Pagamento Online"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio__require_signature
+msgid "Online signature"
+msgstr "Assinatura Online"
+
+#. module: tms_reservation
+#: model:ir.model,name:tms_reservation.model_tms_booking_cancel_wizard
+msgid "Open Booking Cancel Wizard"
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model,name:tms_reservation.model_tms_booking_checkin_wizard
+msgid "Open Booking Checkin Wizard"
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model,name:tms_reservation.model_tms_booking_checkout_wizard
+msgid "Open Booking Checkout Wizard"
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model,name:tms_reservation.model_tms_booking_invoice_wizard
+msgid "Open Booking Invoice Wizard"
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model,name:tms_reservation.model_tms_booking_no_show_wizard
+msgid "Open Booking No Show Wizard"
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio__order_id
+msgid "Order"
+msgstr "Ordem de Venda"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio__date_order
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_booking_folio_form
+msgid "Order Date"
+msgstr "Data Ordem de Venda"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio_line__order_line_id
+msgid "Order Line"
+msgstr "Linha de Ordem de Vendas"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio__order_line
+msgid "Order Lines"
+msgstr "Linhas de Ordens de Vendas"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio_line__order_id
+msgid "Order Reference"
+msgstr "Referência da Ordem de Vendas"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio_line__state
+msgid "Order Status"
+msgstr "Status Ordem de Vendas"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_invoice_wizard__origin
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_booking_search
+msgid "Origin"
+msgstr "Origem"
+
+#. module: tms_reservation
+#: model:ir.model.fields.selection,name:tms_reservation.selection__tms_booking__motive__others
+msgid "Others"
+msgstr "Outros"
+
+#. module: tms_reservation
+#: model:ir.model.fields.selection,name:tms_reservation.selection__tms_booking__origin__pms
+#: model:ir.model.fields.selection,name:tms_reservation.selection__tms_booking_line__origin__pms
+msgid "PMS"
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio_line__product_packaging_id
+msgid "Packaging"
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio_line__product_packaging_qty
+msgid "Packaging Quantity"
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_view_ebusiness_accomodation__parish
+#: model:ir.model.fields,field_description:tms_reservation.field_view_ebusiness_restaurant__parish
+#: model:ir.model.fields,field_description:tms_reservation.field_view_fares__parish
+#: model:ir.model.fields,field_description:tms_reservation.field_view_properties_accomodation__parish
+#: model:ir.model.fields,field_description:tms_reservation.field_view_properties_restaurant__parish
+msgid "Parish"
+msgstr "Freguesia"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_view_ebusiness_accomodation__parish_id
+#: model:ir.model.fields,field_description:tms_reservation.field_view_ebusiness_restaurant__parish_id
+#: model:ir.model.fields,field_description:tms_reservation.field_view_fares__parish_id
+#: model:ir.model.fields,field_description:tms_reservation.field_view_properties_accomodation__parish_id
+#: model:ir.model.fields,field_description:tms_reservation.field_view_properties_restaurant__parish_id
+msgid "Parish id"
+msgstr "ID Freguesia"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_view_properties_accomodation__partner_id
+#: model:ir.model.fields,field_description:tms_reservation.field_view_properties_restaurant__partner_id
+msgid "Partner"
+msgstr "Parceiro"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio__partner_credit_warning
+msgid "Partner Credit Warning"
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio__reference
+msgid "Payment Ref."
+msgstr "Ref. Pagamento"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio__payment_term_id
+msgid "Payment Terms"
+msgstr "Termos Pagamento"
+
+#. module: tms_reservation
+#: model:ir.model.fields.selection,name:tms_reservation.selection__tms_booking__state__pending
+#: model:ir.model.fields.selection,name:tms_reservation.selection__tms_booking_line__state__pending
+msgid "Pending"
+msgstr "Pendente"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio__pending_email_template_id
+msgid "Pending Email Template"
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_guest__phone
+msgid "Phone"
+msgstr "Telefone"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_view_ebusiness_accomodation__place
+#: model:ir.model.fields,field_description:tms_reservation.field_view_ebusiness_restaurant__place
+#: model:ir.model.fields,field_description:tms_reservation.field_view_fares__place
+#: model:ir.model.fields,field_description:tms_reservation.field_view_properties_accomodation__place
+#: model:ir.model.fields,field_description:tms_reservation.field_view_properties_restaurant__place
+msgid "Place"
+msgstr "Lugar"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_view_ebusiness_accomodation__place_id
+#: model:ir.model.fields,field_description:tms_reservation.field_view_ebusiness_restaurant__place_id
+#: model:ir.model.fields,field_description:tms_reservation.field_view_fares__place_id
+#: model:ir.model.fields,field_description:tms_reservation.field_view_properties_accomodation__place_id
+#: model:ir.model.fields,field_description:tms_reservation.field_view_properties_restaurant__place_id
+msgid "Place ID"
+msgstr "ID Lugar"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_guest__origin_id
+msgid "Place of origin"
+msgstr "País de origem"
+
+#. module: tms_reservation
+#: model_terms:ir.ui.view,arch_db:tms_reservation.page
+msgid ""
+"Please tell us why you didnt show up at our hotel. Your input is extremely "
+"important to us."
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_view_fares__policies
+#: model:ir.model.fields,field_description:tms_reservation.field_view_properties_accomodation__policies
+#: model:ir.model.fields,field_description:tms_reservation.field_view_properties_restaurant__policies
+msgid "Policies"
+msgstr "Políticas"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio__access_url
+msgid "Portal Access URL"
+msgstr "URL Acesso Portal"
+
+#. module: tms_reservation
+#: model:ir.model.fields.selection,name:tms_reservation.selection__tms_booking__client_language__pt
+msgid "Portuguese"
+msgstr "Português"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio__prepayment_percent
+msgid "Prepayment percentage"
+msgstr "Percentagem Pré-pagamento"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio_line__price_reduce_taxexcl
+msgid "Price Reduce Tax excl"
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio_line__price_reduce_taxinc
+msgid "Price Reduce Tax incl"
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model,name:tms_reservation.model_product_pricelist
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio__pricelist_id
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_line__pricelist_id
+msgid "Pricelist"
+msgstr "Lista de preços"
+
+#. module: tms_reservation
+#: model:ir.actions.act_window,name:tms_reservation.view_tms_pricelist_config_wizard_action
+#: model:ir.model.fields,field_description:tms_reservation.field_product_pricelist__pricelist_config
+#: model:ir.model.fields,field_description:tms_reservation.field_product_pricelist_item__pricelist_config
+#: model:ir.ui.menu,name:tms_reservation.menu_pricelist_config
+msgid "Pricelist Config"
+msgstr "Configuração Lista Preços"
+
+#. module: tms_reservation
+#: model:ir.model,name:tms_reservation.model_tms_pricelist_config_wizard
+msgid "Pricelist Config Wizard"
+msgstr "Assistente - Configuração Lista Preços"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio_line__pricelist_item_id
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_line__pricelist_item_id
+msgid "Pricelist Item"
+msgstr "Item de Lista de Preços"
+
+#. module: tms_reservation
+#. odoo-python
+#: code:addons/tms_reservation/models/api.py:0
+#, python-format
+msgid "Pricelist Item not found! Id: %s"
+msgstr "Item de Lista de Preços não encontrado! Id: %s"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_view_fares__pricelist_id
+msgid "Pricelist id"
+msgstr "ID Lista de Preços"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_view_fares__price_item_id
+msgid "Pricelist item"
+msgstr "Item de Lista de Preços"
+
+#. module: tms_reservation
+#: model:ir.model,name:tms_reservation.model_product_pricelist_item
+msgid "Pricelist items"
+msgstr "Regra de Lista de Preços"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio_line__product_id
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_booking_folio_form
+msgid "Product"
+msgstr "Produto"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio_line__product_template_id
+msgid "Product Template"
+msgstr "Modelo de Produto"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio_line__product_type
+msgid "Product Type"
+msgstr "Tipo de Produto"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio_line__product_uom_readonly
+msgid "Product Uom Readonly"
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_create_room_from_product_wizard__products_ids
+#: model:ir.ui.menu,name:tms_reservation.menu_tms_prime_hotel_management_products
+#: model:ir.ui.menu,name:tms_reservation.menu_tms_prime_hotel_products
+msgid "Products"
+msgstr "Produtos"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking__property_id
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_api_wizard__property_id
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_condition__property_id
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio__property_id
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_line__property_id
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_calculate_occupancy_rate_wizard__property_id
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_create_room_from_product_wizard__property_id
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_pricelist_config_wizard__property_id
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_property_occupancy_rate__property_id
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_reservation_planning_config_wizard__property_id
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_stop_sales__property_id
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_booking_line_search
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_booking_search
+msgid "Property"
+msgstr "Empreendimento"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_view_fares__property_type_id
+#: model:ir.model.fields,field_description:tms_reservation.field_view_properties_accomodation__property_type_id
+#: model:ir.model.fields,field_description:tms_reservation.field_view_properties_restaurant__property_type_id
+msgid "Property type"
+msgstr "Tipo de Empreendimento"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_view_fares__publish_online
+msgid "Publish Online"
+msgstr "Publicar Online"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio_line__product_uom_qty
+msgid "Quantity"
+msgstr "Quantidade"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio_line__qty_to_invoice
+msgid "Quantity To Invoice"
+msgstr "Quantidade a Faturar"
+
+#. module: tms_reservation
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_booking_folio_form
+msgid "Quotation Date"
+msgstr "Data Cotação"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking__rating_ids
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio__rating_ids
+msgid "Ratings"
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking__noshow_reason_id
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_guest__reason_travel_id
+#: model_terms:ir.ui.view,arch_db:tms_reservation.page
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_booking_cancellation_reason_form
+msgid "Reason"
+msgstr "Motivo"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking__cancellation_reason_id
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_cancel_wizard__cancellation_reason_id
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_line__cancellation_reason_id
+msgid "Reason for cancellation"
+msgstr "Motivo para o cancelamento"
+
+#. module: tms_reservation
+#: model:ir.actions.act_window,name:tms_reservation.act_open_tms_booking_cancellation_reason_view
+#: model:ir.actions.act_window,name:tms_reservation.act_open_tms_noshow_reason_view
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_booking_cancellation_reason_search
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_booking_cancellation_reason_tree
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_noshow_reason_form
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_noshow_reason_tree
+msgid "Reasons"
+msgstr "Motivos"
+
+#. module: tms_reservation
+#: model:ir.ui.menu,name:tms_reservation.menu_tms_reasons_noshow_sub
+msgid "Reasons for No Show"
+msgstr "Motivos para No Show"
+
+#. module: tms_reservation
+#: model:ir.actions.act_window,name:tms_reservation.act_open_tms_reason_travel_view
+#: model:ir.model,name:tms_reservation.model_tms_reason_travel
+#: model:ir.ui.menu,name:tms_reservation.menu_tms_reasons_travel_sub
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_reason_travel_form
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_reason_travel_search
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_reason_travel_tree
+msgid "Reasons for travel"
+msgstr "Motivos para viagem"
+
+#. module: tms_reservation
+#: model:ir.model.fields.selection,name:tms_reservation.selection__tms_booking__motive__recreation
+msgid "Recreation"
+msgstr "Lazer"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_property_occupancy_rate__reference_date
+msgid "Reference Date"
+msgstr "Data de Referência"
+
+#. module: tms_reservation
+#: model:ir.model.fields,help:tms_reservation.field_tms_booking_folio__origin
+msgid "Reference of the document that generated this sales order request"
+msgstr ""
+
+#. module: tms_reservation
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_booking_folio_form
+msgid "Related Booking"
+msgstr "Reserva Associada"
+
+#. module: tms_reservation
+#: model:ir.model.fields,help:tms_reservation.field_account_bank_statement_line__folio_ids
+#: model:ir.model.fields,help:tms_reservation.field_account_move__folio_ids
+#: model:ir.model.fields,help:tms_reservation.field_account_payment__folio_ids
+msgid "Related Folios"
+msgstr "Fólios Associados"
+
+#. module: tms_reservation
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_booking_folio_form
+msgid "Related Room"
+msgstr "Quarto Associado"
+
+#. module: tms_reservation
+#: model:ir.model.fields.selection,name:tms_reservation.selection__tms_booking__state__request
+#: model:ir.model.fields.selection,name:tms_reservation.selection__tms_booking_line__state__request
+msgid "Request"
+msgstr "Pedido"
+
+#. module: tms_reservation
+#: model:ir.model.fields,help:tms_reservation.field_tms_booking_folio__require_payment
+msgid "Request a online payment from the customer to confirm the order."
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model.fields,help:tms_reservation.field_tms_booking_folio__require_signature
+msgid "Request a online signature from the customer to confirm the order."
+msgstr ""
+
+#. module: tms_reservation
+#. odoo-python
+#: code:addons/tms_reservation/models/api.py:0
+#, python-format
+msgid "Requested no. of Beds are not available. Available Beds: %s"
+msgstr "O número de camas solicitado não está disponível. Camas disponíveis: %s"
+
+#. module: tms_reservation
+#. odoo-python
+#: code:addons/tms_reservation/models/api.py:0
+#, python-format
+msgid ""
+"Requested no. of Beds are not available. Max Occupancy is %s And Included "
+"Occupancy is %s"
+msgstr "O número de camas solicitado não está disponível. A ocupação máxima é de %s e a ocupação "
+"incluída é de %s"
+
+#. module: tms_reservation
+#. odoo-python
+#: code:addons/tms_reservation/models/api.py:0
+#, python-format
+msgid ""
+"Required No of rooms (%s) not found for room type id:%s CheckIn: %s "
+"CheckOut: %s"
+msgstr "Número necessário de quartos (%s) não encontrados para o tipo de quarto é:%s Check-in: %s"
+"CheckOut: %s"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_sale_order__reservation_no
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking__reservation_no
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio__reservation_no
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_booking_form
+msgid "Reservation No"
+msgstr "Nº Reserva"
+
+#. module: tms_reservation
+#: model:ir.actions.act_window,name:tms_reservation.view_tms_reservation_planning_config_wizard_action
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking__reservation_planning_config
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_line__reservation_planning_config
+#: model:ir.ui.menu,name:tms_reservation.menu_reservation_planning_config
+msgid "Reservation Planning Config"
+msgstr "Configuração Planning Reservas"
+
+#. module: tms_reservation
+#: model:ir.model,name:tms_reservation.model_tms_reservation_planning_config_wizard
+msgid "Reservation Planning Config Wizard"
+msgstr "Assistente - Configuração Planning Reservas"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio__activity_user_id
+msgid "Responsible User"
+msgstr "Utilizador Responsável"
+
+#. module: tms_reservation
+#: model:ir.model,name:tms_reservation.model_tms_room
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio__room_id
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio_line__room_id
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_guest__booking_line_id
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_line__room_id
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_stop_sales__room_id
+#: model:ir.model.fields,field_description:tms_reservation.field_view_rooms_status__room_id
+msgid "Room"
+msgstr "Quarto"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_room__room_line_ids
+msgid "Room Reservation Line"
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_folio_room_line__room_id
+msgid "Room id"
+msgstr "ID Quarto"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_view_fares__room_type_id
+#: model:ir.model.fields,field_description:tms_reservation.field_view_rooms_status__room_type_id
+msgid "Room type"
+msgstr "Tipo de Quarto"
+
+#. module: tms_reservation
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_booking_line_search
+msgid "Rooms Checkin"
+msgstr "Quartos Checkin"
+
+#. module: tms_reservation
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_booking_line_search
+msgid "Rooms Checkout"
+msgstr "Quartos Checkout"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking__message_has_sms_error
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model,name:tms_reservation.model_sale_order
+msgid "Sales Order"
+msgstr "Ordem de Vendas"
+
+#. module: tms_reservation
+#: model:ir.model,name:tms_reservation.model_sale_order_line
+msgid "Sales Order Line"
+msgstr "Linhas da Ordem de Vendas"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio__team_id
+msgid "Sales Team"
+msgstr "Equipa de Vendas"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio__user_id
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio_line__salesman_id
+msgid "Salesperson"
+msgstr "Vendedor"
+
+#. module: tms_reservation
+#: model:ir.actions.act_window,name:tms_reservation.view_tms_booking_api_search_rooms_availability_wizard_action
+#: model:ir.ui.menu,name:tms_reservation.menu_tms_search_rooms_availability_sub
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_booking_api_search_rooms_availability_wizard_form
+msgid "Search Rooms Availability"
+msgstr "Pesquisar Disponibilidade de Quartos"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio__access_token
+msgid "Security Token"
+msgstr "Token de Segurança"
+
+#. module: tms_reservation
+#: model:ir.model.fields.selection,name:tms_reservation.selection__tms_property_occupancy_rate__month_string__9
+msgid "September"
+msgstr "Setembro"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio_line__sequence
+msgid "Sequence"
+msgstr "Ordem"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking__show_cancel_action
+msgid "Show Cancel Action"
+msgstr "Mostrar Ação Cancelar"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking__show_checkin_action
+msgid "Show Checkin Action"
+msgstr "Mostrar Ação Checkin"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking__show_checkout_action
+msgid "Show Checkout Action"
+msgstr "Mostrar Ação Checkout"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking__show_no_show_action
+msgid "Show No Show Action"
+msgstr "Mostrar Ação No Show"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio__signature
+msgid "Signature"
+msgstr "Assinatura"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio__signed_by
+msgid "Signed By"
+msgstr "Assinado Por"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio__signed_on
+msgid "Signed On"
+msgstr "Assinado Em"
+
+#. module: tms_reservation
+#: model:ir.model.fields.selection,name:tms_reservation.selection__tms_booking__origin__site
+#: model:ir.model.fields.selection,name:tms_reservation.selection__tms_booking_line__origin__site
+msgid "Site"
+msgstr ""
+
+#. module: tms_reservation
+#: model_terms:ir.ui.view,arch_db:tms_reservation.page
+msgid ""
+"Something went wrong while contacting survey server. <strong class=\"text-"
+"danger\">Your answers have probably not been recorded.</strong> Try "
+"refreshing."
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio__source_id
+msgid "Source"
+msgstr "Origem"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio__origin
+msgid "Source Document"
+msgstr "Documento de Origem"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking__checkin
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_calculate_occupancy_rate_wizard__start
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_booking_line_form
+msgid "Start"
+msgstr "Início"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_stop_sales__start_date
+msgid "Start Date"
+msgstr "Data Início"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_view_fares__start_date
+msgid "Start date"
+msgstr "Data Início"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking__state
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_guest__state
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_line__state
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_folio_room_line__status
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_booking_line_search
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_booking_search
+msgid "State"
+msgstr "Estado"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_line__state_label
+msgid "State Label"
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio__state
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio_line__status
+#: model:ir.model.fields,field_description:tms_reservation.field_view_rooms_status__status
+msgid "Status"
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model.fields,help:tms_reservation.field_tms_booking_folio__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr ""
+
+#. module: tms_reservation
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_booking_line_form
+msgid "Stay"
+msgstr "Estadia"
+
+#. module: tms_reservation
+#: model:ir.actions.act_window,name:tms_reservation.act_open_tms_booking_line_view
+#: model:ir.ui.menu,name:tms_reservation.menu_tms_booking_stay
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_booking_line_search
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_booking_line_tree
+msgid "Stays"
+msgstr "Estadias"
+
+#. module: tms_reservation
+#: model_terms:ir.actions.act_window,help:tms_reservation.act_open_tms_booking_line_view
+msgid "Stays."
+msgstr "Estadias."
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking__stop_sale_id
+#: model:ir.model.fields.selection,name:tms_reservation.selection__tms_booking__state__stop_sale
+#: model:ir.model.fields.selection,name:tms_reservation.selection__tms_booking_line__state__stop_sale
+msgid "Stop Sale"
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_view_rooms_status__stop_sale_end_date
+msgid "Stop Sale End date"
+msgstr "Data Fim Stop Sale"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_view_rooms_status__stop_sale_start_date
+msgid "Stop Sale Start date"
+msgstr "Data Início Stop Sale"
+
+#. module: tms_reservation
+#: model:ir.actions.act_window,name:tms_reservation.act_open_tms_stop_sales_view
+#: model:ir.ui.menu,name:tms_reservation.menu_tms_stop_sales_sub
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_stop_sales_form
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_stop_sales_search
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_stop_sales_tree
+msgid "Stop Sales"
+msgstr ""
+
+#. module: tms_reservation
+#: model_terms:ir.ui.view,arch_db:tms_reservation.page
+msgid "Submit survey"
+msgstr "Submeter inquérito"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio_line__price_subtotal
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_line__price_subtotal
+msgid "Subtotal"
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking__noshow_state
+msgid "Survey State"
+msgstr "Estado Inquérito"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio__tag_ids
+msgid "Tags"
+msgstr "Etiquetas"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio__tax_calculation_rounding_method
+msgid "Tax Calculation Rounding Method"
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio__tax_country_id
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio_line__tax_country_id
+msgid "Tax Country"
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio__tax_totals
+msgid "Tax Totals"
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking__amount_by_group
+msgid "Tax amount by group"
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio_line__tax_calculation_rounding_method
+msgid "Tax calculation rounding method"
+msgstr ""
+
+#. module: tms_reservation
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_booking_folio_form
+msgid "Tax excl."
+msgstr ""
+
+#. module: tms_reservation
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_booking_folio_form
+msgid "Tax incl."
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking__amount_tax
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio__amount_tax
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio_line__tax_id
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_line__tax_id
+msgid "Taxes"
+msgstr "Impostos"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio__terms_type
+msgid "Terms & Conditions format"
+msgstr "Formato Termos e Condições"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio__note
+msgid "Terms and conditions"
+msgstr "Termos e condições"
+
+#. module: tms_reservation
+#: model_terms:ir.ui.view,arch_db:tms_reservation.sfinished
+msgid "Thank you!"
+msgstr "Obrigado!"
+
+#. module: tms_reservation
+#: model:ir.model.fields,help:tms_reservation.field_tms_booking_folio__country_code
+msgid ""
+"The ISO country code in two chars. \n"
+"You can use this field for quick search."
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model.fields,help:tms_reservation.field_tms_booking_folio__reference
+msgid "The payment communication of this sale order."
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model.fields,help:tms_reservation.field_tms_booking_folio__prepayment_percent
+msgid ""
+"The percentage of the amount needed that must be paid by the customer to "
+"confirm the order."
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model.fields,help:tms_reservation.field_tms_booking_folio__pending_email_template_id
+msgid "The template of the pending email that must be sent asynchronously."
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model.fields,help:tms_reservation.field_tms_booking_folio__campaign_id
+msgid ""
+"This is a name that helps you keep track of your different campaign efforts,"
+" e.g. Fall_Drive, Christmas_Special"
+msgstr ""
+
+#. module: tms_reservation
+#: model_terms:ir.ui.view,arch_db:tms_reservation.notnoshow
+msgid "This is not a valid No-show!"
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model.fields,help:tms_reservation.field_tms_booking_folio__commitment_date
+msgid ""
+"This is the delivery date promised to the customer. If set, the delivery "
+"order will be scheduled based on this date rather than product lead times."
+msgstr ""
+
+#. module: tms_reservation
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_booking_invoice_wizard
+msgid ""
+"This is the list of folio lines you can invoice. If you want to exclude a "
+"line from the list, please remove it."
+msgstr ""
+
+#. module: tms_reservation
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_booking_cancel_wizard
+msgid ""
+"This is the list of rooms you can cancel. If you want to exclude a room from"
+" the list, please remove it"
+msgstr ""
+
+#. module: tms_reservation
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_booking_checkin_wizard
+msgid ""
+"This is the list of rooms you can checkin. If you want to exclude a room "
+"from the list, please remove it"
+msgstr ""
+
+#. module: tms_reservation
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_booking_checkout_wizard
+msgid ""
+"This is the list of rooms you can checkout. If you want to exclude a room "
+"from the list, please remove it"
+msgstr ""
+
+#. module: tms_reservation
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_booking_no_show_wizard
+msgid ""
+"This is the list of rooms you can mark as No Show. If you want to exclude a "
+"room from the list, please remove it."
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model.fields,help:tms_reservation.field_tms_booking_folio__medium_id
+msgid "This is the method of delivery, e.g. Postcard, Email, or Banner Ad"
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model.fields,help:tms_reservation.field_tms_booking_folio__source_id
+msgid ""
+"This is the source of the link, e.g. Search Engine, another domain, or name "
+"of email list"
+msgstr ""
+
+#. module: tms_reservation
+#. odoo-python
+#: code:addons/tms_reservation/models/booking.py:0
+#, python-format
+msgid "This room already have been reserved in this reservation period."
+msgstr ""
+
+#. module: tms_reservation
+#: model_terms:ir.ui.view,arch_db:tms_reservation.kanban_view_booking_line
+#: model_terms:ir.ui.view,arch_db:tms_reservation.kanban_view_tms_booking
+msgid "To"
+msgstr "A"
+
+#. module: tms_reservation
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_booking_search
+msgid "Today's checkins"
+msgstr "Os checkins de Hoje"
+
+#. module: tms_reservation
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_booking_search
+msgid "Today's checkouts"
+msgstr "Os checkouts de Hoje"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking__amount_total
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio__amount_total
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio_line__price_total
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_line__price_total
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_booking_form
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_booking_line_form
+msgid "Total"
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_line__tourist_tax_total
+msgid "Total (Tourist Tax)"
+msgstr "Total (Taxa Turística)"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio_line__price_tax
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_line__price_tax
+msgid "Total Tax"
+msgstr "Total de Impostos"
+
+#. module: tms_reservation
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_booking_folio_tree
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_booking_tree
+msgid "Total amount"
+msgstr "Montante Total"
+
+#. module: tms_reservation
+#: model:ir.model.fields.selection,name:tms_reservation.selection__tms_booking_line__origin__tourism
+msgid "Tourism CV"
+msgstr "Turismo CV"
+
+#. module: tms_reservation
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_booking_form
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_booking_line_form
+msgid "Tourist Tax"
+msgstr "Taxa Turística"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio__transaction_ids
+msgid "Transactions"
+msgstr "Transações"
+
+#. module: tms_reservation
+#: model:ir.model.fields,help:tms_reservation.field_tms_booking_folio_line__is_reserved
+msgid "True when folio line created from Booking"
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model.fields,help:tms_reservation.field_tms_booking__has_default_property
+#: model:ir.model.fields,help:tms_reservation.field_tms_booking_condition__has_default_property
+msgid "True, if User creating Booking group has related Property."
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_channel__type_id
+msgid "Type"
+msgstr "Tipo"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio__type_name
+msgid "Type Name"
+msgstr "Nome Tipo"
+
+#. module: tms_reservation
+#: model:ir.model.fields,help:tms_reservation.field_tms_booking_folio__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr ""
+
+#. module: tms_reservation
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_booking_folio_form
+msgid "Type to find a product..."
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model.fields.selection,name:tms_reservation.selection__tms_booking__noshow_state__unanswered
+msgid "Unanswered"
+msgstr "Não Respondido"
+
+#. module: tms_reservation
+#: model:ir.model.fields.selection,name:tms_reservation.selection__view_rooms_status__status__unvailable
+msgid "Unavailable"
+msgstr "Indisponível"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_view_rooms_status__unavailable_end_date
+msgid "Unavailable End date"
+msgstr "Data Fim Indisponibilidade"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_view_rooms_status__unavailable_start_date
+msgid "Unavailable Start date"
+msgstr "Data Início Indisponibilidade"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio_line__price_unit
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_line__price_unit
+msgid "Unit Price"
+msgstr "Preço Unitário"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio_line__product_uom
+msgid "Unit of Measure"
+msgstr "Unidade de Medida"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_line__unitary_amount
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_booking_form
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_tms_booking_line_form
+msgid "Unitary Amount"
+msgstr "Valor Unitário"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_line__tourist_tax_amount
+msgid "Unitary Amount (Tourist Tax)"
+msgstr "Valor Unitário (Taxa Turística)"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking__amount_untaxed
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio__amount_untaxed
+msgid "Untaxed Amount"
+msgstr "Valor sem impostos"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio_line__untaxed_amount_to_invoice
+msgid "Untaxed Amount To Invoice"
+msgstr "Valor Não Tributado Por Faturar"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio_line__untaxed_amount_invoiced
+msgid "Untaxed Invoiced Amount"
+msgstr "Valor da Fatura sem impostos"
+
+#. module: tms_reservation
+#: model_terms:ir.ui.view,arch_db:tms_reservation.view_booking_folio_form
+msgid "UoM"
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model,name:tms_reservation.model_res_users
+msgid "User"
+msgstr "Utilizador"
+
+#. module: tms_reservation
+#: model:ir.model,name:tms_reservation.model_view_ebusiness_accomodation
+msgid "View Ebusiness Accomodation"
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model,name:tms_reservation.model_view_ebusiness_restaurant
+msgid "View Ebusiness Restaurants"
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model,name:tms_reservation.model_view_fares
+msgid "View Fares"
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model,name:tms_reservation.model_view_properties_accomodation
+msgid "View Properties Accomodation"
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model,name:tms_reservation.model_view_properties_restaurant
+msgid "View Properties Restaurant"
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model,name:tms_reservation.model_view_rooms_status
+msgid "View Rooms Status"
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model.fields.selection,name:tms_reservation.selection__tms_booking__booking_channel__walk_in
+msgid "Walk In"
+msgstr ""
+
+#. module: tms_reservation
+#. odoo-python
+#: code:addons/tms_reservation/models/folio.py:0
+#, python-format
+msgid "Warning for %s"
+msgstr "Aviso para %s"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking__website_message_ids
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_booking_folio__website_message_ids
+msgid "Website Messages"
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model.fields,help:tms_reservation.field_tms_booking__website_message_ids
+#: model:ir.model.fields,help:tms_reservation.field_tms_booking_folio__website_message_ids
+msgid "Website communication history"
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model.fields.selection,name:tms_reservation.selection__tms_booking_invoice_wizard__origin__wizard
+msgid "Wizard"
+msgstr ""
+
+#. module: tms_reservation
+#. odoo-python
+#: code:addons/tms_reservation/models/api.py:0
+#: code:addons/tms_reservation/models/api.py:0
+#, python-format
+msgid ""
+"Wrong Input Data. Please check booking data. Expected format : "
+"{'rooms':[{booking_line_data1},{booking_line_data2}...], "
+"'client':{client_details}, 'property_id':?, 'arrival_date':?, "
+"'departure_date':?, ...}"
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_tms_property_occupancy_rate__year
+msgid "Year"
+msgstr "Ano"
+
+#. module: tms_reservation
+#. odoo-python
+#: code:addons/tms_reservation/models/booking.py:0
+#: code:addons/tms_reservation/models/booking.py:0
+#, python-format
+msgid "You cannot checkin before checkin date."
+msgstr "Não pode fazer o checkin antes da data do checkin da reserva."
+
+#. module: tms_reservation
+#. odoo-python
+#: code:addons/tms_reservation/models/booking.py:0
+#, python-format
+msgid "You cannot delete Reservation in %s                state."
+msgstr "Não pode eliminar uma reserva no estado %s."
+
+#. module: tms_reservation
+#. odoo-python
+#: code:addons/tms_reservation/models/booking.py:0
+#: code:addons/tms_reservation/models/booking.py:0
+#, python-format
+msgid "You cannot set a No Show before checkin date."
+msgstr "Não pode fazer o No Show antes da data de checkin."
+
+#. module: tms_reservation
+#. odoo-python
+#: code:addons/tms_reservation/models/booking.py:0
+#, python-format
+msgid ""
+"You have to create a sale order before checkout. Please confirm the folio."
+msgstr ""
+
+#. module: tms_reservation
+#. odoo-python
+#: code:addons/tms_reservation/models/booking.py:0
+#, python-format
+msgid "You tried to add reservation without checkin"
+msgstr "Precisa criar uma ordem de venda antes do checkout. Por favor, confirme o fólio."
+
+#. module: tms_reservation
+#. odoo-python
+#: code:addons/tms_reservation/models/booking.py:0
+#, python-format
+msgid "You tried to add reservation without checkout"
+msgstr "Tentou criar uma reserva sem data de checkout"
+
+#. module: tms_reservation
+#. odoo-python
+#: code:addons/tms_reservation/models/booking.py:0
+#, python-format
+msgid "You tried to add reservation without num_adults"
+msgstr "Você tentou adicionar reserva sem nº de adultos"
+
+#. module: tms_reservation
+#. odoo-python
+#: code:addons/tms_reservation/models/booking.py:0
+#, python-format
+msgid "You tried to add reservation without price list item"
+msgstr "Tentou criar uma reserva sem a linha da Tarifa"
+
+#. module: tms_reservation
+#. odoo-python
+#: code:addons/tms_reservation/models/booking.py:0
+#, python-format
+msgid "You tried to add reservation without property"
+msgstr "Tentou criar uma reserva sem o empreendimento"
+
+#. module: tms_reservation
+#. odoo-python
+#: code:addons/tms_reservation/models/booking.py:0
+#, python-format
+msgid "You tried to add reservation without selecting a guest."
+msgstr "Tentou adicionar uma reserva sem seleccionar um hóspede."
+
+#. module: tms_reservation
+#. odoo-python
+#: code:addons/tms_reservation/models/booking.py:0
+#, python-format
+msgid "You tried to add reservation without selecting a room"
+msgstr "Tentou criar uma reserva sem seleccionar um quarto"
+
+#. module: tms_reservation
+#. odoo-python
+#: code:addons/tms_reservation/models/booking.py:0
+#: code:addons/tms_reservation/models/booking.py:0
+#, python-format
+msgid ""
+"You tried to confirm reservation with rooms that already have been reserved "
+"in this reservation period. Room ID's: %s"
+msgstr "Tentou confirmar uma reserva com quartos que entretanto foram reservados "
+"no período em questão. ID's dos quartos: %s"
+
+#. module: tms_reservation
+#. odoo-python
+#: code:addons/tms_reservation/models/booking.py:0
+#, python-format
+msgid "You tried to confirm reservation without selecting rooms"
+msgstr "Tentou confirmar uma reserva sem seleccionar quartos"
+
+#. module: tms_reservation
+#. odoo-python
+#: code:addons/tms_reservation/models/booking.py:0
+#: code:addons/tms_reservation/models/booking.py:0
+#, python-format
+msgid ""
+"You tried to create reservation in room %s that already have been reserved "
+"in this period."
+msgstr ""
+"Tentou criar uma reserva no quarto %s que já foi reservado "
+"neste período."
+
+#. module: tms_reservation
+#. odoo-python
+#: code:addons/tms_reservation/models/api.py:0
+#: code:addons/tms_reservation/models/api.py:0
+#: code:addons/tms_reservation/models/api.py:0
+#, python-format
+msgid "Your Reservation was considered an Attack attempt"
+msgstr "A sua reserva foi considerada uma tentativa de ataque"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_view_ebusiness_accomodation__zone_name
+#: model:ir.model.fields,field_description:tms_reservation.field_view_ebusiness_restaurant__zone_name
+#: model:ir.model.fields,field_description:tms_reservation.field_view_properties_accomodation__zone_name
+#: model:ir.model.fields,field_description:tms_reservation.field_view_properties_restaurant__zone_name
+msgid "Zone"
+msgstr "Zona"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_view_ebusiness_accomodation__zone_id
+#: model:ir.model.fields,field_description:tms_reservation.field_view_ebusiness_restaurant__zone_id
+#: model:ir.model.fields,field_description:tms_reservation.field_view_properties_accomodation__zone_id
+#: model:ir.model.fields,field_description:tms_reservation.field_view_properties_restaurant__zone_id
+msgid "Zone ID"
+msgstr "ID Zona"
+
+#. module: tms_reservation
+#: model:ir.model.fields,field_description:tms_reservation.field_view_fares__zone_id
+msgid "Zone id"
+msgstr "ID Zona"
+
+#. module: tms_reservation
+#: model:ir.model,name:tms_reservation.model_tms_booking_guest
+msgid "tms.booking.guest"
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model,name:tms_reservation.model_tms_noshow_reason
+msgid "tms.noshow.reason"
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model,name:tms_reservation.model_tms_property_occupancy_rate
+msgid "tms.property.occupancy.rate"
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model,name:tms_reservation.model_tms_stop_sales
+msgid "tms.stop.sales"
+msgstr ""
+
+#. module: tms_reservation
+#: model:ir.model.fields,help:tms_reservation.field_tms_booking__amount_by_group
+msgid "type: [(name, amount, base, formated amount, formated base)]"
+msgstr ""

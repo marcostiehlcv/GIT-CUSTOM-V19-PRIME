@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+	<data>
+		<record id="account_edi_efatura_res_config_settings_form_account_inherit" model="ir.ui.view">
+			<field name="name">account.edi.efatura.res.config.settings.view.form.inherit</field>
+			<field name="model">res.config.settings</field>
+			<field name="inherit_id" ref="account.res_config_settings_view_form"/>
+			<field name="arch" type="xml">
+				<setting id="eu_service" position="after">
+					<setting string="Software and Endpoints" company_dependent="1" id="efatura">
+						<div class="content-group">
+							<!-- Adjusted to ensure full width for rows -->
+							<div class="row mt16">
+								<div class="col-lg-6 col-12">
+									<label for="software_name" class="col-form-label"/>
+									<field name="software_name" class="w-100"/>
+								</div>
+								<div class="col-lg-6 col-12">
+									<label for="software_code" class="col-form-label"/>
+									<field name="software_code" class="w-100"/>
+								</div>
+							</div>
+							<div class="row">
+								<div class="col-lg-6 col-12">
+									<label for="software_version" class="col-form-label"/>
+									<field name="software_version" class="w-100"/>
+								</div>
+								<div class="col-lg-6 col-12">
+									<label for="dfe_base_req_url" class="col-form-label"/>
+									<field name="dfe_base_req_url" class="w-100"/>
+								</div>
+							</div>
+							<div class="row">
+								<div class="col-lg-6 col-12">
+									<label for="dfe_dfa_footer_text" class="col-form-label"/>
+									<field name="dfe_dfa_footer_text" class="w-100"/>
+								</div>
+								<div class="col-lg-6 col-12">
+									<label for="dfe_nif_search_url" class="col-form-label"/>
+									<field name="dfe_nif_search_url" class="w-100"/>
+								</div>
+							</div>						
+						</div>
+					</setting>
+					<setting string="Transmitter and Client" company_dependent="1">
+						<div class="content-group">						
+							<div class="row">
+								<div class="col-lg-6 col-12">
+									<label for="dfe_transmitter_id" class="col-form-label"/>
+									<field name="dfe_transmitter_id" class="w-100"/>
+								</div>
+								<div class="col-lg-6 col-12">
+									<label for="dfe_client_id" class="col-form-label"/>
+									<field name="dfe_client_id" class="w-100"/>
+								</div>
+							</div>
+							<div class="row">
+								<div class="col-lg-6 col-12">
+									<label for="dfe_client_secret" class="col-form-label"/>
+									<field name="dfe_client_secret" class="w-100"/>
+								</div>
+								<div class="col-lg-6 col-12">
+									<label for="dfe_transmitter_key" class="col-form-label"/>
+									<field name="dfe_transmitter_key" class="w-100"/>
+								</div>
+							</div>
+							<div class="row">
+								<div class="col-lg-6 col-12">
+									<label for="dfe_repository_pe" class="col-form-label"/>
+									<field name="dfe_repository_pe" class="w-100"/>
+								</div>
+								<div class="col-lg-6 col-12">
+									<label for="dfe_dfa_link" class="col-form-label"/>
+									<field name="dfe_dfa_link" class="w-100"/>
+								</div>
+							</div>
+						</div>
+					</setting>
+                </setting>
+			</field>
+		</record>
+        <record id="action_account_edi_efatura_config" model="ir.actions.act_window">
+            <field name="name">Settings</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">res.config.settings</field>
+            <field name="view_mode">form</field>
+            <field name="context">{'module' : 'account_edi_efatura', 'bin_size': False}</field>
+        </record>
+	</data>
+</odoo>

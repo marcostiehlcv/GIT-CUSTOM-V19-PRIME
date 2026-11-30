@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <data>
+
+		<!-- Views for partner Form View -->
+		<record model="ir.ui.view" id="res_partner_prime_import_form">
+			<field name="name">res.partner.prime.import.form</field>
+			<field name="model">res.partner</field>
+			<field name="inherit_id" ref="base.view_partner_form"/>
+			<field name="arch" type="xml">
+				<xpath expr="//field[@name='category_id']" position="after">
+					<field name="original_id" />
+				</xpath>
+			</field>
+		</record>
+
+		<!-- FLAT PARTNER VIEWS -->
+        <record id="view_prime_flat_partner_list" model="ir.ui.view">
+            <field name="name">prime.flat.partner.list</field>
+            <field name="model">prime.flat.partner</field>
+            <field name="priority" eval="8" />
+            <field name="arch" type="xml">
+                <list string="Flat Partners">
+                    <field name="name" />
+                    <field name="email" />
+                    <field name="original_id" />
+                </list>
+            </field>
+        </record>
+		
+        <record id="view_prime_flat_partner_form" model="ir.ui.view">
+            <field name="name">prime.flat.partner.form</field>
+            <field name="model">prime.flat.partner</field>
+            <field name="priority" eval="8" />
+            <field name="arch" type="xml">
+                <form string="Flat Partner">
+                    <header>
+                        <button name="action_create_partner" string="Create Partners" class="oe_highlight" type="object"/>
+                        <button name="action_update_partners" string="Update Partners Image" class="oe_highlight" type="object"/>
+					</header>
+                    <sheet>
+						<group col="4" colspan="4" name="general_detail">
+							<field name="name" />
+							<field name="email" />
+							<field name="original_id" />
+						</group>
+                    </sheet>
+                </form>
+            </field>
+        </record>
+		
+        <record id="view_prime_flat_partner_search" model="ir.ui.view">
+            <field name="name">prime.flat.partner.search</field>
+            <field name="model">prime.flat.partner</field>
+            <field name="priority" eval="8" />
+            <field name="arch" type="xml">
+                <search string="Flat Partners">
+                    <field name="name" />
+                    <field name="email" />
+                    <field name="original_id" />
+                </search>
+            </field>
+        </record>
+
+        <record model="ir.actions.act_window" id="act_open_prime_flat_partner_view">
+            <field name="name">Flat Partners</field>
+            <field name="res_model">prime.flat.partner</field>
+            <field name="view_mode">list,form</field>
+            <field name="search_view_id" ref="view_prime_flat_partner_search" />
+            <field name="domain">[]</field>
+            <field name="context">{}</field>
+			<field name="help" type="html">
+              <p class="o_view_nocontent_smiling_face">
+                Add a new Flat Partner.
+              </p>
+            </field>
+        </record>
+        <record model="ir.actions.act_window.view" id="act_open_prime_flat_partner_view_form">
+            <field name="act_window_id" ref="act_open_prime_flat_partner_view" />
+            <field name="sequence" eval="20" />
+            <field name="view_mode">form</field>
+            <field name="view_id" ref="view_prime_flat_partner_form" />
+        </record>
+        <record model="ir.actions.act_window.view" id="act_open_prime_flat_partner_view_list">
+            <field name="act_window_id" ref="act_open_prime_flat_partner_view" />
+            <field name="sequence" eval="10" />
+            <field name="view_mode">list</field>
+            <field name="view_id" ref="view_prime_flat_partner_list" />
+        </record>
+
+    </data>
+</odoo>

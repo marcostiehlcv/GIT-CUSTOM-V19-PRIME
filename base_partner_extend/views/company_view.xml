@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+	<data>
+		<!-- Views for Company Form View -->
+		<record model="ir.ui.view" id="res_company_extend_form">
+			<field name="name">res.company.extend.form</field>
+			<field name="model">res.company</field>
+			<field name="inherit_id" ref="base.view_company_form"/>
+			<field name="arch" type="xml">
+				<field name="vat" position="replace">
+					<field name="vat" required="1"/>
+				</field> 
+				<field name="phone" position="after">
+					<field name="mobile" />
+					<field name="fax" />
+				</field> 
+				<field name="company_registry" position="after">
+					<field name="share_capital" required="1"/>
+				</field> 
+				<field name="color" position="after">
+					<field name="nif" invisible="1" />
+				</field> 
+			</field>
+		</record>
+			
+	</data>
+</odoo>

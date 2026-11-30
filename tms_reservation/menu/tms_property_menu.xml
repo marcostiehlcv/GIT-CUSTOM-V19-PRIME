@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <data>
+        <menuitem id="menu_tms_booking_prime_hotel_root" name="Bookings" parent="tms_core.menu_tms_prime_hotel_root"
+                  sequence="10" groups="tms_core.group_tms_hotel"/>
+
+        <menuitem id="menu_tms_booking" name="Bookings" parent="menu_tms_booking_prime_hotel_root"
+                  action="act_open_tms_booking_view"
+                  sequence="5" groups="tms_core.group_tms_hotel"/>
+
+        <menuitem id="menu_tms_booking_lines" name="Booking Planning" parent="menu_tms_booking_prime_hotel_root"
+                  action="act_open_tms_booking_lines_view"
+                  sequence="7" groups="tms_core.group_tms_hotel"/>
+
+        <menuitem id="menu_tms_booking_stay" name="Stays" parent="menu_tms_booking_prime_hotel_root"
+                  action="act_open_tms_booking_line_view"
+                  sequence="10" groups="tms_core.group_tms_hotel"/>
+
+        <menuitem id="menu_tms_stop_sales_sub" name="Stop Sales" parent="menu_tms_booking_prime_hotel_root"
+                  sequence="15" action="act_open_tms_stop_sales_view"
+                  groups="tms_core.group_tms_hotel"/>
+
+        <menuitem id="menu_tms_booking_history" name="History Bookings" parent="menu_tms_booking_prime_hotel_root"
+                  action="act_open_tms_booking_history_view"
+                  sequence="20" groups="tms_core.group_tms_hotel"/>
+
+        <menuitem id="menu_tms_booking_create_invoice" name="Create Invoice" parent="menu_tms_booking_prime_hotel_root"
+                  action="view_tms_booking_invoice_action"
+                  sequence="25" groups="tms_reservation.group_tms_invoicing"/>
+
+        <menuitem id="menu_tms_booking_folio" name="Folios" parent="tms_core.menu_tms_prime_hotel_root"
+                  sequence="15" action="act_open_tms_booking_folio_view"
+                  groups="tms_core.group_tms_hotel"/>
+
+        <menuitem id="menu_tms_prime_hotel_products" name="Products" parent="tms_core.menu_tms_prime_hotel_root"
+                  sequence="20" action="sale.product_template_action"
+                  groups="tms_core.group_tms_hotel"/>
+
+        <menuitem id="menu_tms_booking_condition_hotel_sub" name="Booking Conditions"
+                  parent="tms_core.menu_tms_prime_hotel_configuration"
+                  sequence="15" action="act_open_tms_booking_condition_view"
+                  groups="tms_core.group_tms_hotel"/>
+
+        <menuitem id="menu_tms_booking_channel_type_sub" name="Booking Channels Types"
+                  parent="tms_core.menu_tms_prime_hotel_configuration"
+                  sequence="20" action="act_open_tms_booking_channel_type_view"
+                  groups="tms_core.group_tms_hotel"/>
+
+        <menuitem id="menu_tms_booking_channel_sub" name="Booking Channels"
+                  parent="tms_core.menu_tms_prime_hotel_configuration"
+                  sequence="25" action="act_open_tms_booking_channel_view"
+                  groups="tms_core.group_tms_hotel"/>
+
+    </data>
+</odoo>

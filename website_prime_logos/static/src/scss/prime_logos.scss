@@ -1,0 +1,69 @@
+// Carrossel de Logos — regras isoladas sob .s_prime_logos
+.s_prime_logos {
+    --spl-gap: 72px;
+    --spl-h: 44px;
+    overflow: hidden;
+
+    .spl-head { text-align: center; margin-bottom: 2rem; }
+    .spl-eyebrow { margin: 0; font-size: .8125rem; font-weight: 600; letter-spacing: .12em; color: #224086; }
+    .spl-title { margin: .5rem 0 0; font-size: clamp(1.5rem, 2.4vw, 2rem); font-weight: 600; letter-spacing: -.015em; color: #1A2650; }
+
+    .spl-rows { display: flex; flex-direction: column; gap: 20px; }
+    &.spl-one-row .spl-viewport + .spl-viewport { display: none; }
+    .spl-viewport {
+        position: relative;
+        overflow: hidden;
+        -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 8%, #000 92%, transparent 100%);
+        mask-image: linear-gradient(90deg, transparent 0, #000 8%, #000 92%, transparent 100%);
+    }
+    .spl-track {
+        display: flex;
+        flex-wrap: nowrap;
+        align-items: center;
+        width: max-content;
+        margin: 0;
+        gap: var(--spl-gap);
+        padding-right: var(--spl-gap);
+        will-change: transform;
+    }
+    .spl-item {
+        flex: 0 0 auto;
+        width: auto;
+        max-width: none;
+        padding: 0;
+        display: flex;
+        align-items: center;
+    }
+    .spl-logo {
+        height: var(--spl-h);
+        width: auto;
+        max-width: 180px;
+        object-fit: contain;
+        filter: grayscale(1);
+        opacity: .6;
+        transition: filter .3s ease, opacity .3s ease;
+    }
+    .spl-item:hover .spl-logo { filter: none; opacity: 1; }
+
+    // Variantes (adicionar a classe na <section>)
+    &.spl-color .spl-logo { filter: none; opacity: 1; }
+    &.spl-compact { --spl-h: 32px; --spl-gap: 48px; }
+    &.spl-no-title .spl-head { display: none; }
+    // Cartões (como na proposta v2): classe spl-cards na <section>
+    &.spl-cards .spl-item { width: 168px; height: 72px; justify-content: center; border: 1px solid #E1E5EC; border-radius: 10px; background: #fff; }
+    &.spl-cards .spl-track { gap: 20px; padding-right: 20px; }
+    &.spl-cards .spl-logo { max-width: 120px; height: 36px; }
+
+    @media (max-width: 767.98px) {
+        --spl-gap: 44px;
+        --spl-h: 34px;
+    }
+}
+
+// No editor: sem movimento, logos visíveis em grelha para editar / duplicar
+body.editor_enable .s_prime_logos,
+.o_editable .s_prime_logos {
+    .spl-viewport { -webkit-mask-image: none; mask-image: none; }
+    .spl-track { width: auto; flex-wrap: wrap; justify-content: center; transform: none !important; padding-right: 0; row-gap: 2rem; }
+    .spl-clone { display: none !important; }
+}

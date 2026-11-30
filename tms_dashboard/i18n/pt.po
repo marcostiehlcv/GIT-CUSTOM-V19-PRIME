@@ -1,0 +1,436 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* tms_dashboard
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0-20260114\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-08-23 17:17+0000\n"
+"PO-Revision-Date: 2026-08-23 17:17+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: tms_dashboard
+#. odoo-javascript
+#: code:addons/tms_dashboard/static/src/xml/dashboard_view.xml:0
+msgid "AVG Length of Stay"
+msgstr "Média duração da estadia"
+
+#. module: tms_dashboard
+#: model_terms:ir.actions.act_window,help:tms_dashboard.act_open_tms_date_dimension_view
+msgid "Add a new date dimension."
+msgstr "Adicionar nova dimensão de data."
+
+#. module: tms_dashboard
+#. odoo-javascript
+#: code:addons/tms_dashboard/static/src/xml/dashboard_view.xml:0
+msgid "Arrivals Today"
+msgstr "Chegadas do dia"
+
+#. module: tms_dashboard
+#. odoo-javascript
+#: code:addons/tms_dashboard/static/src/xml/dashboard_view.xml:0
+msgid "Average length of stay"
+msgstr "Média duração da estadia"
+
+#. module: tms_dashboard
+#: model:ir.model,name:tms_dashboard.model_tms_booking
+msgid "Booking"
+msgstr "Reserva"
+
+#. module: tms_dashboard
+#. odoo-javascript
+msgid "Booking Condition"
+msgstr "Condição de Reserva"
+
+#. module: tms_dashboard
+#. odoo-javascript
+#: code:addons/tms_dashboard/static/src/xml/dashboard_view.xml:0
+msgid "Booking by Channel (%)"
+msgstr "Reservas por Canal (%)"
+
+#. module: tms_dashboard
+#. odoo-javascript
+#: code:addons/tms_dashboard/static/src/xml/dashboard_view.xml:0
+msgid "Booking by Motive (%)"
+msgstr "Reservas por Motivo (%)"
+
+#. module: tms_dashboard
+#. odoo-javascript
+#: code:addons/tms_dashboard/static/src/xml/dashboard_view.xml:0
+msgid "Booking by Room Typology (%)"
+msgstr "Reservas por Tipologia de Quarto (%)"
+
+#. module: tms_dashboard
+#: model:ir.model.fields,field_description:tms_dashboard.field_tms_date_dimension__calendar_month
+msgid "Calendar Month"
+msgstr "Mês Calendário"
+
+#. module: tms_dashboard
+#: model:ir.model.fields,field_description:tms_dashboard.field_tms_date_dimension__calendar_month_pt
+msgid "Calendar Month PT"
+msgstr "Mês Calendário PT"
+
+#. module: tms_dashboard
+#: model:ir.model.fields,field_description:tms_dashboard.field_tms_date_dimension__calendar_year
+msgid "Calendar Year"
+msgstr "Ano Calendário"
+
+#. module: tms_dashboard
+#. odoo-javascript
+#: code:addons/tms_dashboard/static/src/xml/dashboard_view.xml:0
+msgid "Condition"
+msgstr "Condição"
+
+#. module: tms_dashboard
+#: model:ir.model.fields,field_description:tms_dashboard.field_tms_date_dimension__create_uid
+msgid "Created by"
+msgstr "Criado por"
+
+#. module: tms_dashboard
+#: model:ir.model.fields,field_description:tms_dashboard.field_tms_date_dimension__create_date
+msgid "Created on"
+msgstr "Criado em"
+
+#. module: tms_dashboard
+#: model:ir.ui.menu,name:tms_dashboard.menu_tms_dashboard_new
+msgid "Dashboard"
+msgstr "Painel"
+
+#. module: tms_dashboard
+#: model:ir.model.fields,field_description:tms_dashboard.field_tms_date_dimension__date
+msgid "Date"
+msgstr "Data"
+
+#. module: tms_dashboard
+#: model:ir.model,name:tms_dashboard.model_tms_date_dimension
+#: model_terms:ir.ui.view,arch_db:tms_dashboard.view_tms_date_dimension_form
+msgid "Date Dimension"
+msgstr "Dimensão de Data"
+
+#. module: tms_dashboard
+#: model:ir.actions.act_window,name:tms_dashboard.act_open_tms_date_dimension_view
+#: model:ir.ui.menu,name:tms_dashboard.menu_tms_dashboard_date_dimension
+#: model_terms:ir.ui.view,arch_db:tms_dashboard.view_tms_date_dimension_search
+#: model_terms:ir.ui.view,arch_db:tms_dashboard.view_tms_date_dimension_tree
+msgid "Date Dimensions"
+msgstr "Dimensões de Datas"
+
+#. module: tms_dashboard
+#: model:ir.model.fields,field_description:tms_dashboard.field_tms_date_dimension__date_key
+msgid "Date Key"
+msgstr "Chave Data"
+
+#. module: tms_dashboard
+#: model:ir.model.fields,field_description:tms_dashboard.field_tms_date_dimension__day_of_week
+msgid "Day Of Week"
+msgstr "Dia da Semana"
+
+#. module: tms_dashboard
+#: model:ir.model.fields,field_description:tms_dashboard.field_tms_date_dimension__day_of_week_pt
+msgid "Day Of Week PT"
+msgstr "Dia da Semana PT"
+
+#. module: tms_dashboard
+#: model:ir.model.fields,field_description:tms_dashboard.field_tms_date_dimension__day_of_week_pt_short
+msgid "Day Of Week PT Short"
+msgstr "Dia da Semana PT Curto"
+
+#. module: tms_dashboard
+#. odoo-javascript
+#: code:addons/tms_dashboard/static/src/xml/dashboard_view.xml:0
+msgid "Departures Today"
+msgstr "Saídas do dia"
+
+#. module: tms_dashboard
+#: model:ir.model.fields,field_description:tms_dashboard.field_tms_booking__display_name
+#: model:ir.model.fields,field_description:tms_dashboard.field_tms_date_dimension__display_name
+#: model:ir.model.fields,field_description:tms_dashboard.field_tms_property_occupancy_rate__display_name
+msgid "Display Name"
+msgstr "Nome"
+
+#. module: tms_dashboard
+#. odoo-javascript
+#: code:addons/tms_dashboard/static/src/xml/dashboard_view.xml:0
+msgid "Esta Semana"
+msgstr ""
+
+#. module: tms_dashboard
+#. odoo-javascript
+#: code:addons/tms_dashboard/static/src/xml/dashboard_view.xml:0
+msgid "Este Ano"
+msgstr ""
+
+#. module: tms_dashboard
+#. odoo-javascript
+#: code:addons/tms_dashboard/static/src/xml/dashboard_view.xml:0
+msgid "Este Mês"
+msgstr ""
+
+#. module: tms_dashboard
+#. odoo-javascript
+#: code:addons/tms_dashboard/static/src/xml/dashboard_view.xml:0
+msgid "Este Trimestre"
+msgstr ""
+
+#. module: tms_dashboard
+#: model:ir.model.fields,field_description:tms_dashboard.field_tms_date_dimension__fiscal_year_month
+msgid "Fiscal Year Month"
+msgstr "Mês Ano Fiscal"
+
+#. module: tms_dashboard
+#: model:ir.model.fields,field_description:tms_dashboard.field_tms_date_dimension__full_day_description
+msgid "Full Day Description"
+msgstr "Descrição Dia Inteiro"
+
+#. module: tms_dashboard
+#. odoo-javascript
+#: code:addons/tms_dashboard/static/src/xml/dashboard_view.xml:0
+msgid "Guests Today"
+msgstr "Hóspedes do dia"
+
+#. module: tms_dashboard
+#: model:ir.model.fields,field_description:tms_dashboard.field_tms_date_dimension__holiday_indicator
+msgid "Holiday Indicator"
+msgstr "Indicador de Feriado"
+
+#. module: tms_dashboard
+#. odoo-javascript
+#: code:addons/tms_dashboard/static/src/js/dashboard_view.js:0
+msgid "Homologous Month"
+msgstr "Mês Homólogo"
+
+#. module: tms_dashboard
+#: model:ir.model.fields,field_description:tms_dashboard.field_tms_booking__id
+#: model:ir.model.fields,field_description:tms_dashboard.field_tms_date_dimension__id
+#: model:ir.model.fields,field_description:tms_dashboard.field_tms_property_occupancy_rate__id
+msgid "ID"
+msgstr ""
+
+#. module: tms_dashboard
+#: model:ir.model.fields,field_description:tms_dashboard.field_tms_date_dimension__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: tms_dashboard
+#: model:ir.model.fields,field_description:tms_dashboard.field_tms_date_dimension__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: tms_dashboard
+#. odoo-javascript
+#: code:addons/tms_dashboard/static/src/js/dashboard_view.js:0
+msgid "Last Week"
+msgstr ""
+
+#. module: tms_dashboard
+#. odoo-javascript
+#: code:addons/tms_dashboard/static/src/js/dashboard_view.js:0
+msgid "Last Year"
+msgstr ""
+
+#. module: tms_dashboard
+#. odoo-javascript
+#: code:addons/tms_dashboard/static/src/js/dashboard_view.js:0
+msgid "My Leads"
+msgstr "As minhas leads"
+
+#. module: tms_dashboard
+#. odoo-javascript
+#: code:addons/tms_dashboard/static/src/xml/dashboard_view.xml:0
+msgid "No data"
+msgstr "Sem dados"
+
+#. module: tms_dashboard
+#. odoo-javascript
+#: code:addons/tms_dashboard/static/src/xml/dashboard_view.xml:0
+msgid "No data available"
+msgstr "Nenhum dado disponíveil"
+
+#. module: tms_dashboard
+#. odoo-javascript
+#: code:addons/tms_dashboard/static/src/xml/dashboard_view.xml:0
+msgid "Nº of Bookings"
+msgstr "Nº de Reservas"
+
+#. module: tms_dashboard
+#. odoo-javascript
+#: code:addons/tms_dashboard/static/src/xml/dashboard_view.xml:0
+msgid "Occupancy Rate (%)"
+msgstr "Taxa de Ocupação (%)"
+
+#. module: tms_dashboard
+#. odoo-javascript
+#: code:addons/tms_dashboard/static/src/xml/dashboard_view.xml:0
+msgid "Occupancy Rate by Month (%)"
+msgstr "Taxa de Ocupação por Mês (%)"
+
+#. module: tms_dashboard
+#. odoo-javascript
+#: code:addons/tms_dashboard/static/src/xml/dashboard_view.xml:0
+msgid "Occupancy Rate by Week (%)"
+msgstr "Taxa de Ocupação por Semana (%)"
+
+#. module: tms_dashboard
+#. odoo-javascript
+#: code:addons/tms_dashboard/static/src/xml/dashboard_view.xml:0
+msgid "Occupancy Rate by Year (%)"
+msgstr "Taxa de Ocupação por Ano (%)"
+
+#. module: tms_dashboard
+#. odoo-javascript
+#: code:addons/tms_dashboard/static/src/xml/dashboard_view.xml:0
+msgid "Price List"
+msgstr "Lista de Preços"
+
+#. module: tms_dashboard
+#. odoo-javascript
+#: code:addons/tms_dashboard/static/src/xml/dashboard_view.xml:0
+msgid "Rate"
+msgstr "Tarifa"
+
+#. module: tms_dashboard
+#. odoo-javascript
+#: code:addons/tms_dashboard/static/src/xml/dashboard_view.xml:0
+msgid "Revenue"
+msgstr "Receitas"
+
+#. module: tms_dashboard
+#. odoo-javascript
+#: code:addons/tms_dashboard/static/src/xml/dashboard_view.xml:0
+msgid "Room"
+msgstr "Quarto"
+
+#. module: tms_dashboard
+#. odoo-javascript
+#: code:addons/tms_dashboard/static/src/xml/dashboard_view.xml:0
+msgid "Rooms"
+msgstr "Quartos"
+
+#. module: tms_dashboard
+#. odoo-javascript
+#: code:addons/tms_dashboard/static/src/xml/dashboard_view.xml:0
+msgid "Rooms Availability"
+msgstr "Disponibilidade de Quartos"
+
+#. module: tms_dashboard
+#. odoo-javascript
+#: code:addons/tms_dashboard/static/src/xml/dashboard_view.xml:0
+msgid "Status"
+msgstr "Estado"
+
+#. module: tms_dashboard
+#. odoo-javascript
+#: code:addons/tms_dashboard/static/src/xml/dashboard_view.xml:0
+msgid "Stays Today"
+msgstr "Estadias do dia"
+
+#. module: tms_dashboard
+#: model:ir.actions.client,name:tms_dashboard.action_tms_all_dashboard
+msgid "TMS"
+msgstr ""
+
+#. module: tms_dashboard
+#. odoo-javascript
+#: code:addons/tms_dashboard/static/src/xml/dashboard_view.xml:0
+msgid "TMS Dashboard"
+msgstr "Painel TMS"
+
+#. module: tms_dashboard
+#. odoo-javascript
+#: code:addons/tms_dashboard/static/src/js/dashboard_view.js:0
+msgid "This Month"
+msgstr "Este Mês"
+
+#. module: tms_dashboard
+#. odoo-javascript
+#: code:addons/tms_dashboard/static/src/js/dashboard_view.js:0
+msgid "This Week"
+msgstr "Esta Semana"
+
+#. module: tms_dashboard
+#. odoo-javascript
+#: code:addons/tms_dashboard/static/src/js/dashboard_view.js:0
+msgid "This Year"
+msgstr "Este Ano"
+
+#. module: tms_dashboard
+#. odoo-javascript
+#: code:addons/tms_dashboard/static/src/xml/dashboard_view.xml:0
+msgid "Top Booking Price List Revenue"
+msgstr "Top Receitas por Tarifa"
+
+#. module: tms_dashboard
+#. odoo-javascript
+#: code:addons/tms_dashboard/static/src/xml/dashboard_view.xml:0
+msgid "Top Booking Room Conditions Revenue"
+msgstr "Top Receitas por Condicões de Reserva"
+
+#. module: tms_dashboard
+#. odoo-javascript
+#: code:addons/tms_dashboard/static/src/xml/dashboard_view.xml:0
+msgid "Top Room Typology Revenue"
+msgstr "Top Receita por Tipologia"
+
+#. module: tms_dashboard
+#. odoo-javascript
+#: code:addons/tms_dashboard/static/src/xml/dashboard_view.xml:0
+msgid "Total Guests"
+msgstr "Total de Hóspedes"
+
+#. module: tms_dashboard
+#. odoo-javascript
+#: code:addons/tms_dashboard/static/src/xml/dashboard_view.xml:0
+msgid "Total Reservations"
+msgstr "Total de Reservas"
+
+#. module: tms_dashboard
+#. odoo-javascript
+#: code:addons/tms_dashboard/static/src/xml/dashboard_view.xml:0
+msgid "Total Revenue"
+msgstr "Total de Receitas"
+
+#. module: tms_dashboard
+#. odoo-javascript
+#: code:addons/tms_dashboard/static/src/xml/dashboard_view.xml:0
+msgid "Total Stays"
+msgstr "Total de Estadias"
+
+#. module: tms_dashboard
+#. odoo-javascript
+#: code:addons/tms_dashboard/static/src/xml/dashboard_view.xml:0
+msgid "Type"
+msgstr "Tipo"
+
+#. module: tms_dashboard
+#. odoo-javascript
+#: code:addons/tms_dashboard/static/src/xml/dashboard_view.xml:0
+msgid "Typology"
+msgstr "Tipologia"
+
+#. module: tms_dashboard
+#: model:ir.model.fields,field_description:tms_dashboard.field_tms_date_dimension__weekday_indicator
+msgid "Weekday Indicator"
+msgstr "Indicador do Dia da Semana"
+
+#. module: tms_dashboard
+#. odoo-javascript
+#: code:addons/tms_dashboard/static/src/js/dashboard_view.js:0
+msgid "YTD"
+msgstr ""
+
+#. module: tms_dashboard
+#. odoo-javascript
+#: code:addons/tms_dashboard/static/src/xml/dashboard_view.xml:0
+msgid "days"
+msgstr "dias"
+
+#. module: tms_dashboard
+#: model:ir.model,name:tms_dashboard.model_tms_property_occupancy_rate
+msgid "tms.property.occupancy.rate"
+msgstr ""

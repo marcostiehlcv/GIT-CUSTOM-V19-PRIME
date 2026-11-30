@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <data>
+        <menuitem id="menu_tms_prime_hotel_root" name="Prime Hotel"
+            sequence="11" groups="group_tms_hotel" web_icon="tms_core,static/description/icon.png"  />
+        
+		<menuitem id="menu_tms_hotel_property" name="Properties" parent="menu_tms_prime_hotel_root" action="act_open_tms_property_hotel_view"
+            sequence="5" groups="group_tms_hotel" />
+
+		<menuitem id="menu_tms_prime_hotel_configuration" name="Configuration" parent="menu_tms_prime_hotel_root"
+            sequence="100" groups="group_tms_hotel" />
+
+		<menuitem id="menu_tms_rooms_config" name="Rooms Config" parent="menu_tms_prime_hotel_configuration"
+            sequence="5" groups="group_tms_hotel" />
+
+        <menuitem id="menu_tms_rooms_sub" name="Rooms" parent="menu_tms_rooms_config"
+            sequence="15" action="act_open_tms_room_view"
+            groups="group_tms_hotel" />
+
+        <menuitem id="menu_tms_product_pricelist" name="Pricelists" parent="menu_tms_prime_hotel_configuration" 
+			sequence="10" action="act_open_product_pricelist_tms_view" groups="group_tms_hotel"/>
+
+    </data>
+</odoo>

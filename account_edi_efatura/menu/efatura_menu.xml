@@ -1,0 +1,100 @@
+<odoo>
+	<data>
+			
+		<menuitem id="menu_efatura_main"
+			parent="account.menu_finance"
+			sequence="100"
+			name="eFatura" groups="account.group_account_invoice"
+			/>		
+
+		<menuitem id="menu_domains_types_sub"
+			parent="menu_efatura_main"
+			sequence="5"
+			name="Domains Types"
+			action="act_open_efatura_domain_type_view" groups="base.group_system"
+			/>		
+
+		<menuitem id="menu_domains_sub"
+			parent="menu_efatura_main"
+			sequence="10"
+			name="Domains"
+			action="act_open_efatura_domain_view" groups="base.group_system"
+			/>		
+
+		<menuitem id="menu_leds_sub"
+			parent="menu_efatura_main"
+			sequence="20"
+			name="LEDs"
+			action="act_open_efatura_led_view" groups="account.group_account_invoice"
+			/>		
+
+		<menuitem id="menu_move_out_invoice_receipt_type"
+			parent="account.menu_finance_receivables"
+			sequence="4"
+			name="Invoices-Receipts"
+			action="action_move_out_invoice_receipt_type" groups="account.group_account_invoice"
+			/>		
+
+		<menuitem id="menu_move_out_sales_slip_type"
+			parent="account.menu_finance_receivables"
+			sequence="5"
+			name="Sales Slips"
+			action="action_move_out_invoice_sales_slip_type" groups="account.group_account_invoice"
+			/>		
+
+		<menuitem id="menu_move_out_return_note_type"
+			parent="account.menu_finance_receivables"
+			sequence="6"
+			name="Return Notes"
+			action="action_move_out_return_note_type" groups="account.group_account_invoice"
+			/>		
+
+		<!-- <menuitem id="menu_transport_documents_type"
+			parent="account.menu_finance_receivables"
+			sequence="6"
+			name="Transport Documents"
+			action="action_cv_transport_document" groups="account.group_account_invoice"
+			/> -->
+
+
+		<menuitem
+			action="product.product_category_action_form" id="menu_product_category_config_efatura" name="Product Categories"
+			parent="menu_efatura_main" sequence="15"/>
+
+		<menuitem id="menu_update_partners_names_sub"
+			parent="menu_efatura_main"
+			sequence="25"
+			name="Update Partners Names"
+			action="wizard_view_efatura_update_partner_names_event_action" groups="account.group_account_invoice"
+			/>		
+
+		<menuitem id="menu_update_search_nif_sub"
+			parent="menu_efatura_main"
+			sequence="30"
+			name="Search NIF"
+			action="wizard_efatura_nif_search_action" groups="account.group_account_invoice"
+			/>		
+
+		<menuitem id="menu_udn_events_sub"
+			parent="menu_efatura_main"
+			sequence="35"
+			name="UDN Events"
+			action="act_open_account_efatura_udn_event_view" groups="base.group_system"
+			/>		
+
+		<menuitem id="menu_generate_udn_events_sub"
+			parent="menu_efatura_main"
+			sequence="40"
+			name="Generate UDN Events"
+			action="wizard_efatura_event_udn_action" groups="base.group_system"
+			/>		
+
+		<menuitem
+			id="menu_efatura_test_invoice_wizard"
+			name="Generate Test Invoices"
+			parent="menu_efatura_main"
+			action="action_efatura_test_invoice_wizard" groups="base.group_system"
+			sequence="100"/>
+
+	</data>
+</odoo>

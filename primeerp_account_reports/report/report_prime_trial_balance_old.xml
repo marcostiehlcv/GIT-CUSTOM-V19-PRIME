@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+	<data>
+
+		<template id="report_prime_account_trial_balance">
+			<t t-call="web.basic_layout">
+				<t t-foreach="docs" t-as="o">
+					<link href="https://fonts.googleapis.com/css?family=PT+Sans" rel="stylesheet"/>
+					<div class="header">
+						<style>
+							.header{
+							font-family: 'PT Sans', sans-serif !important;
+							height:50px !important;
+							font-size:14px;
+							}						
+							.container{
+							margin-bottom:-20px;
+							font-size:14px;
+							}
+							.text_header{
+							text-align: center;
+							line-height: normal;
+							}
+						</style>
+						<div class="container">
+                            <div class="row">
+                                <div class="col-md-3" style="background-color:#cccccc;">
+                                    <img t-if="o.create_uid.company_id.logo" t-att-src="'data:image/png;base64,%s' % to_text(o.create_uid.company_id.logo)" style="max-height: 70px;"/>
+                                </div>
+                                <div class="col-md-9" style="font-size:14px;text-align:right;background-color:#cc0000;">
+									<span t-field="o.create_uid.company_id.name"/>
+									<br />
+									<div t-if="o.create_uid.company_id.partner_id.street"><span t-field="o.create_uid.company_id.partner_id.street"/></div>
+									<div t-if="o.create_uid.company_id.partner_id.phone or o.create_uid.company_id.partner_id.email">
+										<t t-if="o.create_uid.company_id.partner_id.phone">
+											Tel: <span t-field="o.create_uid.company_id.partner_id.phone"/>
+										</t>
+										<t t-if="o.create_uid.company_id.partner_id.phone and o.create_uid.company_id.partner_id.email">
+											/
+										</t>
+										<t t-if="o.create_uid.company_id.partner_id.email">
+											Email: <span t-field="o.create_uid.company_id.partner_id.email"/>
+										</t>
+									</div>
+									<div t-if="o.create_uid.company_id.partner_id.website"><span t-field="o.create_uid.company_id.partner_id.website"/></div>
+									<div t-if="o.create_uid.company_id.partner_id.street2 or o.create_uid.company_id.partner_id.city or o.create_uid.company_id.partner_id.country_id">
+										<span t-if="o.create_uid.company_id.partner_id.street2"> <span t-field="o.create_uid.company_id.partner_id.street2"/></span>
+										<span t-if="o.create_uid.company_id.partner_id.city and o.create_uid.company_id.partner_id.street2"> - </span>
+										<span t-if="o.create_uid.company_id.partner_id.city"><span t-field="o.create_uid.company_id.partner_id.city"/></span>
+										<span t-if="o.create_uid.company_id.partner_id.country_id"> - </span>
+										<span t-if="o.create_uid.company_id.partner_id.country_id"><span t-field="o.create_uid.company_id.partner_id.country_id.name"/></span>
+									</div>
+									<div t-if="o.create_uid.company_id.partner_id.nif or o.create_uid.company_id.partner_id.vat">Tax ID <span t-if="o.create_uid.company_id.partner_id.country_id.code == 'CV'" t-field="o.create_uid.company_id.partner_id.nif"/><span t-if="o.create_uid.company_id.partner_id.country_id.code != 'CV'" t-field="o.create_uid.company_id.partner_id.vat"/></div>
+								</div>
+							</div>
+						</div>
+					</div>
+				
+					<div class="page">
+						<style>
+							.page{
+							font-size:14px;
+							font-family: 'PT Sans', sans-serif !important;
+							}
+							.report_title{
+								font-family: 'PT Sans', sans-serif !important;
+								font-size:18px !important;
+								margin-top: 50px;
+								text-align:center;
+								font-weight: 900;
+							}
+						</style>
+						<div style="color:#333333;">
+
+							<h2>Trial Balance</h2>
+
+							<div class="row mt32">
+								<div class="col-4">
+									<p>
+										<t t-if="o.start_date"><strong>Date from :</strong> <span t-field="o.start_date"/><br/></t>
+										<t t-if="o.end_date"><strong>Date to :</strong> <span t-field="o.end_date"/></t>
+									</p>
+								</div>
+							</div>
+						
+							<table class="table table-sm table-reports">
+								<thead>
+									<tr>
+										<th>Code</th>
+										<th>Account</th>
+										<th class="text-right">Debit</th>
+										<th class="text-right">Credit</th>
+										<th t-if="o.balance_type == 'balance'" class="text-right">Balance</th>
+										<th t-if="o.balance_type == 'debit_credit'" class="text-right">Debit Balance</th>
+										<th t-if="o.balance_type == 'debit_credit'" class="text-right">Credit Balance</th>
+									</tr>
+								</thead>
+								<tbody>
+									<t t-raw="o.get_trial_balance_accounts(o.start_date,o.end_date,o.balance_type)"/>
+								</tbody>
+							</table>
+
+						</div>
+					</div>
+					
+					<div class="footer">
+						<div style="float:left;width:75%;margin-bottom:0px;font-size:9px;">
+							Computer-processed via PRIMEERP by<br/>
+							<span t-if="o.create_uid.email"><span t-field="o.create_uid.email"/> in </span><span t-esc="time.strftime('%Y-%m-%d')"/> <span t-esc="o.get_current_time()"/>
+						</div>
+						<div style="float:left;width:25%;position:relative;">
+							<ul style="list-style:none;padding-left:0;margin-left:-5px;text-align:right;font-size:10px;position:absolute;bottom: -40px;right: 0;">
+								<li style="display: inline-block;padding-right: 5px;padding-left: 5px;"><span class="page"/></li>
+								<li style="display: inline-block;padding-right: 5px;padding-left: 5px;">/</li>
+								<li style="display: inline-block;padding-right: 5px;padding-left: 5px;"><span class="topage"/></li>
+							</ul>
+						</div>
+                        <div style="clear:both;"></div>
+					</div>
+					
+				</t>
+			</t>
+		</template>
+
+	</data>
+</odoo>

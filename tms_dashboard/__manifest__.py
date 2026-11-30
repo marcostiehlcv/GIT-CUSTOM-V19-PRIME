@@ -1,0 +1,36 @@
+# -*- coding: utf-8 -*-
+{
+    'name': 'TMS Dashboards',
+    'version': '19.0.0.1',
+    'category': 'Tourism',
+    'author': 'Prime Consulting, SA',
+    'website': 'http://www.prime.cv',
+    'depends': ['base','crm','tms_reservation'],
+    'data': [
+        'security/ir.model.access.csv',
+        'views/date_dimension_view.xml',
+        'views/dashboard_view.xml',
+    ],
+    'assets': {
+        'web.assets_backend': [
+            'tms_dashboard/static/src/css/dashboard.css',
+            'tms_dashboard/static/src/css/style.scss',
+            'tms_dashboard/static/src/css/material-gauge.css',
+            'tms_dashboard/static/src/js/dashboard_view.js',
+            'tms_dashboard/static/src/xml/dashboard_view.xml',
+            'https://cdnjs.cloudflare.com/ajax/libs/Chart.js/2.9.4/Chart.js',
+            #'tms_dashboard/static/src/js/custom.js',
+            #'tms_dashboard/static/src/js/lib/highcharts.js',
+            #'tms_dashboard/static/src/js/lib/funnel.js',
+            #'tms_dashboard/static/src/js/lib/d3.min.js',
+            #'tms_dashboard/static/src/js/lib/material-gauge.js',
+            #'https://cdnjs.cloudflare.com/ajax/libs/Chart.js/2.8.0/Chart.bundle.js',
+            #'tms_dashboard/static/src/js/lib/columnHeatmap.min.js',
+            #'tms_dashboard/static/src/js/lib/columnHeatmap.js',
+        ],
+    },
+    'license': 'LGPL-3',
+    'installable': True,
+    'application': False,
+    'auto_install': False,
+}

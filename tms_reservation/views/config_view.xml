@@ -1,0 +1,306 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <data>
+
+        <record id="view_tms_reason_travel_tree" model="ir.ui.view">
+            <field name="name">tms.reason.travel.tree</field>
+            <field name="model">tms.reason.travel</field>
+            <field name="priority" eval="8" />
+            <field name="arch" type="xml">
+                <list string="Reasons for travel">
+                    <field name="name" />
+                </list>
+            </field>
+        </record>
+		
+        <record id="view_tms_reason_travel_form" model="ir.ui.view">
+            <field name="name">tms.reason.travel.form</field>
+            <field name="model">tms.reason.travel</field>
+            <field name="priority" eval="8" />
+            <field name="arch" type="xml">
+                <form string="Reasons for travel">
+                    <sheet>
+						<group>
+							<field name="name" />
+						</group>
+                    </sheet>
+                </form>
+            </field>
+        </record>
+		
+        <record id="view_tms_reason_travel_search" model="ir.ui.view">
+            <field name="name">tms.reason.travel.search</field>
+            <field name="model">tms.reason.travel</field>
+            <field name="priority" eval="8" />
+            <field name="arch" type="xml">
+                <search string="Reasons for travel">
+					<field name="name" />
+                </search>
+            </field>
+        </record>
+
+        <record model="ir.actions.act_window" id="act_open_tms_reason_travel_view">
+            <field name="name">Reasons for travel</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">tms.reason.travel</field>
+            <field name="view_mode">list,form</field>
+            <field name="search_view_id" ref="view_tms_reason_travel_search" />
+            <field name="domain">[]</field>
+            <field name="context">{}</field>
+			<field name="help" type="html">
+              <p class="oe_view_nocontent_create">
+                Click to add new reason.
+              </p>
+			</field>
+        </record>
+        <record model="ir.actions.act_window.view" id="act_open_tms_reason_travel_view_form">
+            <field name="act_window_id" ref="act_open_tms_reason_travel_view" />
+            <field name="sequence" eval="20" />
+            <field name="view_mode">form</field>
+            <field name="view_id" ref="view_tms_reason_travel_form" />
+        </record>
+        <record model="ir.actions.act_window.view" id="act_open_tms_reason_travel_view_tree">
+            <field name="act_window_id" ref="act_open_tms_reason_travel_view" />
+            <field name="sequence" eval="10" />
+            <field name="view_mode">list</field>
+            <field name="view_id" ref="view_tms_reason_travel_tree" />
+        </record>
+
+		<!-- BOOKING NO SHOW REASONS -->
+
+        <record id="view_tms_noshow_reason_tree" model="ir.ui.view">
+            <field name="name">tms.noshow.reason.tree</field>
+            <field name="model">tms.noshow.reason</field>
+            <field name="priority" eval="8" />
+            <field name="arch" type="xml">
+                <list string="Reasons">
+                    <field name="name" />
+                    <field name="code"/>
+                </list>
+            </field>
+        </record>
+		
+        <record id="view_tms_noshow_reason_form" model="ir.ui.view">
+            <field name="name">tms.noshow.reason.form</field>
+            <field name="model">tms.noshow.reason</field>
+            <field name="priority" eval="8" />
+            <field name="arch" type="xml">
+                <form string="Reasons">
+                    <sheet>
+						<group col="4">
+							<field name="name" />
+							<field name="code"/>
+						</group>
+                    </sheet>
+                </form>
+            </field>
+        </record>
+
+        <record model="ir.actions.act_window" id="act_open_tms_noshow_reason_view">
+            <field name="name">Reasons</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">tms.noshow.reason</field>
+            <field name="view_mode">list,form</field>
+            <field name="domain">[]</field>
+			<field name="context">{}</field>
+			<field name="help" type="html">
+              <p class="oe_view_nocontent_create">
+                Click to add new no show reason.
+              </p>
+			</field>
+        </record>
+        <record model="ir.actions.act_window.view" id="act_open_tms_noshow_reason_view_form">
+            <field name="act_window_id" ref="act_open_tms_noshow_reason_view" />
+            <field name="sequence" eval="20" />
+            <field name="view_mode">form</field>
+            <field name="view_id" ref="view_tms_noshow_reason_form" />
+        </record>
+        <record model="ir.actions.act_window.view" id="act_open_tms_noshow_reason_view_tree">
+            <field name="act_window_id" ref="act_open_tms_noshow_reason_view" />
+            <field name="sequence" eval="10" />
+            <field name="view_mode">list</field>
+            <field name="view_id" ref="view_tms_noshow_reason_tree" />
+        </record>
+
+		<!-- BOOKING CANCELLATION REASONS -->
+        <record id="view_tms_booking_cancellation_reason_tree" model="ir.ui.view">
+            <field name="name">tms.booking.cancellation.reason.tree</field>
+            <field name="model">tms.booking.cancellation.reason</field>
+            <field name="priority" eval="8" />
+            <field name="arch" type="xml">
+                <list string="Reasons">
+                    <field name="name" />
+                </list>
+            </field>
+        </record>
+		
+        <record id="view_tms_booking_cancellation_reason_form" model="ir.ui.view">
+            <field name="name">tms.booking.cancellation.reason.form</field>
+            <field name="model">tms.booking.cancellation.reason</field>
+            <field name="priority" eval="8" />
+            <field name="arch" type="xml">
+                <form string="Reason">
+                    <sheet>
+						<group col="4" name="general_detail">
+							<field name="name" />
+						</group>
+                    </sheet>
+                </form>
+            </field>
+        </record>
+		
+        <record id="view_tms_booking_cancellation_reason_search" model="ir.ui.view">
+            <field name="name">tms.booking.cancellation.reason.search</field>
+            <field name="model">tms.booking.cancellation.reason</field>
+            <field name="priority" eval="8" />
+            <field name="arch" type="xml">
+                <search string="Reasons">
+					<field name="name" />
+                </search>
+            </field>
+        </record>
+
+        <record model="ir.actions.act_window" id="act_open_tms_booking_cancellation_reason_view">
+            <field name="name">Reasons</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">tms.booking.cancellation.reason</field>
+            <field name="view_mode">list,form</field>
+            <field name="search_view_id" ref="view_tms_booking_cancellation_reason_search" />
+            <field name="domain">[]</field>
+            <field name="context">{}</field>
+			<field name="help" type="html">
+              <p class="oe_view_nocontent_create">
+                Click to add new reason.
+              </p>
+			</field>
+        </record>
+        <record model="ir.actions.act_window.view" id="act_open_tms_booking_cancellation_reason_view_form">
+            <field name="act_window_id" ref="act_open_tms_booking_cancellation_reason_view" />
+            <field name="sequence" eval="20" />
+            <field name="view_mode">form</field>
+            <field name="view_id" ref="view_tms_booking_cancellation_reason_form" />
+        </record>
+        <record model="ir.actions.act_window.view" id="act_open_tms_booking_cancellation_reason_view_tree">
+            <field name="act_window_id" ref="act_open_tms_booking_cancellation_reason_view" />
+            <field name="sequence" eval="10" />
+            <field name="view_mode">list</field>
+            <field name="view_id" ref="view_tms_booking_cancellation_reason_tree" />
+        </record>
+
+		<!-- BOOKING CHANNELS TYPES-->
+
+        <record id="view_tms_booking_channel_type_tree" model="ir.ui.view">
+            <field name="name">tms.booking.channel.type.tree</field>
+            <field name="model">tms.booking.channel.type</field>
+            <field name="priority" eval="8" />
+            <field name="arch" type="xml">
+                <list string="Channels Types">
+                    <field name="name" />
+                    <field name="code"/>
+                </list>
+            </field>
+        </record>
+		
+        <record id="view_tms_booking_channel_type_form" model="ir.ui.view">
+            <field name="name">tms.booking.channel.type.form</field>
+            <field name="model">tms.booking.channel.type</field>
+            <field name="priority" eval="8" />
+            <field name="arch" type="xml">
+                <form string="Channels Types">
+                    <sheet>
+						<group col="4">
+							<field name="name" />
+							<field name="code"/>
+						</group>
+                    </sheet>
+                </form>
+            </field>
+        </record>
+
+        <record model="ir.actions.act_window" id="act_open_tms_booking_channel_type_view">
+            <field name="name">Booking Channels Types</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">tms.booking.channel.type</field>
+            <field name="view_mode">list,form</field>
+            <field name="domain">[]</field>
+			<field name="context">{}</field>
+			<field name="help" type="html">
+              <p class="oe_view_nocontent_create">
+                Click to add new channel type.
+              </p>
+			</field>
+        </record>
+        <record model="ir.actions.act_window.view" id="act_open_tms_booking_channel_type_view_form">
+            <field name="act_window_id" ref="act_open_tms_booking_channel_type_view" />
+            <field name="sequence" eval="20" />
+            <field name="view_mode">form</field>
+            <field name="view_id" ref="view_tms_booking_channel_type_form" />
+        </record>
+        <record model="ir.actions.act_window.view" id="act_open_tms_booking_channel_type_view_tree">
+            <field name="act_window_id" ref="act_open_tms_booking_channel_type_view" />
+            <field name="sequence" eval="10" />
+            <field name="view_mode">list</field>
+            <field name="view_id" ref="view_tms_booking_channel_type_tree" />
+        </record>
+
+		<!-- BOOKING CHANNELS -->
+
+        <record id="view_tms_booking_channel_tree" model="ir.ui.view">
+            <field name="name">tms.booking.channel.tree</field>
+            <field name="model">tms.booking.channel</field>
+            <field name="priority" eval="8" />
+            <field name="arch" type="xml">
+                <list string="Channels">
+                    <field name="name" />
+                    <field name="code"/>
+                    <field name="type_id"/>
+                    <field name="company_id"/>
+                </list>
+            </field>
+        </record>
+		
+        <record id="view_tms_booking_channel_form" model="ir.ui.view">
+            <field name="name">tms.booking.channel.form</field>
+            <field name="model">tms.booking.channel</field>
+            <field name="priority" eval="8" />
+            <field name="arch" type="xml">
+                <form string="Channels">
+                    <sheet>
+						<group col="4">
+							<field name="name" />
+							<field name="type_id"/>
+							<field name="code"/>
+						</group>
+                    </sheet>
+                </form>
+            </field>
+        </record>
+
+        <record model="ir.actions.act_window" id="act_open_tms_booking_channel_view">
+            <field name="name">Booking Channels</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">tms.booking.channel</field>
+            <field name="view_mode">list,form</field>
+            <field name="domain">[]</field>
+			<field name="context">{}</field>
+			<field name="help" type="html">
+              <p class="oe_view_nocontent_create">
+                Click to add new channel.
+              </p>
+			</field>
+        </record>
+        <record model="ir.actions.act_window.view" id="act_open_tms_booking_channel_view_form">
+            <field name="act_window_id" ref="act_open_tms_booking_channel_view" />
+            <field name="sequence" eval="20" />
+            <field name="view_mode">form</field>
+            <field name="view_id" ref="view_tms_booking_channel_form" />
+        </record>
+        <record model="ir.actions.act_window.view" id="act_open_tms_booking_channel_view_tree">
+            <field name="act_window_id" ref="act_open_tms_booking_channel_view" />
+            <field name="sequence" eval="10" />
+            <field name="view_mode">list</field>
+            <field name="view_id" ref="view_tms_booking_channel_tree" />
+        </record>
+
+    </data>
+</odoo>

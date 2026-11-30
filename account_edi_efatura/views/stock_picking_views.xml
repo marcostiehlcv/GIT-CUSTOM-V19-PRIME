@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <!-- ===================== INHERIT FORM VIEW ===================== -->
+    <record id="view_stock_picking_form_inherit_transport" model="ir.ui.view">
+        <field name="name">stock.picking.form.inherit.transport</field>
+        <field name="model">stock.picking</field>
+        <field name="inherit_id" ref="stock.view_picking_form"/>
+        <field name="arch" type="xml">
+            <!-- Add button in the button box -->
+            <xpath expr="//div[@name='button_box']" position="inside">
+                <button name="action_view_transport_documents"
+                        type="object"
+                        class="oe_stat_button"
+                        icon="fa-truck"
+                        invisible="transport_document_count == 0">
+                    <field name="transport_document_count" widget="statinfo" string="Transport Docs"/>
+                </button>
+            </xpath>
+
+            <!-- Add transport document fields in a new page or group -->
+            <xpath expr="//notebook" position="inside">
+                <page string="Transport Documents" name="transport_documents">
+                    <group>
+                        <group>
+                            <field name="transport_document_count" readonly="1"/>
+                        </group>
+                    </group>
+                    <field name="transport_document_ids" readonly="1">
+                        <list>
+                            <field name="name"/>
+                            <field name="code_uid"/>
+                            <field name="issue_date"/>
+                            <field name="partner_id"/>
+                            <field name="state" widget="badge"
+                                   decoration-success="state == 'accepted'"
+                                   decoration-warning="state == 'draft'"
+                                   decoration-danger="state == 'rejected'"/>
+                        </list>
+                    </field>
+                </page>
+            </xpath>
+        </field>
+    </record>
+
+    <!-- ===================== INHERIT TREE VIEW ===================== -->
+    <record id="view_stock_picking_tree_inherit_transport" model="ir.ui.view">
+        <field name="name">stock.picking.tree.inherit.transport</field>
+        <field name="model">stock.picking</field>
+        <field name="inherit_id" ref="stock.vpicktree"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='state']" position="after">
+                <field name="transport_document_count" string="DT" optional="hide"/>
+            </xpath>
+        </field>
+    </record>
+
+    <!-- ===================== INHERIT SEARCH VIEW ===================== -->
+    <record id="view_stock_picking_search_inherit_transport" model="ir.ui.view">
+        <field name="name">stock.picking.search.inherit.transport</field>
+        <field name="model">stock.picking</field>
+        <field name="inherit_id" ref="stock.view_picking_internal_search"/>
+        <field name="arch" type="xml">
+            <xpath expr="//filter[@name='activities_exception']" position="after">
+                <separator/>
+                <filter name="filter_with_transport_docs" string="With Transport Docs"
+                        domain="[('transport_document_count', '>', 0)]"/>
+                <filter name="filter_without_transport_docs" string="Without Transport Docs"
+                        domain="[('transport_document_count', '=', 0)]"/>
+            </xpath>
+        </field>
+    </record>
+
+</odoo>

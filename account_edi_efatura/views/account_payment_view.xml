@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+	<data>
+
+		<record model="ir.ui.view" id="account_payment_efatura_extended_tree">
+			<field name="name">account.payment.efatura.tree</field>
+			<field name="model">account.payment</field>
+			<field name="inherit_id" ref="account.view_account_payment_tree"/>
+			<field name="arch" type="xml">
+				<field name="state" position="after">
+					<field name="dfe_payment_issue_status" widget="badge" decoration-danger="dfe_payment_issue_status == 'not_issued'" decoration-success="dfe_payment_issue_status == 'issued'" />
+                </field>
+            </field>
+        </record>
+
+		<!-- Views for Payments Search View -->
+        <record id="view_account_payment_filter_efatura" model="ir.ui.view">
+            <field name="name">account.payment.efatura.search</field>
+            <field name="model">account.payment</field>
+            <field name="inherit_id" ref="account.view_account_payment_search"/>
+            <field name="arch" type="xml">
+				<xpath expr="//filter[@name='inbound_filter']" position="before">
+				  <field name="date"/>
+				  <filter name="today_filter" string="Today" domain="[('date', '=', context_today().strftime('%Y-%m-%d'))]" />
+				  <filter name="yesterday_filter" string="Yesterday" domain="[('date', '=', (context_today()-relativedelta(days=1)).strftime('%Y-%m-%d'))]" />
+				  <separator/>
+				  <filter name="this_month_filter" string="This Month"
+						  domain="[('date', '&lt;', (context_today()+relativedelta(months=1)).strftime('%%Y-%%m-01')),('date', '&gt;=', time.strftime('%%Y-%%m-01'))]"/>
+				  <filter name="prev_month_filter" string="Previous Month"
+						  domain="[('date', '&gt;=', (context_today()-relativedelta(months=1)).strftime('%%Y-%%m-01')),('date', '&lt;', time.strftime('%%Y-%%m-01'))]"/>
+					<filter string="This Year" name="thisyear" domain="[('date','&gt;=',time.strftime('%%Y-01-01'))]"/>
+				  <separator/>
+				</xpath>
+				<xpath expr="//search" position="inside">
+					<filter string="DFE Issued" name="dfe_payment_issued" domain="[('dfe_payment_issue_status','=','issued')]"/>
+					<filter string="DFE Not Issued" name="dfe_payment_not_issued" domain="[('dfe_payment_issue_status','=','not_issued')]"/>
+				</xpath>
+            </field>
+        </record>
+
+		<!-- Views for Account Payment Term Form View -->
+
+		<record model="ir.ui.view" id="account_payment_efatura_form">
+			<field name="name">account.payment.efatura.form</field>
+			<field name="model">account.payment</field>
+			<field name="inherit_id" ref="account.view_account_payment_form"/>
+			<field name="arch" type="xml">
+                <xpath expr="//button[@name='action_cancel']" position="after">
+                    <button name="action_create_event"
+                            string="Create Event"
+                            type="object"
+                            groups="account.group_account_invoice"
+							invisible = "payment_sent == False"							
+							/>
+                    <button name="action_create_efatura"
+                            string="Generate Efatura Data"
+                            type="object"
+                            groups="account.group_account_invoice"
+							invisible = "code_uid != False or partner_type == 'supplier' or journal_led_id == False"							
+							/>
+                    <button name="create_dfe_send_online"
+                            string="Send DFE Online"
+                            type="object"
+                            groups="account.group_account_invoice"
+							 invisible = "show_online_payment_button == False"							
+							/>
+                    <button name="action_send_dfe"
+                            string="Send DFE"
+                            type="object"
+                            groups="account.group_account_invoice"
+							 invisible = "payment_sent ==True or partner_type == 'supplier' or journal_led_id == False or show_online_payment_button == True"							
+							/>
+                </xpath>
+				<xpath expr="//button[@name='mark_as_sent']" position="replace">
+					<button name="mark_as_sent" string="Mark as Sent" type="object" class="btn btn-secondary"
+							invisible = "show_online_payment_button == True or payment_sent == True or partner_type == 'supplier' or journal_led_id ==False"
+							groups="account.group_account_manager"/>
+				</xpath>
+				<field name="country_code" position="after">
+					<field name="dfe_receipt_type_code" invisible="1" />
+					<field name="payment_sent" invisible="1"/>
+					<field name="journal_led_id" invisible="1"/>
+					<field name="show_online_payment_button" invisible="1"/>
+					<field name="show_cancel_payment_button" invisible="1" />
+				</field> 
+				<field name="journal_id" position="after">
+					<field name="dfe_receipt_type_id" />
+				</field> 
+                <xpath expr="//sheet" position="inside">
+					<notebook>
+						<page id="efatura_documents"
+							  string="Efatura Documents"
+							  groups="account.group_account_invoice"
+							  >
+							<group>
+								<group>
+									<field name="code_uid" readonly="1" />
+									<field name="dfe_serie" readonly="1"/>
+									<field name="repository_pe"/>
+									<field name="dfe_contingency_id" required = "dfe_contingency_id_mandatory == True"/>
+									<field name="is_old_document"/>
+									<field name="dfe_rent_purpose_id" invisible = "dfe_receipt_type_code != '4'"/>
+									<field name="dfe_rent_type_id" invisible = "dfe_receipt_type_code != '4'"/>
+									<field name="dfe_contingency_id_mandatory" invisible="1"/>
+								</group>
+								<group>
+									<field name="dfe_invoice_date" readonly="1"/>
+									<field name="dfe_number" readonly="1"/>
+									<field name="dfe_transmission_mode_id"/>
+									<field name="dfe_contingency_description" required = "dfe_contingency_desc_mandatory == True"/>
+									<field name="dfe_rent_asset_id" invisible = "dfe_receipt_type_code != '4'"/>
+									<field name="dfe_rent_type_contract_id" invisible = "dfe_receipt_type_code != '4'"/>
+									<field name="dfe_reference_period" invisible = "dfe_receipt_type_code != '4'"/>
+									<field name="dfe_contingency_desc_mandatory" invisible="1"/>
+								</group>
+							</group>
+							<group>
+								<separator string="Efatura Requests" colspan="4"/>
+								<field name="efatura_payment_requests_ids" options="{'no_open': '1'}" nolabel="1" colspan="4">
+									<list create="false" delete="false" edit="false" decoration-danger="state == 'failure'" decoration-success="state == 'success'">
+										<field name="state"/>
+										<field name="create_date" />
+										<field name="message_description"/>
+									</list>
+									<form create="false" delete="false" edit="false">
+										<sheet>
+											<group>
+												<group>
+													<field name="state"/>
+												</group>
+												<group>
+													<field name="create_date" />
+												</group>
+											</group>
+											<group>
+												<field name="message_description"/>
+											</group>
+											<group>
+												<group>
+													<field name="message_source" />
+													<field name="message_type"/>
+													<field name="message_datetime"/>
+												</group>
+												<group>
+													<field name="message_code"/>
+													<field name="message_description"/>
+												</group>
+											</group>
+										</sheet>
+									</form>
+								</field>
+							</group>
+							<group>
+								<separator string="Efatura Document" colspan="4"/>
+								<field name="efatura_document_ids" nolabel="1" colspan="4">
+									<list create="false" delete="false" edit="false" decoration-danger="error">
+										<field name="name"/>
+										<field name="state"/>
+										<field name="error" invisible="1"/>
+										<button name="action_export_xml"
+												type="object"
+												class="oe_link oe_inline"
+												string="Download"
+												groups="account.group_account_invoice"
+												invisible = "error == False"/>
+									</list>
+								</field>
+							</group>							
+						</page>
+					</notebook>
+				</xpath>
+				
+			</field>
+		</record>
+
+		<!-- Add Pivot View To Payment Action -->
+		<record id="account.action_account_payments" model="ir.actions.act_window">
+		  <field name="view_mode">list,kanban,form,graph,pivot</field>
+		</record>
+
+		<!-- Add Pivot View To Payable Payment (Vendor Payments) Action -->
+		<record id="account.action_account_payments_payable" model="ir.actions.act_window">
+		  <field name="view_mode">list,kanban,form,graph,pivot</field>
+		</record>
+
+		<!-- Pivot View -->
+		<record id="view_account_payment_efatura_pivot" model="ir.ui.view">
+		  <field name="name">account.payment.pivot</field>
+		  <field name="model">account.payment</field>
+		  <field name="arch" type="xml">
+			  <pivot>
+				  <field name="date" interval="month" type="col"/>
+				  <field name="partner_id" type="row"/>
+				  <field name="amount" type="measure"/>
+			  </pivot>
+		  </field>
+		</record>
+
+		<!-- Customized Graph View -->
+		<record id="view_account_payment_efatura_graph_inherit" model="ir.ui.view">
+		  <field name="name">account.payment.graph</field>
+		  <field name="model">account.payment</field>
+		  <field name="inherit_id" ref="account.view_account_payment_graph"/>
+		  <field name="arch" type="xml">
+			  <xpath expr="//field[@name='journal_id']" position="replace">
+				  <field name="partner_id"/>
+			  </xpath>
+			  <xpath expr="//field[@name='payment_type']" position="replace">
+				  <field name="date"/>
+			  </xpath>
+		  </field>
+		</record>
+		 		
+	</data>
+</odoo>

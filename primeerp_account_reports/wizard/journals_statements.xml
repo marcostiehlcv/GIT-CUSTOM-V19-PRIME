@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+	<data>
+
+		<record id="journal_statement_report_form" model="ir.ui.view">
+			<field name="name">journal.statement.report.form</field>
+			<field name="model">journal.statement.report</field>
+			<field name="arch" type="xml">
+				<form string="Journal Statement Report">
+					<group col="4">
+						<field name="date_from" required="1"/>
+						<field name="date_to" required="1"/>
+						<field name="file_type"/>
+					</group>
+					<group col="4">
+						<field name="journal_ids" colspan="4" widget="many2many_tags"/>
+					</group>
+					<group colspan="4">
+						<field name="file" filename="name" readonly="1" invisible="name == False"/>
+						<field name="name" invisible="1"/>
+						<field name="company_id" invisible="1"/>
+					</group>
+					<footer>
+						<button name="action_print_report" string="Print Report" type="object" class="oe_highlight"/>
+					</footer>
+				</form>
+			</field>
+		</record>
+
+		<record id="action_journal_statement_report_wizard" model="ir.actions.act_window">
+			<field name="name">Journal Statement Report</field>
+			<field name="res_model">journal.statement.report</field>
+			<field name="view_mode">form</field>
+			<field name="target">new</field>
+		</record>
+
+        <!--<report
+            id="account_statement_report_xlsx"
+            model="account.statement.report"
+            string="Accounts Statement Report"
+            report_type="xlsx"
+            name="primeerp_account_reports.ac_statement_report_xlsx.xlsx"
+            file="primeerp_account_reports.ac_statement_report_xlsx.xlsx"
+            menu="False"
+            attachment_use="False"/>-->
+
+	</data>
+</odoo>

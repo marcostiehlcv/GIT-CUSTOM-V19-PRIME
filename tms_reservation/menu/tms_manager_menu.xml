@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <data>
+
+        <menuitem id="menu_tms_prime_hotel_management_products" name="Products"
+                  parent="tms_core.menu_tms_prime_hotel_management_root"
+                  sequence="15" action="sale.product_template_action"
+                  groups="tms_core.group_tms_manager"/>
+
+        <menuitem id="menu_tms_booking_condition_sub" name="Booking Conditions"
+                  parent="tms_core.menu_tms_prime_hotel_management_configuration"
+                  sequence="35" action="act_open_tms_booking_condition_view"
+                  groups="tms_core.group_tms_manager"/>
+
+        <menuitem id="menu_tms_reasons_travel_sub" name="Reasons for travel"
+                  parent="tms_core.menu_tms_prime_hotel_management_configuration"
+                  sequence="40" action="act_open_tms_reason_travel_view"
+                  groups="tms_core.group_tms_manager"/>
+
+        <menuitem id="menu_tms_reasons_noshow_sub" name="Reasons for No Show"
+                  parent="tms_core.menu_tms_prime_hotel_management_configuration"
+                  sequence="45" action="act_open_tms_noshow_reason_view"
+                  groups="tms_core.group_tms_manager"/>
+
+        <menuitem id="menu_tms_booking_cancellation_reason_sub" name="Cancellation Reasons"
+                  parent="tms_core.menu_tms_prime_hotel_management_configuration"
+                  sequence="55" action="act_open_tms_booking_cancellation_reason_view"
+                  groups="tms_core.group_tms_manager"/>
+
+        <menuitem id="menu_tms_booking_channel_type_sub_manager" name="Booking Channels Types"
+                  parent="tms_core.menu_tms_prime_hotel_management_configuration"
+                  sequence="56" action="act_open_tms_booking_channel_type_view"
+                  groups="tms_core.group_tms_manager"/>
+
+        <menuitem id="menu_tms_booking_channel_sub_manager" name="Booking Channels"
+                  parent="tms_core.menu_tms_prime_hotel_management_configuration"
+                  sequence="57" action="act_open_tms_booking_channel_view"
+                  groups="tms_core.group_tms_manager"/>
+
+        <menuitem id="menu_tms_create_room_from_product_sub" name="Create Rooms from Products"
+                  parent="tms_core.menu_tms_prime_hotel_management_configuration"
+                  sequence="60" action="view_tms_create_room_from_product_wizard_action"
+                  groups="tms_core.group_tms_manager"/>
+
+        <menuitem id="menu_reservation_planning_config" name="Reservation Planning Config"
+                  parent="tms_core.menu_tms_prime_hotel_management_configuration"
+                  sequence="70" action="view_tms_reservation_planning_config_wizard_action"
+                  groups="tms_core.group_tms_manager"/>
+
+        <menuitem id="menu_pricelist_config" name="Pricelist Config"
+                  parent="tms_core.menu_tms_prime_hotel_management_configuration"
+                  sequence="80" action="view_tms_pricelist_config_wizard_action"
+                  groups="tms_core.group_tms_manager"/>
+
+        <menuitem id="menu_calculate_occupancy_rate" name="Calculate Occupancy Rate"
+                  parent="tms_core.menu_tms_prime_hotel_management_configuration"
+                  sequence="90" action="view_tms_calculate_occupancy_rate_wizard_action"
+                  groups="tms_core.group_tms_manager"/>
+
+        <menuitem id="menu_tms_search_rooms_availability_sub" name="Search Rooms Availability"
+                  parent="tms_core.menu_tms_prime_hotel_management_configuration"
+                  sequence="100" action="view_tms_booking_api_search_rooms_availability_wizard_action"
+                  groups="tms_core.group_tms_manager"/>
+
+    </data>
+</odoo>

@@ -1,0 +1,252 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+        <record id="view_tms_entity_type_tree" model="ir.ui.view">
+            <field name="name">tms.entity.type.tree</field>
+            <field name="model">tms.entity.type</field>
+            <field name="priority" eval="8" />
+            <field name="arch" type="xml">
+                <list string="Types of entity">
+                    <field name="name" />
+					<field name="code" />
+					<field name="parent_id"/>
+					<field name="sequence" />
+                </list>
+            </field>
+        </record>
+		
+        <record id="view_tms_entity_type_form" model="ir.ui.view">
+            <field name="name">tms.entity.type.form</field>
+            <field name="model">tms.entity.type</field>
+            <field name="priority" eval="8" />
+            <field name="arch" type="xml">
+                <form string="Type of entity">
+                    <sheet>
+						<group name="general_detail">
+							<group>
+								<field name="name" />
+								<field name="code" />
+							</group>
+							<group>
+								<field name="parent_id" />
+								<field name="sequence" />
+							</group>
+						</group>
+                    </sheet>
+                </form>
+            </field>
+        </record>
+		
+        <record id="view_tms_entity_type_search" model="ir.ui.view">
+            <field name="name">tms.entity.type.search</field>
+            <field name="model">tms.entity.type</field>
+            <field name="arch" type="xml">
+                <search string="Types of Entity">
+					<field name="name" />
+					<field name="code" />
+					<field name="parent_id" />
+                    <group>
+                        <filter name="parent_id" string="Parent" domain="" context="{'group_by':'parent_id'}" />
+                    </group>
+                </search>
+            </field>
+        </record>
+		
+        <record model="ir.actions.act_window" id="act_open_tms_entity_type_view">
+            <field name="name">Types of Entity</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">tms.entity.type</field>
+            <field name="view_mode">list,form</field>
+            <field name="search_view_id" ref="view_tms_entity_type_search" />
+            <field name="domain">[]</field>
+            <field name="context">{}</field>
+        </record>
+        <record model="ir.actions.act_window.view" id="act_open_tms_entity_type_view_form">
+            <field name="act_window_id" ref="act_open_tms_entity_type_view" />
+            <field name="sequence" eval="20" />
+            <field name="view_mode">form</field>
+            <field name="view_id" ref="view_tms_entity_type_form" />
+        </record>
+        <record model="ir.actions.act_window.view" id="act_open_tms_entity_type_view_tree">
+            <field name="act_window_id" ref="act_open_tms_entity_type_view" />
+            <field name="sequence" eval="10" />
+            <field name="view_mode">list</field>
+            <field name="view_id" ref="view_tms_entity_type_tree" />
+        </record>
+
+		<!-- EBUSINESS VIEWS -->
+        <record id="view_tms_ebusiness_tree" model="ir.ui.view">
+            <field name="name">tms.ebusiness.tree</field>
+            <field name="model">tms.ebusiness</field>
+            <field name="priority" eval="8" />
+            <field name="arch" type="xml">
+                <list string="Ebusiness">
+                    <field name="name" />
+					<field name="type_id"/>
+					<field name="island_id" />
+					<field name="county_id" />
+					<field name="state"/>
+                </list>
+            </field>
+        </record>
+		
+        <record id="view_tms_ebusiness_form" model="ir.ui.view">
+            <field name="name">tms.ebusiness.form</field>
+            <field name="model">tms.ebusiness</field>
+            <field name="priority" eval="8" />
+            <field name="arch" type="xml">
+                <form string="Ebusiness">
+					<field name="id" invisible="1" />
+					<field name="has_related_entity" invisible="1" />
+                    <header>
+                        <button name="action_create_company_property" string="Create Property" type="object" class="oe_highlight"
+                                invisible="has_related_entity == True or id == False"/>
+                    </header>
+                    <sheet>
+						<field name="photo" widget="image" class="oe_avatar"/>
+		                <div class="oe_title">
+		                    <label for="name" class="oe_edit_only"/>
+		                    <h2><field name="name" placeholder="Ebusiness Name..."/></h2>
+		                </div>
+                        <notebook>
+                            <page name="general_information" string="General Information">
+                                <group>
+									<field name="type_id" domain="[('parent_id','=',False)]" />
+								</group>
+
+								<separator string="Location" colspan="4"/>
+								<group>
+									<group>
+										<field name="country_id" domain="[('level','=',1)]" options="{'no_create': True, 'no_create_edit': True}"/>
+										<field name="county_id" domain="[('level','=',3),('parent_id','=',island_id)]" options="{'no_create': True, 'no_create_edit': True}"/>
+										<field name="zone_id" domain="[('level','=',5),('parent_id','=',parish_id)]" options="{'no_create': True, 'no_create_edit': True}"/>
+									</group>
+									<group>
+										<field name="island_id" domain="[('level','=',2),('parent_id','=',country_id)]" options="{'no_create': True, 'no_create_edit': True}"/>
+										<field name="parish_id" domain="[('level','=',4),('parent_id','=',county_id)]" options="{'no_create': True, 'no_create_edit': True}"/>
+										<field name="place_id" domain="[('level','=',6),('parent_id','=',zone_id)]" options="{'no_create': True, 'no_create_edit': True}"/>
+									</group>
+								</group>
+                            </page>
+                            <page name="services" string="Services">
+                                <group>
+									<group>
+										<field name="has_site"/>
+										<field name="site" invisible="has_site != True"/>
+									</group>
+									<group>
+										<field name="date_online"/>
+										<field name="domain_registered" />
+										<field name="domain" invisible="domain_registered == False"/>
+									</group>
+                                </group>
+							</page>
+                            <page name="contracts" string="Contracts">
+                                    <field name="contract_line" colspan="4" nolabel="1">
+										<list string="Contracts">
+											<field name="name" />
+											<field name="start_date" />
+											<field name="end_date"/>
+											<field name="contract_date"/>
+											<field name="contract_number"/>
+											<field name="adherence"/>
+											<field name="percentage"/>
+										</list>
+										<form string="Contract">
+											<sheet>
+												<group>
+													<field name="name" />
+													<field name="start_date" />
+													<field name="contract_number"/>
+													<field name="percentage"/>
+												</group>
+												<group>
+													<field name="adherence"/>
+													<field name="end_date"/>
+													<field name="contract_date"/>
+												</group>
+											</sheet>
+										</form>
+									</field>
+                            </page>
+                            <page name="contact" string="Contacts">
+								<field name="contacts_line" colspan="4" nolabel="1">
+									<list string="Contacts">
+										<field name="name" />
+										<field name="email"/>
+										<field name="phone"/>
+										<field name="mobile"/>
+										<field name="send_email" widget="boolean_toggle"/>
+										<field name="default_contact" widget="boolean_toggle" />
+									</list>
+									<form string="Contacts">
+										<sheet>
+											<group>
+												<field name="name" />
+												<field name="phone"/>
+												<field name="address"/>
+												<field name="default_contact" widget="boolean_toggle" />
+											</group>
+											<group>
+												<field name="email"/>
+												<field name="mobile"/>
+												<field name="send_email" widget="boolean_toggle"/>
+											</group>
+										</sheet>
+									</form>
+								</field>
+                            </page>							
+							
+                        </notebook>
+                    </sheet>
+                    <!-- Chatter -->
+                    <chatter reload_on_attachment="True"/>
+                </form>
+            </field>
+        </record>
+		
+        <record id="view_tms_ebusiness_search" model="ir.ui.view">
+            <field name="name">tms.ebusiness.search</field>
+            <field name="model">tms.ebusiness</field>
+            <field name="arch" type="xml">
+                <search string="Ebusiness">
+                    <field name="name" />
+                    <field name="type_id" />
+                    <field name="country_id" />
+                    <field name="island_id" />
+                    <field name="county_id" />
+                    <field name="parish_id" />
+                    <field name="state" />
+                    <group>
+                        <filter name="type_id" string="Type" domain="" context="{'group_by':'type_id'}" />
+                        <filter name="country" string="Country" domain="" context="{'group_by':'country_id'}" />
+                        <filter name="island" string="Island" domain="" context="{'group_by':'island_id'}" />
+						<filter name="county_id" string="County" domain="" context="{'group_by':'county_id'}"/>
+						<filter name="parish_id" string="Parish" domain="" context="{'group_by':'parish_id'}"/>
+						<filter name="state" string="State" domain="" context="{'group_by':'state'}"/>
+                    </group>
+                </search>
+            </field>
+        </record>
+		
+        <record model="ir.actions.act_window" id="act_open_tms_ebusiness_view">
+            <field name="name">Ebusiness</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">tms.ebusiness</field>
+            <field name="view_mode">list,form</field>
+            <field name="search_view_id" ref="view_tms_ebusiness_search" />
+            <field name="domain">[]</field>
+            <field name="context">{}</field>
+        </record>
+        <record model="ir.actions.act_window.view" id="act_open_tms_ebusiness_view_form">
+            <field name="act_window_id" ref="act_open_tms_ebusiness_view" />
+            <field name="sequence" eval="20" />
+            <field name="view_mode">form</field>
+            <field name="view_id" ref="view_tms_ebusiness_form" />
+        </record>
+        <record model="ir.actions.act_window.view" id="act_open_tms_ebusiness_view_tree">
+            <field name="act_window_id" ref="act_open_tms_ebusiness_view" />
+            <field name="sequence" eval="10" />
+            <field name="view_mode">list</field>
+            <field name="view_id" ref="view_tms_ebusiness_tree" />
+        </record>
+</odoo>

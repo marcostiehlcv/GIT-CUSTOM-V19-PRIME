@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+	<data>
+
+		<record model="ir.ui.view" id="account_move_tms_booking_form">
+			<field name="name">account.move.tms.booking.form</field>
+			<field name="model">account.move</field>
+			<field name="inherit_id" ref="account.view_move_form"/>
+			<field name="arch" type="xml">
+				<field name="invoice_user_id" position="before">
+					<field name="booking_id"/>
+                </field>				
+			</field>
+		</record>
+
+		<!-- Views for Invoices Search View -->
+        <record id="view_account_move_filter_tms_booking" model="ir.ui.view">
+            <field name="name">account.move.tms.booking.search</field>
+            <field name="model">account.move</field>
+            <field name="inherit_id" ref="account.view_account_invoice_filter"/>
+            <field name="arch" type="xml">
+				<field name="invoice_user_id" position="after">
+					<field name="booking_id" />
+					<field name="move_type" />
+					<field name="folio_number" />
+					<field name="folio_ids" string="Folio" />
+					<field name="folio_invoice" string="Folio Invoices"/>
+                </field>
+            </field>
+        </record>
+		 		
+	</data>
+</odoo>

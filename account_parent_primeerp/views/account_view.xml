@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+	<data>
+
+		<record id="view_account_with_parent_form" model="ir.ui.view">
+			<field name="name">view.account.account.form</field>
+			<field name="model">account.account</field>
+			<field name="inherit_id" ref="account.view_account_form"/>
+			<field name="arch" type="xml">
+				<xpath expr="//sheet" position="before">
+					<header>
+						<button name="update_account_codes" type="object" string="Update Accounts Codes"/>
+						<!-- <button name="update_wrong_accounts" type="object" string="Fix Accounts"/> -->
+					</header>
+            	</xpath>
+				<field name="account_type" position="after">
+					<field name="parent_id" domain="[('account_type','=','view')]" />
+					<field name="debit" sum="Total Debit"/>
+					<field name="credit" sum="Total Credit"/>
+				</field>
+			</field>
+		</record>   		    
+		
+		<record id="account.action_account_form" model="ir.actions.act_window">
+			<field name="context">{'show_parent_account':True}</field>
+		</record>
+		
+		<record id="account.view_account_list" model="ir.ui.view">
+			<field name="name">view.account.account.tree</field>
+			<field name="model">account.account</field>
+			<field name="arch" type="xml">
+				<list string="Chart of accounts" decoration-info="account_type == 'view'">
+                    <field name="placeholder_code" column_invisible="1"/>
+                    <field name="code" string="Code" widget="char_with_placeholder_field" options="{'placeholder_field': 'placeholder_code'}"/>
+                    <field name="name"/>
+					<field name="parent_id" column_invisible="1" />
+                    <field name="account_type" widget="account_type_selection"/>
+                    <field name="group_id" optional="hide"/>
+                    <field name="internal_group" column_invisible="True"/>
+                    <field name="reconcile" widget="boolean_toggle" invisible="account_type in ('asset_cash', 'liability_credit_card', 'off_balance')"/>
+                    <field name="active" optional="hide" widget="boolean_toggle"/>
+                    <field name="non_trade" widget="boolean_toggle" invisible="account_type not in ('liability_payable', 'asset_receivable')" optional="hide"/>
+                    <field name="tax_ids" optional="hide" widget="many2many_tax_tags"/>
+                    <field name="tag_ids" domain="[('applicability', '=', 'accounts')]" optional="hide" widget="many2many_tags"/>
+                    <field name="currency_id" options="{'no_create': True}" groups="base.group_multi_currency"/>
+                    <field name="company_ids" widget="many2many_tags" readonly="True" groups="base.group_multi_company"/>
+					<field name="debit" sum="Total Debit"/>
+					<field name="credit" sum="Total Credit"/>
+					<field name="balance" sum="Total Balance"/>
+				</list>
+			</field>
+		</record>
+    
+	</data>
+</odoo>

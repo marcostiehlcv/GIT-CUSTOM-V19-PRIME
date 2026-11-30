@@ -1,0 +1,566 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+	<template id="report_prime_account_balance_sheet">
+		<t t-call="web.html_container">
+			<t t-call="web.external_layout">
+				<t t-foreach="docs" t-as="o">
+					<div class="page">
+						<style>
+
+.table-dm {
+width: 100%;
+margin-bottom: 0.75rem;
+color: #212529;
+}
+
+.table-dm th,
+.table-dm td {
+padding: 0.4rem;
+vertical-align: top;
+}
+
+.table-dm th,
+.table-dm td,
+.table-dm thead th,
+.table-dm tbody + tbody {
+border: 0;
+}
+.table-dm thead th {
+font-size:100%;
+font-weight:bold;
+}
+.table-dm tbody td {
+font-size:90%;
+}
+						</style>
+						<div t-att-lang="o.env.lang">
+							<t t-set="formatted_date" t-value="o.end_date.strftime('%d de %B de %Y')" />
+							<h2>Balance Sheet on <t t-esc="formatted_date" /></h2>
+							<p>(Valores expressos em escudos)</p>
+						</div>
+					
+						<table class="table-dm" style="border:1px solid #000000;">
+							<thead style="border:1px solid #000000;font-size:100%;">
+								<tr>
+									<th width="60%" style="border-right:1px solid #000000;">Rubric</th>
+									<th width="10%" style="border-right:1px solid #000000;">Notes</th>
+									<th width="15%" class="text-right" style="border-right:1px solid #000000;">Period N</th>
+									<th width="15%" class="text-right">Period N-1</th>
+								</tr>
+							</thead>
+							<tbody>
+								<tr>
+									<td class="text-center" style="border-right:1px solid #000000;font-weight:bold;">ATIVO</td>
+									<td style="border-right:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;"></td>
+									<td class="text-right"></td>
+								</tr>
+								<tr>
+									<td style="border-right:1px solid #000000;font-weight:bold;">Ativo não corrente</td>
+									<td style="border-right:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;"></td>
+									<td class="text-right"></td>
+								</tr>
+								<tr>
+									<td style="border-right:1px solid #000000;">Ativos fixos tangíveis</td>
+									<td style="border-right:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;"><t t-esc="o.get_data(o.start_date,o.end_date,'ativos_fixos_tangiveis','1')"/></td>
+									<td class="text-right"><t t-esc="o.get_data(o.start_date,o.end_date,'ativos_fixos_tangiveis','2')"/></td>
+								</tr>
+								<tr>
+									<td style="border-right:1px solid #000000;padding-left:30px;">Terrenos e recursos naturais</td>
+									<td style="border-right:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;"><t t-esc="o.get_data(o.start_date,o.end_date,'terrenos_recursos_naturais','1')"/></td>
+									<td class="text-right"><t t-esc="o.get_data(o.start_date,o.end_date,'terrenos_recursos_naturais','2')"/></td>
+								</tr>
+								<tr>
+									<td style="border-right:1px solid #000000;padding-left:30px;">Edifícios e outras construções</td>
+									<td style="border-right:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;"><t t-esc="o.get_data(o.start_date,o.end_date,'edificios_outras_construcoes','1')"/></td>
+									<td class="text-right"><t t-esc="o.get_data(o.start_date,o.end_date,'edificios_outras_construcoes','2')"/></td>
+								</tr>
+								<tr>
+									<td style="border-right:1px solid #000000;padding-left:30px;">Equipamento básico</td>
+									<td style="border-right:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;"><t t-esc="o.get_data(o.start_date,o.end_date,'equipamento_basico','1')"/></td>
+									<td class="text-right"><t t-esc="o.get_data(o.start_date,o.end_date,'equipamento_basico','2')"/></td>
+								</tr>
+								<tr>
+									<td style="border-right:1px solid #000000;padding-left:30px;">Equipamento de transporte</td>
+									<td style="border-right:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;"><t t-esc="o.get_data(o.start_date,o.end_date,'equipamento_transporte','1')"/></td>
+									<td class="text-right"><t t-esc="o.get_data(o.start_date,o.end_date,'equipamento_transporte','2')"/></td>
+								</tr>
+								<tr>
+									<td style="border-right:1px solid #000000;padding-left:30px;">Equipamento administrativo</td>
+									<td style="border-right:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;"><t t-esc="o.get_data(o.start_date,o.end_date,'equipamento_administrativo','1')"/></td>
+									<td class="text-right"><t t-esc="o.get_data(o.start_date,o.end_date,'equipamento_administrativo','2')"/></td>
+								</tr>
+								<tr>
+									<td style="border-right:1px solid #000000;padding-left:30px;">Equipamentos biológicos</td>
+									<td style="border-right:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;"><t t-esc="o.get_data(o.start_date,o.end_date,'equipamento_biologico','1')"/></td>
+									<td class="text-right"><t t-esc="o.get_data(o.start_date,o.end_date,'equipamento_biologico','2')"/></td>
+								</tr>
+								<tr>
+									<td style="border-right:1px solid #000000;padding-left:30px;">Outros activos fixos tangíveis</td>
+									<td style="border-right:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;"><t t-esc="o.get_data(o.start_date,o.end_date,'outros_ativos_fixos_tangiveis','1')"/></td>
+									<td class="text-right"><t t-esc="o.get_data(o.start_date,o.end_date,'outros_ativos_fixos_tangiveis','2')"/></td>
+								</tr>
+								<tr>
+									<td style="border-right:1px solid #000000;">Propriedades de investimento</td>
+									<td style="border-right:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;"><t t-esc="o.get_data(o.start_date,o.end_date,'propridades_investimento','1')"/></td>
+									<td class="text-right"><t t-esc="o.get_data(o.start_date,o.end_date,'propridades_investimento','2')"/></td>
+								</tr>
+								<tr>
+									<td style="border-right:1px solid #000000;padding-left:30px;">Terrenos e recursos naturais</td>
+									<td style="border-right:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;"><t t-esc="o.get_data(o.start_date,o.end_date,'prop_terrenos_recursos_naturais','1')"/></td>
+									<td class="text-right"><t t-esc="o.get_data(o.start_date,o.end_date,'prop_terrenos_recursos_naturais','2')"/></td>
+								</tr>
+								<tr>
+									<td style="border-right:1px solid #000000;padding-left:30px;">Edifícios e outras construções</td>
+									<td style="border-right:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;"><t t-esc="o.get_data(o.start_date,o.end_date,'prop_edificios_outras_construcoes','1')"/></td>
+									<td class="text-right"><t t-esc="o.get_data(o.start_date,o.end_date,'prop_edificios_outras_construcoes','2')"/></td>
+								</tr>
+								<tr>
+									<td style="border-right:1px solid #000000;padding-left:30px;">Outras propriedades de investimento</td>
+									<td style="border-right:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;"><t t-esc="o.get_data(o.start_date,o.end_date,'prop_outras_propriedades_investimento','1')"/></td>
+									<td class="text-right"><t t-esc="o.get_data(o.start_date,o.end_date,'prop_outras_propriedades_investimento','2')"/></td>
+								</tr>
+								<tr>
+									<td style="border-right:1px solid #000000;">Ativos intangíveis</td>
+									<td style="border-right:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;"><t t-esc="o.get_data(o.start_date,o.end_date,'ativos_intangiveis','1')"/></td>
+									<td class="text-right"><t t-esc="o.get_data(o.start_date,o.end_date,'ativos_intangiveis','2')"/></td>
+								</tr>
+								<tr>
+									<td style="border-right:1px solid #000000;padding-left:30px;">Trespasse (goodwill)</td>
+									<td style="border-right:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;"><t t-esc="o.get_data(o.start_date,o.end_date,'trespasse_goodwill','1')"/></td>
+									<td class="text-right"><t t-esc="o.get_data(o.start_date,o.end_date,'trespasse_goodwill','2')"/></td>
+								</tr>
+								<tr>
+									<td style="border-right:1px solid #000000;padding-left:30px;">Projetos de desenvolvimento</td>
+									<td style="border-right:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;"><t t-esc="o.get_data(o.start_date,o.end_date,'projetos_desenvolvimento','1')"/></td>
+									<td class="text-right"><t t-esc="o.get_data(o.start_date,o.end_date,'projetos_desenvolvimento','2')"/></td>
+								</tr>
+								<tr>
+									<td style="border-right:1px solid #000000;padding-left:30px;">Propriedade industrial</td>
+									<td style="border-right:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;"><t t-esc="o.get_data(o.start_date,o.end_date,'propriedade_industrial','1')"/></td>
+									<td class="text-right"><t t-esc="o.get_data(o.start_date,o.end_date,'propriedade_industrial','2')"/></td>
+								</tr>
+								<tr>
+									<td style="border-right:1px solid #000000;padding-left:30px;">Programas de computador</td>
+									<td style="border-right:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;"><t t-esc="o.get_data(o.start_date,o.end_date,'programas_computador','1')"/></td>
+									<td class="text-right"><t t-esc="o.get_data(o.start_date,o.end_date,'programas_computador','2')"/></td>
+								</tr>
+								<tr>
+									<td style="border-right:1px solid #000000;padding-left:30px;">Outros ativos intangíveis</td>
+									<td style="border-right:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;"><t t-esc="o.get_data(o.start_date,o.end_date,'outros_ativos_fixos_intangiveis','1')"/></td>
+									<td class="text-right"><t t-esc="o.get_data(o.start_date,o.end_date,'outros_ativos_fixos_intangiveis','2')"/></td>
+								</tr>
+								<tr>
+									<td style="border-right:1px solid #000000;">Participações financeiras - método da equivalência patrimonial</td>
+									<td style="border-right:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;"><t t-esc="o.get_data(o.start_date,o.end_date,'part_financeiras_metodo_equivalencia','1')"/></td>
+									<td class="text-right"><t t-esc="o.get_data(o.start_date,o.end_date,'part_financeiras_metodo_equivalencia','2')"/></td>
+								</tr>
+								<tr>
+									<td style="border-right:1px solid #000000;">Participações financeiras — outros métodos</td>
+									<td style="border-right:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;"><t t-esc="o.get_data(o.start_date,o.end_date,'part_financeiras_outros_metodos','1')"/></td>
+									<td class="text-right"><t t-esc="o.get_data(o.start_date,o.end_date,'part_financeiras_outros_metodos','2')"/></td>
+								</tr>
+								<tr>
+									<td style="border-right:1px solid #000000;">Accionistas! sócios</td>
+									<td style="border-right:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;"><t t-esc="o.get_data(o.start_date,o.end_date,'at_nao_cor_acionistas_socios','1')"/></td>
+									<td class="text-right"><t t-esc="o.get_data(o.start_date,o.end_date,'at_nao_cor_acionistas_socios','2')"/></td>
+								</tr>
+								<tr>
+									<td style="border-right:1px solid #000000;">Outros ativos financeiros</td>
+									<td style="border-right:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;"><t t-esc="o.get_data(o.start_date,o.end_date,'at_nao_cor_outros_ativos_financeiros','1')"/></td>
+									<td class="text-right"><t t-esc="o.get_data(o.start_date,o.end_date,'at_nao_cor_outros_ativos_financeiros','2')"/></td>
+								</tr>
+								<tr>
+									<td style="border-right:1px solid #000000;">Ativos por impostos diferidos</td>
+									<td style="border-right:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;"><t t-esc="o.get_data(o.start_date,o.end_date,'ativos_por_impostos_diferidos','1')"/></td>
+									<td class="text-right"><t t-esc="o.get_data(o.start_date,o.end_date,'ativos_por_impostos_diferidos','2')"/></td>
+								</tr>
+								<tr>
+									<td style="border-right:1px solid #000000;">Ativos não correntes detidos para venda</td>
+									<td style="border-right:1px solid #000000;border-bottom:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;border-bottom:1px solid #000000;"><t t-esc="o.get_data(o.start_date,o.end_date,'ativos_nao_correntes_detidos_venda','1')"/></td>
+									<td class="text-right" style="border-bottom:1px solid #000000;"><t t-esc="o.get_data(o.start_date,o.end_date,'ativos_nao_correntes_detidos_venda','2')"/></td>
+								</tr>
+								<tr>
+									<td class="text-right" style="border-right:1px solid #000000;"><strong>Total do ativo não corrente</strong></td>
+									<td style="border-right:1px solid #000000;border-bottom:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;border-bottom:1px solid #000000;"><t t-esc="o.get_data(o.start_date,o.end_date,'total_ativo_nao_corrente','1')"/></td>
+									<td class="text-right" style="border-bottom:1px solid #000000;"><t t-esc="o.get_data(o.start_date,o.end_date,'total_ativo_nao_corrente','2')"/></td>
+								</tr>
+								<tr>
+									<td style="border-right:1px solid #000000;font-weight:bold;">Ativo corrente</td>
+									<td style="border-right:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;"></td>
+									<td class="text-right"></td>
+								</tr>
+								<tr>
+									<td style="border-right:1px solid #000000;">Inventários</td>
+									<td style="border-right:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;"><t t-esc="o.get_data(o.start_date,o.end_date,'inventarios','1')"/></td>
+									<td class="text-right"><t t-esc="o.get_data(o.start_date,o.end_date,'inventarios','2')"/></td>
+								</tr>
+								<tr>
+									<td style="border-right:1px solid #000000;padding-left:30px;">Ativos biológicos</td>
+									<td style="border-right:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;"><t t-esc="o.get_data(o.start_date,o.end_date,'ativos_biologicos','1')"/></td>
+									<td class="text-right"><t t-esc="o.get_data(o.start_date,o.end_date,'ativos_biologicos','2')"/></td>
+								</tr>
+								<tr>
+									<td style="border-right:1px solid #000000;padding-left:30px;">Mercadorias</td>
+									<td style="border-right:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;"><t t-esc="o.get_data(o.start_date,o.end_date,'mercadorias','1')"/></td>
+									<td class="text-right"><t t-esc="o.get_data(o.start_date,o.end_date,'mercadorias','2')"/></td>
+								</tr>
+								<tr>
+									<td style="border-right:1px solid #000000;padding-left:30px;">Produtos acabados e intermédios</td>
+									<td style="border-right:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;"><t t-esc="o.get_data(o.start_date,o.end_date,'produtos_acabados_intermedios','1')"/></td>
+									<td class="text-right"><t t-esc="o.get_data(o.start_date,o.end_date,'produtos_acabados_intermedios','2')"/></td>
+								</tr>
+								<tr>
+									<td style="border-right:1px solid #000000;padding-left:30px;">Subprodutos, desperdícios, resíduos e refugos</td>
+									<td style="border-right:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;"><t t-esc="o.get_data(o.start_date,o.end_date,'subprodutos_desperdicio_residuos_refugos','1')"/></td>
+									<td class="text-right"><t t-esc="o.get_data(o.start_date,o.end_date,'subprodutos_desperdicio_residuos_refugos','2')"/></td>
+								</tr>
+								<tr>
+									<td style="border-right:1px solid #000000;padding-left:30px;">Produtos e trabalhos em curso</td>
+									<td style="border-right:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;"><t t-esc="o.get_data(o.start_date,o.end_date,'produtos_trabalhos_curso','1')"/></td>
+									<td class="text-right"><t t-esc="o.get_data(o.start_date,o.end_date,'produtos_trabalhos_curso','2')"/></td>
+								</tr>
+								<tr>
+									<td style="border-right:1px solid #000000;padding-left:30px;">Matérias-primas, subsidiárias e de consumo</td>
+									<td style="border-right:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;"><t t-esc="o.get_data(o.start_date,o.end_date,'materias_primas_subsidiarias_consumo','1')"/></td>
+									<td class="text-right"><t t-esc="o.get_data(o.start_date,o.end_date,'materias_primas_subsidiarias_consumo','2')"/></td>
+								</tr>
+								<tr>
+									<td style="border-right:1px solid #000000;padding-left:30px;">Outros produtos de consumo</td>
+									<td style="border-right:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;"><t t-esc="o.get_data(o.start_date,o.end_date,'outros_produtos_consumo','1')"/></td>
+									<td class="text-right"><t t-esc="o.get_data(o.start_date,o.end_date,'outros_produtos_consumo','2')"/></td>
+								</tr>
+								<tr>
+									<td style="border-right:1px solid #000000;">Clientes</td>
+									<td style="border-right:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;"><t t-esc="o.get_data(o.start_date,o.end_date,'clientes','1')"/></td>
+									<td class="text-right"><t t-esc="o.get_data(o.start_date,o.end_date,'clientes','2')"/></td>
+								</tr>
+								<tr>
+									<td style="border-right:1px solid #000000;">Adiantamentos a fornecedores</td>
+									<td style="border-right:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;"><t t-esc="o.get_data(o.start_date,o.end_date,'adiantamentos_fornecedores','1')"/></td>
+									<td class="text-right"><t t-esc="o.get_data(o.start_date,o.end_date,'adiantamentos_fornecedores','2')"/></td>
+								</tr>
+								<tr>
+									<td style="border-right:1px solid #000000;">Estado e outros entes públicos</td>
+									<td style="border-right:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;"><t t-esc="o.get_data(o.start_date,o.end_date,'at_cor_estado_e_outros_entes_publicos','1')"/></td>
+									<td class="text-right"><t t-esc="o.get_data(o.start_date,o.end_date,'at_cor_estado_e_outros_entes_publicos','2')"/></td>
+								</tr>
+								<tr>
+									<td style="border-right:1px solid #000000;">Accionistas! sócios</td>
+									<td style="border-right:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;"><t t-esc="o.get_data(o.start_date,o.end_date,'at_cor_acionistas_socios','1')"/></td>
+									<td class="text-right"><t t-esc="o.get_data(o.start_date,o.end_date,'at_cor_acionistas_socios','2')"/></td>
+								</tr>
+								<tr>
+									<td style="border-right:1px solid #000000;">Outras contas a receber</td>
+									<td style="border-right:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;"><t t-esc="o.get_data(o.start_date,o.end_date,'outras_contas_receber','1')"/></td>
+									<td class="text-right"><t t-esc="o.get_data(o.start_date,o.end_date,'outras_contas_receber','2')"/></td>
+								</tr>
+								<tr>
+									<td style="border-right:1px solid #000000;">Diferimentos</td>
+									<td style="border-right:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;"><t t-esc="o.get_data(o.start_date,o.end_date,'at_cor_diferimentos','1')"/></td>
+									<td class="text-right"><t t-esc="o.get_data(o.start_date,o.end_date,'at_cor_diferimentos','2')"/></td>
+								</tr>
+								<tr>
+									<td style="border-right:1px solid #000000;">Ativos financeiros detidos para negociação</td>
+									<td style="border-right:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;"><t t-esc="o.get_data(o.start_date,o.end_date,'ativos_financeiros_detidos_negociacao','1')"/></td>
+									<td class="text-right"><t t-esc="o.get_data(o.start_date,o.end_date,'ativos_financeiros_detidos_negociacao','2')"/></td>
+								</tr>
+								<tr>
+									<td style="border-right:1px solid #000000;">Outros ativos financeiros</td>
+									<td style="border-right:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;"><t t-esc="o.get_data(o.start_date,o.end_date,'at_cor_outros_ativos_financeiros','1')"/></td>
+									<td class="text-right"><t t-esc="o.get_data(o.start_date,o.end_date,'at_cor_outros_ativos_financeiros','2')"/></td>
+								</tr>
+								<tr>
+									<td style="border-right:1px solid #000000;">Caixa e depósitos bancários</td>
+									<td style="border-right:1px solid #000000;border-bottom:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;border-bottom:1px solid #000000;"><t t-esc="o.get_data(o.start_date,o.end_date,'caixa_depositos_bancarios','1')"/></td>
+									<td class="text-right" style="border-bottom:1px solid #000000;"><t t-esc="o.get_data(o.start_date,o.end_date,'caixa_depositos_bancarios','2')"/></td>
+								</tr>
+								<tr>
+									<td class="text-right" style="border-right:1px solid #000000;">Total do ativo corrente</td>
+									<td style="border-right:1px solid #000000;border-bottom:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;border-bottom:1px solid #000000;"><t t-esc="o.get_data(o.start_date,o.end_date,'total_ativo_corrente','1')"/></td>
+									<td class="text-right" style="border-bottom:1px solid #000000;"><t t-esc="o.get_data(o.start_date,o.end_date,'total_ativo_corrente','2')"/></td>
+								</tr>
+								<tr>
+									<td style="border-right:1px solid #000000;font-weight:bold;padding-left:30px;">Total do ativo</td>
+									<td style="border-right:1px solid #000000;border-bottom:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;border-bottom:1px solid #000000;"><t t-esc="o.get_data(o.start_date,o.end_date,'total_ativo','1')"/></td>
+									<td class="text-right" style="border-bottom:1px solid #000000;"><t t-esc="o.get_data(o.start_date,o.end_date,'total_ativo','2')"/></td>
+								</tr>
+								<tr>
+									<td class="text-center" style="border-right:1px solid #000000;font-weight:bold;">CAPITAL PRÓPRIO E PASSIVO</td>
+									<td style="border-right:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;"></td>
+									<td class="text-right"></td>
+								</tr>
+								<tr>
+									<td style="border-right:1px solid #000000;">Capital próprio</td>
+									<td style="border-right:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;"></td>
+									<td class="text-right"></td>
+								</tr>
+								<tr>
+									<td style="border-right:1px solid #000000;">Capital realizado</td>
+									<td style="border-right:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;"><t t-esc="o.get_data(o.start_date,o.end_date,'capital_realizado','1')"/></td>
+									<td class="text-right"><t t-esc="o.get_data(o.start_date,o.end_date,'capital_realizado','2')"/></td>
+								</tr>
+								<tr>
+									<td style="border-right:1px solid #000000;">Acções (quotas) próprias</td>
+									<td style="border-right:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;"><t t-esc="o.get_data(o.start_date,o.end_date,'acoes_proprias','1')"/></td>
+									<td class="text-right"><t t-esc="o.get_data(o.start_date,o.end_date,'acoes_proprias','2')"/></td>
+								</tr>
+								<tr>
+									<td style="border-right:1px solid #000000;">Prestações suplementares e outros instrumentos de capital próprio</td>
+									<td style="border-right:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;"><t t-esc="o.get_data(o.start_date,o.end_date,'prestacoes_suplementares','1')"/></td>
+									<td class="text-right"><t t-esc="o.get_data(o.start_date,o.end_date,'prestacoes_suplementares','2')"/></td>
+								</tr>
+								<tr>
+									<td style="border-right:1px solid #000000;">Prémios de emissão</td>
+									<td style="border-right:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;"><t t-esc="o.get_data(o.start_date,o.end_date,'premios_emissao','1')"/></td>
+									<td class="text-right"><t t-esc="o.get_data(o.start_date,o.end_date,'premios_emissao','2')"/></td>
+								</tr>
+								<tr>
+									<td style="border-right:1px solid #000000;">Reservas legais</td>
+									<td style="border-right:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;"><t t-esc="o.get_data(o.start_date,o.end_date,'reservas_legais','1')"/></td>
+									<td class="text-right"><t t-esc="o.get_data(o.start_date,o.end_date,'reservas_legais','2')"/></td>
+								</tr>
+								<tr>
+									<td style="border-right:1px solid #000000;">Outras reservas</td>
+									<td style="border-right:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;"><t t-esc="o.get_data(o.start_date,o.end_date,'outras_reservas','1')"/></td>
+									<td class="text-right"><t t-esc="o.get_data(o.start_date,o.end_date,'outras_reservas','2')"/></td>
+								</tr>
+								<tr>
+									<td style="border-right:1px solid #000000;">Excedentes de revalorização</td>
+									<td style="border-right:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;"><t t-esc="o.get_data(o.start_date,o.end_date,'excedentes_revalorizacao','1')"/></td>
+									<td class="text-right"><t t-esc="o.get_data(o.start_date,o.end_date,'excedentes_revalorizacao','2')"/></td>
+								</tr>
+								<tr>
+									<td style="border-right:1px solid #000000;">Ajustamentos em activos financeiros</td>
+									<td style="border-right:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;"><t t-esc="o.get_data(o.start_date,o.end_date,'ajustamentos_ativos_financeiros','1')"/></td>
+									<td class="text-right"><t t-esc="o.get_data(o.start_date,o.end_date,'ajustamentos_ativos_financeiros','2')"/></td>
+								</tr>
+								<tr>
+									<td style="border-right:1px solid #000000;">Outras variações no capital próprio</td>
+									<td style="border-right:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;"><t t-esc="o.get_data(o.start_date,o.end_date,'outras_variacoes_capital_proprio','1')"/></td>
+									<td class="text-right"><t t-esc="o.get_data(o.start_date,o.end_date,'outras_variacoes_capital_proprio','2')"/></td>
+								</tr>
+								<tr>
+									<td style="border-right:1px solid #000000;">Resultados transitados</td>
+									<td style="border-right:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;"><t t-esc="o.get_data(o.start_date,o.end_date,'resultados_transitados','1')"/></td>
+									<td class="text-right"><t t-esc="o.get_data(o.start_date,o.end_date,'resultados_transitados','2')"/></td>
+								</tr>
+								<tr>
+									<td style="border-right:1px solid #000000;">Resultado líquido do período</td>
+									<td style="border-right:1px solid #000000;border-bottom:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;border-bottom:1px solid #000000;"><t t-esc="o.get_data(o.start_date,o.end_date,'resultados_liquidos_periodo','1')"/></td>
+									<td class="text-right" style="border-bottom:1px solid #000000;"><t t-esc="o.get_data(o.start_date,o.end_date,'resultados_liquidos_periodo','2')"/></td>
+								</tr>
+								<tr>
+									<td class="text-right" style="border-right:1px solid #000000;">Total do capital próprio (antes de interesses minoritários)</td>
+									<td style="border-right:1px solid #000000;border-bottom:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;border-bottom:1px solid #000000;"><t t-esc="o.get_data(o.start_date,o.end_date,'total_capital_proprio_antes_interesses','1')"/></td>
+									<td class="text-right" style="border-bottom:1px solid #000000;"><t t-esc="o.get_data(o.start_date,o.end_date,'total_capital_proprio_antes_interesses','2')"/></td>
+								</tr>
+								<tr>
+									<td style="border-right:1px solid #000000;">Interesses minoritários</td>
+									<td style="border-right:1px solid #000000;border-bottom:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;border-bottom:1px solid #000000;"><t t-esc="o.get_data(o.start_date,o.end_date,'interesses_minoritarios','1')"/></td>
+									<td class="text-right" style="border-bottom:1px solid #000000;"><t t-esc="o.get_data(o.start_date,o.end_date,'interesses_minoritarios','2')"/></td>
+								</tr>
+								<tr>
+									<td style="border-right:1px solid #000000;font-weight:bold;padding-left:30px;">Total do capital próprio</td>
+									<td style="border-right:1px solid #000000;border-bottom:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;border-bottom:1px solid #000000;"><t t-esc="o.get_data(o.start_date,o.end_date,'total_capital_proprio','1')"/></td>
+									<td class="text-right" style="border-bottom:1px solid #000000;"><t t-esc="o.get_data(o.start_date,o.end_date,'total_capital_proprio','2')"/></td>
+								</tr>
+								<tr>
+									<td class="text-center" style="border-right:1px solid #000000;font-weight:bold;">PASSIVO</td>
+									<td style="border-right:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;"></td>
+									<td class="text-right"></td>
+								</tr>
+								<tr>
+									<td style="border-right:1px solid #000000;font-weight:bold;">Passivo não corrente</td>
+									<td style="border-right:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;"></td>
+									<td class="text-right"></td>
+								</tr>
+								<tr>
+									<td style="border-right:1px solid #000000;">Provisões</td>
+									<td style="border-right:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;"><t t-esc="o.get_data(o.start_date,o.end_date,'provisoes','1')"/></td>
+									<td class="text-right"><t t-esc="o.get_data(o.start_date,o.end_date,'provisoes','2')"/></td>
+								</tr>
+								<tr>
+									<td style="border-right:1px solid #000000;">Financiamentos obtidos</td>
+									<td style="border-right:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;"><t t-esc="o.get_data(o.start_date,o.end_date,'pas_nao_cor_financiamentos_obtidos','1')"/></td>
+									<td class="text-right"><t t-esc="o.get_data(o.start_date,o.end_date,'pas_nao_cor_financiamentos_obtidos','2')"/></td>
+								</tr>
+								<tr>
+									<td style="border-right:1px solid #000000;">Responsabilidades por benefícios pós—emprego</td>
+									<td style="border-right:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;"><t t-esc="o.get_data(o.start_date,o.end_date,'responsabilidades_beneficios_pos_emprego','1')"/></td>
+									<td class="text-right"><t t-esc="o.get_data(o.start_date,o.end_date,'responsabilidades_beneficios_pos_emprego','2')"/></td>
+								</tr>
+								<tr>
+									<td style="border-right:1px solid #000000;">Passivos por impostos diferidos</td>
+									<td style="border-right:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;"><t t-esc="o.get_data(o.start_date,o.end_date,'passivos_impostos_diferidos','1')"/></td>
+									<td class="text-right"><t t-esc="o.get_data(o.start_date,o.end_date,'passivos_impostos_diferidos','2')"/></td>
+								</tr>
+								<tr>
+									<td style="border-right:1px solid #000000;">Outras contas a pagar</td>
+									<td style="border-right:1px solid #000000;border-bottom:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;border-bottom:1px solid #000000;"><t t-esc="o.get_data(o.start_date,o.end_date,'pas_nao_cor_outras_contas_pagar','1')"/></td>
+									<td class="text-right" style="border-bottom:1px solid #000000;"><t t-esc="o.get_data(o.start_date,o.end_date,'pas_nao_cor_outras_contas_pagar','2')"/></td>
+								</tr>
+								<tr>
+									<td class="text-right" style="border-right:1px solid #000000;">Total do passivo não corrente</td>
+									<td style="border-right:1px solid #000000;border-bottom:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;border-bottom:1px solid #000000;"><t t-esc="o.get_data(o.start_date,o.end_date,'total_passivo_nao_corrente','1')"/></td>
+									<td class="text-right" style="border-bottom:1px solid #000000;"><t t-esc="o.get_data(o.start_date,o.end_date,'total_passivo_nao_corrente','2')"/></td>
+								</tr>
+								<tr>
+									<td style="border-right:1px solid #000000;font-weight:bold;">Passivo corrente</td>
+									<td style="border-right:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;"></td>
+									<td class="text-right"></td>
+								</tr>
+								<tr>
+									<td style="border-right:1px solid #000000;">Fornecedores</td>
+									<td style="border-right:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;"><t t-esc="o.get_data(o.start_date,o.end_date,'pas_cor_fornecedores','1')"/></td>
+									<td class="text-right"><t t-esc="o.get_data(o.start_date,o.end_date,'pas_cor_fornecedores','2')"/></td>
+								</tr>
+								<tr>
+									<td style="border-right:1px solid #000000;">Adiantamentos de clientes</td>
+									<td style="border-right:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;"><t t-esc="o.get_data(o.start_date,o.end_date,'adiantamento_clientes','1')"/></td>
+									<td class="text-right"><t t-esc="o.get_data(o.start_date,o.end_date,'adiantamento_clientes','2')"/></td>
+								</tr>
+								<tr>
+									<td style="border-right:1px solid #000000;">Estado e outros entes públicos</td>
+									<td style="border-right:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;"><t t-esc="o.get_data(o.start_date,o.end_date,'pas_cor_estado_outros_entes_publicos','1')"/></td>
+									<td class="text-right"><t t-esc="o.get_data(o.start_date,o.end_date,'pas_cor_estado_outros_entes_publicos','2')"/></td>
+								</tr>
+								<tr>
+									<td style="border-right:1px solid #000000;">Accionistas/sócios</td>
+									<td style="border-right:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;"><t t-esc="o.get_data(o.start_date,o.end_date,'pas_cor_acionistas_socios','1')"/></td>
+									<td class="text-right"><t t-esc="o.get_data(o.start_date,o.end_date,'pas_cor_acionistas_socios','2')"/></td>
+								</tr>
+								<tr>
+									<td style="border-right:1px solid #000000;">Financiamentos obtidos</td>
+									<td style="border-right:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;"><t t-esc="o.get_data(o.start_date,o.end_date,'pas_cor_financiamentos_obtidos','1')"/></td>
+									<td class="text-right"><t t-esc="o.get_data(o.start_date,o.end_date,'pas_cor_financiamentos_obtidos','2')"/></td>
+								</tr>
+								<tr>
+									<td style="border-right:1px solid #000000;">Outras contas a pagar</td>
+									<td style="border-right:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;"><t t-esc="o.get_data(o.start_date,o.end_date,'pas_cor_outras_contas_pagar','1')"/></td>
+									<td class="text-right"><t t-esc="o.get_data(o.start_date,o.end_date,'pas_cor_outras_contas_pagar','2')"/></td>
+								</tr>
+								<tr>
+									<td style="border-right:1px solid #000000;">Passivos financeiros detidos para negociação</td>
+									<td style="border-right:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;"><t t-esc="o.get_data(o.start_date,o.end_date,'passivos_financeiros_detidos_negociacao','1')"/></td>
+									<td class="text-right"><t t-esc="o.get_data(o.start_date,o.end_date,'passivos_financeiros_detidos_negociacao','2')"/></td>
+								</tr>
+								<tr>
+									<td style="border-right:1px solid #000000;">Outros passivos financeiros</td>
+									<td style="border-right:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;"><t t-esc="o.get_data(o.start_date,o.end_date,'outros_passivos_financeiros','1')"/></td>
+									<td class="text-right"><t t-esc="o.get_data(o.start_date,o.end_date,'outros_passivos_financeiros','2')"/></td>
+								</tr>
+								<tr>
+									<td style="border-right:1px solid #000000;">Diferimentos</td>
+									<td style="border-right:1px solid #000000;border-bottom:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;border-bottom:1px solid #000000;"><t t-esc="o.get_data(o.start_date,o.end_date,'pas_cor_diferimentos','1')"/></td>
+									<td class="text-right" style="border-bottom:1px solid #000000;"><t t-esc="o.get_data(o.start_date,o.end_date,'pas_cor_diferimentos','2')"/></td>
+								</tr>
+								<tr>
+									<td class="text-right" style="border-right:1px solid #000000;">Total do passivo corrente</td>
+									<td style="border-right:1px solid #000000;border-bottom:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;border-bottom:1px solid #000000;"><t t-esc="o.get_data(o.start_date,o.end_date,'total_passivo_corrente','1')"/></td>
+									<td class="text-right" style="border-bottom:1px solid #000000;"><t t-esc="o.get_data(o.start_date,o.end_date,'total_passivo_corrente','2')"/></td>
+								</tr>
+								<tr>
+									<td style="border-right:1px solid #000000;font-weight:bold;padding-left:30px;">Total do passivo</td>
+									<td style="border-right:1px solid #000000;border-bottom:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;border-bottom:1px solid #000000;"><t t-esc="o.get_data(o.start_date,o.end_date,'total_passivo','1')"/></td>
+									<td class="text-right" style="border-bottom:1px solid #000000;"><t t-esc="o.get_data(o.start_date,o.end_date,'total_passivo','2')"/></td>
+								</tr>
+								<tr>
+									<td style="border-right:1px solid #000000;font-weight:bold;">Total do capital próprio e do passivo</td>
+									<td style="border-right:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;"><t t-esc="o.get_data(o.start_date,o.end_date,'total_capital_proprio_e_passivo','1')"/></td>
+									<td class="text-right"><t t-esc="o.get_data(o.start_date,o.end_date,'total_capital_proprio_e_passivo','2')"/></td>
+								</tr>
+							</tbody>
+						</table>
+
+					</div>						
+				</t>
+			</t>
+		</t>
+	</template>
+
+</odoo>

@@ -1,0 +1,1019 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+		<!-- ################################################# CUSTOMER INVOICE TEMPLATE ######################################## -->
+        <template id="account_invoice_line_efatura_export">
+            <t t-set="line" t-value="line_values['line']"/>
+			<Line LineTypeCode="N">
+				<Id t-esc="line.id"/>
+				<Quantity UnitCode="EA" IsStandardUnitCode="true" t-esc="record.get_amount_value(line.quantity,currency)"/>
+				<Price t-esc="record.get_amount_invoice_line_price_unit(line.id, currency)"/>
+				<PriceExtension t-esc="record.get_amount_invoice_line_price_extension(line.id, currency)"/>
+				<Discount ValueType="P" t-esc="record.get_amount_value(line.discount, currency)"/>
+				<NetTotal t-esc="record.get_amount_value(line.price_subtotal, currency)"/>
+				<t t-foreach="line_values['tax_details']" t-as="tax_vals">
+					<t t-set="tax" t-value="tax_vals['tax']"/>
+					<t t-if="tax.dfe_code_type_tax_id.shortcut == 'IR'">
+						<Tax t-att-TaxTypeCode="tax.dfe_code_type_tax_id.shortcut">
+							<t t-if="tax.dfe_code_type_tax_id.shortcut == 'NA'">
+								<TaxExemptionReasonCode t-esc="line.dfe_reason_not_settlement_tax_id.shortcut"/>
+							</t>
+							<t t-else="">
+								<TaxPercentage t-esc="record.get_retention_value(tax.amount,currency)"/>
+							</t>
+						</Tax>
+					</t>
+					<t t-else="">
+						<Tax t-att-TaxTypeCode="tax.dfe_code_type_tax_id.shortcut">
+							<t t-if="tax.dfe_code_type_tax_id.shortcut == 'NA'">
+								<TaxExemptionReasonCode t-esc="line.dfe_reason_not_settlement_tax_id.shortcut"/>
+							</t>
+							<t t-else="">
+								<TaxPercentage t-esc="record.get_amount_value(tax.amount, currency)"/>
+							</t>
+						</Tax>
+					</t>
+				</t>
+				<Item>
+					<Description t-esc="line.product_id.name"/>
+					<EmitterIdentification t-esc="line.product_id.default_code"/>
+				</Item>
+			</Line>			
+        </template>
+	
+        <template id="account_invoice_efatura_export">
+            <t t-set="currency" t-value="record.currency_id or record.company_currency_id"/>
+			<t t-translation="off">
+				<Dfe
+					xmlns="urn:cv:efatura:xsd:v1.0"
+					Version="1.0"
+					t-att-Id="record.code_uid"
+					DocumentTypeCode="1">
+					
+					<Invoice>
+						<LedCode t-esc="record.journal_id.dfe_led_id.code"/>
+						<Serie t-esc="record.dfe_serie"/>
+						<DocumentNumber t-esc="record.dfe_number"/>
+						<IssueDate t-esc="record.get_invoice_date(record.dfe_invoice_date)"/>
+						<IssueTime t-esc="record.get_invoice_time(record.dfe_invoice_date)"/>
+						<DueDate t-esc="record.get_invoice_date(record.invoice_date_due)"/>
+						<TaxPointDate t-esc="record.get_invoice_date(record.dfe_invoice_date)"/>
+						
+						<EmitterParty>
+							<TaxId t-att-CountryCode="record.company_id.partner_id.country_id.code" t-esc="record.company_id.nif"/>
+							<Name t-esc="record.company_id.name"/>
+							<Address t-att-CountryCode="record.company_id.partner_id.country_id.code">
+								<AddressDetail t-esc="record.company_id.street"/>
+								<AddressCode t-esc="record.company_id.location_id.efatura_code"/>
+							</Address>
+							<Contacts>
+								<Telephone t-esc="record.get_dfe_phone_number(record.company_id.phone)"/>
+								<Mobilephone t-esc="record.get_dfe_phone_number(record.company_id.mobile)"/>
+								<Telefax t-esc="record.company_id.fax"/>
+								<Email t-esc="record.company_id.email"/>
+								<Website t-esc="record.company_id.website"/>
+							</Contacts>
+						</EmitterParty>
+						
+						<t t-set="partner" t-value="record.commercial_partner_id"/>
+						<ReceiverParty>
+							<TaxId t-att-CountryCode="partner.country_id.code" t-esc="partner.nif"/>
+							<Name t-esc="partner.name"/>
+							<Address t-att-CountryCode="partner.country_id.code">
+								<AddressDetail t-esc="partner.street"/>
+								<t t-if="partner.country_id.code == 'CV'">
+									<AddressCode t-esc="partner.location_id.efatura_code"/>
+								</t>
+							</Address>
+							<Contacts>
+								<Telephone t-esc="record.get_dfe_phone_number(partner.phone)"/>
+								<Mobilephone t-esc="record.get_dfe_phone_number(partner.mobile)"/>
+								<Telefax t-esc="partner.fax"/>
+								<Email t-esc="partner.email"/>
+								<Website t-esc="partner.website"/>
+							</Contacts>
+						</ReceiverParty>
+
+						<Lines>
+							<t t-foreach="invoice_line_values" t-as="line_values">
+								<t t-call="account_edi_efatura.account_invoice_line_efatura_export"/>
+							</t>
+						</Lines>
+
+						<Totals>
+							<PriceExtensionTotalAmount t-esc="record.get_amount_value(record.dfe_total_amount, currency)"/>
+							<DiscountTotalAmount t-esc="record.get_amount_value(record.discount_total, currency)"/>
+							<NetTotalAmount t-esc="record.get_amount_value(record.amount_untaxed, currency)"/>
+							<!-- <TaxTotalAmount t-esc="record.get_amount_value(record.amount_tax, currency)"/> -->
+							<TaxTotalAmount t-esc="record.get_amount_value(record.amount_tax_efatura, currency)"/>
+							<WithholdingTaxTotalAmount t-esc="record.get_withholding_amounts('withholding_amount')"/>
+							<PayableAmount t-esc="record.get_amount_value(record.amount_total, currency)"/>
+						</Totals>					
+					</Invoice>
+					<Transmission>
+						<IssueMode t-esc="record.dfe_transmission_mode_id.shortcut"/>
+						<TransmitterTaxId t-att-CountryCode="record.company_id.dfe_transmitter_id.country_id.code" t-esc="record.company_id.dfe_transmitter_id.nif"/>
+						<Software>
+							<Code t-esc="record.company_id.software_code"/>
+							<Name t-esc="record.company_id.software_name"/>
+							<Version t-esc="record.company_id.software_version"/>
+						</Software>
+						<t t-if="record.dfe_transmission_mode_id.shortcut != '1'">
+							<Contingency>
+								<LedCode t-esc="record.journal_id.dfe_led_id.code"/>
+								<IssueDate t-esc="record.format_current_date()"/>
+								<IssueTime t-esc="record.get_current_time()"/>
+								<ReasonTypeCode t-esc="record.dfe_contingency_id.shortcut"/>
+								<ReasonDescription t-esc="record.dfe_contingency_description" />
+							</Contingency>
+						</t>
+					</Transmission>
+																				
+					<RepositoryCode t-esc="record.repository_pe.shortcut"/>
+				
+				</Dfe>
+			</t>
+        </template>
+
+		<!-- ################################################# INVOICE RECEIPT TEMPLATE ######################################## -->
+        <template id="account_invoice_receipt_line_efatura_export">
+            <t t-set="line" t-value="line_values['line']"/>
+			<Line LineTypeCode="N">
+				<Id t-esc="line.id"/>
+				<Quantity UnitCode="EA" IsStandardUnitCode="true" t-esc="record.get_amount_value(line.quantity,currency)"/>
+				<Price t-esc="record.get_amount_invoice_line_price_unit(line.id, currency)"/>
+				<PriceExtension t-esc="record.get_amount_invoice_line_price_extension(line.id, currency)"/>
+				<Discount ValueType="P" t-esc="record.get_amount_value(line.discount, currency)"/>
+				<NetTotal t-esc="record.get_amount_value(line.price_subtotal, currency)"/>
+				<t t-foreach="line_values['tax_details']" t-as="tax_vals">
+					<t t-set="tax" t-value="tax_vals['tax']"/>
+					<Tax t-att-TaxTypeCode="tax.dfe_code_type_tax_id.shortcut">
+						<t t-if="tax.dfe_code_type_tax_id.shortcut == 'NA'">
+							<TaxExemptionReasonCode t-esc="line.dfe_reason_not_settlement_tax_id.shortcut"/>
+						</t>
+						<t t-else="">
+							<TaxPercentage t-esc="record.get_amount_value(tax.amount, currency)"/>
+						</t>
+					</Tax>
+				</t>
+				<Item>
+					<Description t-esc="line.product_id.name"/>
+					<EmitterIdentification t-esc="line.product_id.default_code"/>
+				</Item>
+			</Line>			
+        </template>
+	
+        <template id="account_invoice_receipt_efatura_export">
+            <t t-set="currency" t-value="record.currency_id or record.company_currency_id"/>
+			<t t-translation="off">
+				<Dfe
+					xmlns="urn:cv:efatura:xsd:v1.0"
+					Version="1.0"
+					t-att-Id="record.code_uid"
+					DocumentTypeCode="2">
+					<InvoiceReceipt>
+						<LedCode t-esc="record.journal_id.dfe_led_id.code"/>
+						<Serie t-esc="record.dfe_serie"/>
+						<DocumentNumber t-esc="record.dfe_number"/>
+						<IssueDate t-esc="record.get_invoice_date(record.dfe_invoice_date)"/>
+						<IssueTime t-esc="record.get_invoice_time(record.dfe_invoice_date)"/>
+						<TaxPointDate t-esc="record.get_invoice_date(record.dfe_invoice_date)"/>
+						<EmitterParty>
+							<TaxId t-att-CountryCode="record.company_id.partner_id.country_id.code" t-esc="record.company_id.nif"/>
+							<Name t-esc="record.company_id.name"/>
+							<Address t-att-CountryCode="record.company_id.partner_id.country_id.code">
+								<AddressDetail t-esc="record.company_id.street"/>
+								<AddressCode t-esc="record.company_id.location_id.efatura_code"/>
+							</Address>
+							<Contacts>
+								<Telephone t-esc="record.get_dfe_phone_number(record.company_id.phone)"/>
+								<Mobilephone t-esc="record.get_dfe_phone_number(record.company_id.mobile)"/>
+								<Telefax t-esc="record.company_id.fax"/>
+								<Email t-esc="record.company_id.email"/>
+								<Website t-esc="record.company_id.website"/>
+							</Contacts>
+						</EmitterParty>
+						<t t-set="partner" t-value="record.commercial_partner_id"/>
+						<ReceiverParty>
+							<TaxId t-att-CountryCode="partner.country_id.code" t-esc="partner.nif"/>
+							<Name t-esc="partner.name"/>
+							<Address t-att-CountryCode="partner.country_id.code">
+								<AddressDetail t-esc="partner.street"/>
+								<t t-if="partner.country_id.code == 'CV'">
+									<AddressCode t-esc="partner.location_id.efatura_code"/>
+								</t>
+							</Address>
+							<Contacts>
+								<Telephone t-esc="record.get_dfe_phone_number(partner.phone)"/>
+								<Mobilephone t-esc="record.get_dfe_phone_number(partner.mobile)"/>
+								<Telefax t-esc="partner.fax"/>
+								<Email t-esc="partner.email"/>
+								<Website t-esc="partner.website"/>
+							</Contacts>
+						</ReceiverParty>
+						<Lines>
+							<t t-foreach="invoice_line_values" t-as="line_values">
+								<t t-call="account_edi_efatura.account_invoice_receipt_line_efatura_export"/>
+							</t>
+						</Lines>
+						<Totals>
+							<PriceExtensionTotalAmount t-esc="record.get_amount_value(record.dfe_total_amount, currency)"/>
+							<DiscountTotalAmount t-esc="record.get_amount_value(record.discount_total, currency)"/>
+							<NetTotalAmount t-esc="record.get_amount_value(record.amount_untaxed, currency)"/>
+							<TaxTotalAmount t-esc="record.get_amount_value(record.amount_tax, currency)"/>
+							<PayableAmount t-esc="record.get_amount_value(record.amount_total, currency)"/>
+						</Totals>
+						<Payments>
+							<t t-foreach="record.get_invoice_payments()" t-as="inv_payment">
+								<Payment>
+									<PaymentReference t-esc="record.get_payment_reference(inv_payment.name)"/>
+									<PaymentDate t-esc="format_date(inv_payment.date)"/>
+									<PaymentAmount t-esc="record.get_amount_value(inv_payment.amount, currency)"/>
+								</Payment>
+							</t>
+						</Payments>
+						<Note t-esc="record.ref"/>
+					</InvoiceReceipt>
+					<Transmission>
+						<IssueMode t-esc="record.dfe_transmission_mode_id.shortcut"/>
+						<TransmitterTaxId t-att-CountryCode="record.company_id.dfe_transmitter_id.country_id.code" t-esc="record.company_id.dfe_transmitter_id.nif"/>
+						<Software>
+							<Code t-esc="record.company_id.software_code"/>
+							<Name t-esc="record.company_id.software_name"/>
+							<Version t-esc="record.company_id.software_version"/>
+						</Software>
+						<t t-if="record.dfe_transmission_mode_id.shortcut != '1'">
+							<Contingency>
+								<LedCode t-esc="record.journal_id.dfe_led_id.code"/>
+								<IssueDate t-esc="record.format_current_date()"/>
+								<IssueTime t-esc="record.get_current_time()"/>
+								<ReasonTypeCode t-esc="record.dfe_contingency_id.shortcut"/>
+								<ReasonDescription t-esc="record.dfe_contingency_description" />
+							</Contingency>
+						</t>
+					</Transmission>
+					<RepositoryCode t-esc="record.repository_pe.shortcut"/>
+				
+				</Dfe>
+			</t>
+        </template>
+
+		<!-- ################################################# SALES RECEIPT TEMPLATE ######################################## -->
+        <template id="account_sales_receipt_line_efatura_export">
+            <t t-set="line" t-value="line_values['line']"/>
+			<Line LineTypeCode="N">
+				<Id t-esc="line.id"/>
+				<Quantity UnitCode="EA" IsStandardUnitCode="true" t-esc="record.get_amount_value(line.quantity,currency)"/>
+				<Price t-esc="record.get_amount_invoice_line_price_unit(line.id, currency)"/>
+				<PriceExtension t-esc="record.get_amount_invoice_line_price_extension(line.id, currency)"/>
+				<Discount ValueType="P" t-esc="record.get_amount_value(line.discount, currency)"/>
+				<NetTotal t-esc="record.get_amount_value(line.price_subtotal, currency)"/>
+				<t t-foreach="line_values['tax_details']" t-as="tax_vals">
+					<t t-set="tax" t-value="tax_vals['tax']"/>
+					<Tax t-att-TaxTypeCode="tax.dfe_code_type_tax_id.shortcut">
+						<t t-if="tax.dfe_code_type_tax_id.shortcut == 'NA'">
+							<TaxExemptionReasonCode t-esc="line.dfe_reason_not_settlement_tax_id.shortcut"/>
+						</t>
+						<t t-else="">
+							<TaxPercentage t-esc="record.get_amount_value(tax.amount, currency)"/>
+						</t>
+					</Tax>
+				</t>
+				<Item>
+					<Description t-esc="line.product_id.name"/>
+					<EmitterIdentification t-esc="line.product_id.default_code"/>
+				</Item>
+			</Line>			
+        </template>
+	
+        <template id="account_sales_receipt_efatura_export">
+            <t t-set="currency" t-value="record.currency_id or record.company_currency_id"/>
+			<t t-translation="off">
+				<Dfe
+					xmlns="urn:cv:efatura:xsd:v1.0"
+					Version="1.0"
+					t-att-Id="record.code_uid"
+					DocumentTypeCode="3">
+					<SalesReceipt>
+						<LedCode t-esc="record.journal_id.dfe_led_id.code"/>
+						<Serie t-esc="record.dfe_serie"/>
+						<DocumentNumber t-esc="record.dfe_number"/>
+						<IssueDate t-esc="record.get_invoice_date(record.dfe_invoice_date)"/>
+						<IssueTime t-esc="record.get_invoice_time(record.dfe_invoice_date)"/>
+						<EmitterParty>
+							<TaxId t-att-CountryCode="record.company_id.partner_id.country_id.code" t-esc="record.company_id.nif"/>
+							<Name t-esc="record.company_id.name"/>
+							<Address t-att-CountryCode="record.company_id.partner_id.country_id.code">
+								<AddressDetail t-esc="record.company_id.street"/>
+								<AddressCode t-esc="record.company_id.location_id.efatura_code"/>
+							</Address>
+							<Contacts>
+								<Telephone t-esc="record.get_dfe_phone_number(record.company_id.phone)"/>
+								<Mobilephone t-esc="record.get_dfe_phone_number(record.company_id.mobile)"/>
+								<Telefax t-esc="record.company_id.fax"/>
+								<Email t-esc="record.company_id.email"/>
+								<Website t-esc="record.company_id.website"/>
+							</Contacts>
+						</EmitterParty>
+						<Lines>
+							<t t-foreach="invoice_line_values" t-as="line_values">
+								<t t-call="account_edi_efatura.account_sales_receipt_line_efatura_export"/>
+							</t>
+						</Lines>
+						<Totals>
+							<PriceExtensionTotalAmount t-esc="record.get_amount_value(record.dfe_total_amount, currency)"/>
+							<DiscountTotalAmount t-esc="record.get_amount_value(record.discount_total, currency)"/>
+							<NetTotalAmount t-esc="record.get_amount_value(record.amount_untaxed, currency)"/>
+							<TaxTotalAmount t-esc="record.get_amount_value(record.amount_tax, currency)"/>
+							<PayableAmount t-esc="record.get_amount_value(record.amount_total, currency)"/>
+						</Totals>
+						<Payments>
+							<t t-foreach="record.get_invoice_payments()" t-as="inv_payment">
+								<Payment>
+									<PaymentReference t-esc="record.get_payment_reference(inv_payment.name)"/>
+									<PaymentDate t-esc="format_date(inv_payment.date)"/>
+									<PaymentAmount t-esc="record.get_amount_value(inv_payment.amount, currency)"/>
+								</Payment>
+							</t>
+						</Payments>
+						<Note t-esc="record.ref"/>
+					</SalesReceipt>
+
+					<Transmission>
+						<IssueMode t-esc="record.dfe_transmission_mode_id.shortcut"/>
+						<TransmitterTaxId t-att-CountryCode="record.company_id.dfe_transmitter_id.country_id.code" t-esc="record.company_id.dfe_transmitter_id.nif"/>
+						<Software>
+							<Code t-esc="record.company_id.software_code"/>
+							<Name t-esc="record.company_id.software_name"/>
+							<Version t-esc="record.company_id.software_version"/>
+						</Software>
+						<t t-if="record.dfe_transmission_mode_id.shortcut != '1'">
+							<Contingency>
+								<LedCode t-esc="record.journal_id.dfe_led_id.code"/>
+								<IssueDate t-esc="record.format_current_date()"/>
+								<IssueTime t-esc="record.get_current_time()"/>
+								<ReasonTypeCode t-esc="record.dfe_contingency_id.shortcut"/>
+								<ReasonDescription t-esc="record.dfe_contingency_description" />
+							</Contingency>
+						</t>
+					</Transmission>
+					<RepositoryCode t-esc="record.repository_pe.shortcut"/>
+				</Dfe>
+			</t>
+        </template>
+
+		<!-- ################################################# RECEIPT TEMPLATE ######################################## -->
+        <template id="account_receipt_efatura_export">
+            <t t-set="currency" t-value="record.currency_id or record.company_currency_id"/>
+			<t t-translation="off">
+				<Dfe
+					xmlns="urn:cv:efatura:xsd:v1.0"
+					Version="1.0"
+					t-att-Id="record.code_uid"
+					DocumentTypeCode="4">
+					<Receipt>
+						<LedCode t-esc="record.journal_id.dfe_led_id.code"/>
+						<Serie t-esc="record.dfe_serie"/>
+						<DocumentNumber t-esc="record.dfe_number"/>
+						<IssueDate t-esc="record.get_invoice_date(record.dfe_invoice_date)"/>
+						<IssueTime t-esc="record.get_invoice_time(record.dfe_invoice_date)"/>
+						<EmitterParty>
+							<TaxId t-att-CountryCode="record.company_id.partner_id.country_id.code" t-esc="record.company_id.nif"/>
+							<Name t-esc="record.company_id.name"/>
+							<Address t-att-CountryCode="record.company_id.partner_id.country_id.code">
+								<AddressDetail t-esc="record.company_id.street"/>
+								<AddressCode t-esc="record.company_id.location_id.efatura_code"/>
+							</Address>
+							<Contacts>
+								<Telephone t-esc="record.get_dfe_phone_number(record.company_id.phone)"/>
+								<Mobilephone t-esc="record.get_dfe_phone_number(record.company_id.mobile)"/>
+								<Telefax t-esc="record.company_id.fax"/>
+								<Email t-esc="record.company_id.email"/>
+								<Website t-esc="record.company_id.website"/>
+							</Contacts>
+						</EmitterParty>
+						<t t-set="partner" t-value="record.move_id.commercial_partner_id"/>
+						<ReceiverParty>
+							<TaxId t-att-CountryCode="partner.country_id.code" t-esc="partner.nif"/>
+							<Name t-esc="partner.name"/>
+							<Address t-att-CountryCode="partner.country_id.code">
+								<AddressDetail t-esc="partner.street"/>
+								<t t-if="partner.country_id.code == 'CV'">
+									<AddressCode t-esc="partner.location_id.efatura_code"/>
+								</t>
+							</Address>
+							<Contacts>
+								<Telephone t-esc="record.get_dfe_phone_number(partner.phone)"/>
+								<Mobilephone t-esc="record.get_dfe_phone_number(partner.mobile)"/>
+								<Telefax t-esc="partner.fax"/>
+								<Email t-esc="partner.email"/>
+								<Website t-esc="partner.website"/>
+							</Contacts>
+						</ReceiverParty>
+						<ReceiptTypeCode t-esc="record.dfe_receipt_type_id.shortcut"/>
+						<t t-if="record.dfe_receipt_type_code == '4'">
+							<RentReceipt>
+								<AssetId t-esc="record.dfe_rent_asset_id.default_code"/>
+								<RentPurposeTypeCode t-esc="record.dfe_rent_purpose_id.shortcut"/>
+								<ContractTypeCode t-esc="record.dfe_rent_type_contract_id.shortcut"/>
+								<RentTypeCode t-esc="record.dfe_rent_type_id.shortcut"/>
+								<ReferencePeriod t-esc="record.get_reference_period(record.dfe_reference_period)"/>
+								<Address t-att-CountryCode="record.dfe_rent_asset_id.dfe_location_id.country_code">
+									<AddressDetail t-esc="record.dfe_rent_asset_id.address"/>
+									<AddressCode t-esc="record.dfe_rent_asset_id.dfe_location_id.code"/>
+								</Address>
+							</RentReceipt>
+						</t>
+						<References>
+							<t t-foreach="record.reconciled_invoice_ids" t-as="invoice">
+								<Reference>
+									<t t-if="invoice.code_uid">
+										<FiscalDocument IsOldDocument="false" t-esc="invoice.code_uid"/>
+									</t>
+									<t t-else="">
+										<FiscalDocument IsOldDocument="true" t-esc="invoice.get_old_invoice_number(invoice.id)"/>
+									</t>
+								</Reference>
+							</t>
+						</References>
+						<Payments>
+							<Payment>
+								<PaymentReference t-esc="record.get_payment_reference(record.name)"/>
+								<PaymentDate t-esc="format_date(record.date)"/>
+								<PaymentAmount t-esc="record.get_amount_value(record.amount, currency)"/>
+							</Payment>
+						</Payments>
+						<Note t-esc="record.memo"/>
+					</Receipt>
+
+					<Transmission>
+						<IssueMode t-esc="record.dfe_transmission_mode_id.shortcut"/>
+						<TransmitterTaxId t-att-CountryCode="record.company_id.dfe_transmitter_id.country_id.code" t-esc="record.company_id.dfe_transmitter_id.nif"/>
+						<Software>
+							<Code t-esc="record.company_id.software_code"/>
+							<Name t-esc="record.company_id.software_name"/>
+							<Version t-esc="record.company_id.software_version"/>
+						</Software>
+						<t t-if="record.dfe_transmission_mode_id.shortcut != '1'">
+							<Contingency>
+								<LedCode t-esc="record.journal_id.dfe_led_id.code"/>
+								<IssueDate t-esc="record.format_current_date()"/>
+								<IssueTime t-esc="record.get_current_time()"/>
+								<ReasonTypeCode t-esc="record.dfe_contingency_id.shortcut"/>
+								<ReasonDescription t-esc="record.dfe_contingency_description" />
+							</Contingency>
+						</t>
+					</Transmission>
+					<RepositoryCode t-esc="record.repository_pe.shortcut"/>
+				</Dfe>
+			</t>
+        </template>
+
+		<!-- ################################################# CREDIT NOTE INVOICE TEMPLATE ######################################## -->
+        <template id="account_credit_note_line_efatura_export">
+            <t t-set="line" t-value="line_values['line']"/>
+			<Line LineTypeCode="N">
+				<Id t-esc="line.id"/>
+				<Quantity UnitCode="EA" IsStandardUnitCode="true" t-esc="record.get_amount_value(line.quantity,currency)"/>
+				<Price t-esc="record.get_amount_invoice_line_price_unit(line.id, currency)"/>
+				<PriceExtension t-esc="record.get_amount_invoice_line_price_extension(line.id, currency)"/>
+				<Discount ValueType="P" t-esc="record.get_amount_value(line.discount, currency)"/>
+				<NetTotal t-esc="record.get_amount_value(line.price_subtotal, currency)"/>
+				<t t-foreach="line_values['tax_details']" t-as="tax_vals">
+					<t t-set="tax" t-value="tax_vals['tax']"/>
+					<Tax t-att-TaxTypeCode="tax.dfe_code_type_tax_id.shortcut">
+						<t t-if="tax.dfe_code_type_tax_id.shortcut == 'NA'">
+							<TaxExemptionReasonCode t-esc="line.dfe_reason_not_settlement_tax_id.shortcut"/>
+						</t>
+						<t t-else="">
+							<TaxPercentage t-esc="record.get_amount_value(tax.amount, currency)"/>
+						</t>
+					</Tax>
+				</t>
+				<Item>
+					<Description t-esc="line.product_id.name"/>
+					<EmitterIdentification t-esc="line.product_id.default_code"/>
+				</Item>
+			</Line>			
+        </template>
+	
+        <template id="account_credit_note_efatura_export">
+            <t t-set="currency" t-value="record.currency_id or record.company_currency_id"/>
+			<t t-translation="off">
+				<Dfe
+					xmlns="urn:cv:efatura:xsd:v1.0"
+					Version="1.0"
+					t-att-Id="record.code_uid"
+					DocumentTypeCode="5">
+					<CreditNote>
+						<LedCode t-esc="record.journal_id.dfe_led_id.code"/>
+						<Serie t-esc="record.dfe_serie"/>
+						<DocumentNumber t-esc="record.dfe_number"/>
+						<IssueDate t-esc="record.get_invoice_date(record.dfe_invoice_date)"/>
+						<IssueTime t-esc="record.get_invoice_time(record.dfe_invoice_date)"/>
+						<IssueReasonCode t-esc="record.dfe_reason_id.shortcut"/>
+						<EmitterParty>
+							<TaxId t-att-CountryCode="record.company_id.partner_id.country_id.code" t-esc="record.company_id.nif"/>
+							<Name t-esc="record.company_id.name"/>
+							<Address t-att-CountryCode="record.company_id.partner_id.country_id.code">
+								<AddressDetail t-esc="record.company_id.street"/>
+								<AddressCode t-esc="record.company_id.location_id.efatura_code"/>
+							</Address>
+							<Contacts>
+								<Telephone t-esc="record.get_dfe_phone_number(record.company_id.phone)"/>
+								<Mobilephone t-esc="record.get_dfe_phone_number(record.company_id.mobile)"/>
+								<Telefax t-esc="record.company_id.fax"/>
+								<Email t-esc="record.company_id.email"/>
+								<Website t-esc="record.company_id.website"/>
+							</Contacts>
+						</EmitterParty>
+						<t t-set="partner" t-value="record.commercial_partner_id"/>
+						<ReceiverParty>
+							<TaxId t-att-CountryCode="partner.country_id.code" t-esc="partner.nif"/>
+							<Name t-esc="partner.name"/>
+							<Address t-att-CountryCode="partner.country_id.code">
+								<AddressDetail t-esc="partner.street"/>
+								<t t-if="partner.country_id.code == 'CV'">
+									<AddressCode t-esc="partner.location_id.efatura_code"/>
+								</t>
+							</Address>
+							<Contacts>
+								<Telephone t-esc="record.get_dfe_phone_number(partner.phone)"/>
+								<Mobilephone t-esc="record.get_dfe_phone_number(partner.mobile)"/>
+								<Telefax t-esc="partner.fax"/>
+								<Email t-esc="partner.email"/>
+								<Website t-esc="partner.website"/>
+							</Contacts>
+						</ReceiverParty>
+						<Lines>
+							<t t-foreach="invoice_line_values" t-as="line_values">
+								<t t-call="account_edi_efatura.account_credit_note_line_efatura_export"/>
+							</t>
+						</Lines>
+						<Totals>
+							<PriceExtensionTotalAmount t-esc="record.get_amount_value(record.dfe_total_amount, currency)"/>
+							<DiscountTotalAmount t-esc="record.get_amount_value(record.discount_total, currency)"/>
+							<NetTotalAmount t-esc="record.get_amount_value(record.amount_untaxed, currency)"/>
+							<TaxTotalAmount t-esc="record.get_amount_value(record.amount_tax, currency)"/>
+							<PayableAmount t-esc="record.get_amount_value(record.amount_total, currency)"/>
+						</Totals>
+						<References>
+							<Reference>
+								<t t-if="record.is_old_document">
+									<FiscalDocument IsOldDocument="true" t-esc="record.get_old_invoice_number(record.reversed_entry_id.id)"/>
+								</t>
+								<t t-else="">
+									<FiscalDocument IsOldDocument="false" t-esc="record.reversed_entry_id.code_uid"/>
+								</t>
+							</Reference>
+						</References>
+						<Note t-esc="record.dfe_issue_reason"/>
+					</CreditNote>
+					<Transmission>
+						<IssueMode t-esc="record.dfe_transmission_mode_id.shortcut"/>
+						<TransmitterTaxId t-att-CountryCode="record.company_id.dfe_transmitter_id.country_id.code" t-esc="record.company_id.dfe_transmitter_id.nif"/>
+						<Software>
+							<Code t-esc="record.company_id.software_code"/>
+							<Name t-esc="record.company_id.software_name"/>
+							<Version t-esc="record.company_id.software_version"/>
+						</Software>
+						<t t-if="record.dfe_transmission_mode_id.shortcut != '1'">
+							<Contingency>
+								<LedCode t-esc="record.journal_id.dfe_led_id.code"/>
+								<IssueDate t-esc="record.format_current_date()"/>
+								<IssueTime t-esc="record.get_current_time()"/>
+								<ReasonTypeCode t-esc="record.dfe_contingency_id.shortcut"/>
+								<ReasonDescription t-esc="record.dfe_contingency_description" />
+							</Contingency>
+						</t>
+					</Transmission>
+					<RepositoryCode t-esc="record.repository_pe.shortcut"/>
+				</Dfe>
+			</t>
+        </template>
+
+		<!-- ################################################# DEBIT NOTE INVOICE TEMPLATE ######################################## -->
+        <template id="account_debit_note_line_efatura_export">
+            <t t-set="line" t-value="line_values['line']"/>
+			<Line LineTypeCode="N">
+				<Id t-esc="line.id"/>
+				<Quantity UnitCode="EA" IsStandardUnitCode="true" t-esc="record.get_amount_value(line.quantity,currency)"/>
+				<Price t-esc="record.get_amount_invoice_line_price_unit(line.id, currency)"/>
+				<PriceExtension t-esc="record.get_amount_invoice_line_price_extension(line.id, currency)"/>
+				<Discount ValueType="P" t-esc="record.get_amount_value(line.discount, currency)"/>
+				<NetTotal t-esc="record.get_amount_value(line.price_subtotal, currency)"/>
+				<t t-foreach="line_values['tax_details']" t-as="tax_vals">
+					<t t-set="tax" t-value="tax_vals['tax']"/>
+					<Tax t-att-TaxTypeCode="tax.dfe_code_type_tax_id.shortcut">
+						<t t-if="tax.dfe_code_type_tax_id.shortcut == 'NA'">
+							<TaxExemptionReasonCode t-esc="line.dfe_reason_not_settlement_tax_id.shortcut"/>
+						</t>
+						<t t-else="">
+							<TaxPercentage t-esc="record.get_amount_value(tax.amount, currency)"/>
+						</t>
+					</Tax>
+				</t>
+				<Item>
+					<Description t-esc="line.product_id.name"/>
+					<EmitterIdentification t-esc="line.product_id.default_code"/>
+				</Item>
+			</Line>			
+        </template>
+	
+        <template id="account_debit_note_efatura_export">
+            <t t-set="currency" t-value="record.currency_id or record.company_currency_id"/>
+			<t t-translation="off">
+				<Dfe
+					xmlns="urn:cv:efatura:xsd:v1.0"
+					Version="1.0"
+					t-att-Id="record.code_uid"
+					DocumentTypeCode="6">
+					<DebitNote>
+						<LedCode t-esc="record.journal_id.dfe_led_id.code"/>
+						<Serie t-esc="record.dfe_serie"/>
+						<DocumentNumber t-esc="record.dfe_number"/>
+						<IssueDate t-esc="record.get_invoice_date(record.dfe_invoice_date)"/>
+						<IssueTime t-esc="record.get_invoice_time(record.dfe_invoice_date)"/>
+						<IssueReasonCode t-esc="record.dfe_reason_id.shortcut"/>
+						<EmitterParty>
+							<TaxId t-att-CountryCode="record.company_id.partner_id.country_id.code" t-esc="record.company_id.nif"/>
+							<Name t-esc="record.company_id.name"/>
+							<Address t-att-CountryCode="record.company_id.partner_id.country_id.code">
+								<AddressDetail t-esc="record.company_id.street"/>
+								<AddressCode t-esc="record.company_id.location_id.efatura_code"/>
+							</Address>
+							<Contacts>
+								<Telephone t-esc="record.get_dfe_phone_number(record.company_id.phone)"/>
+								<Mobilephone t-esc="record.get_dfe_phone_number(record.company_id.mobile)"/>
+								<Telefax t-esc="record.company_id.fax"/>
+								<Email t-esc="record.company_id.email"/>
+								<Website t-esc="record.company_id.website"/>
+							</Contacts>
+						</EmitterParty>
+						<t t-set="partner" t-value="record.commercial_partner_id"/>
+						<ReceiverParty>
+							<TaxId t-att-CountryCode="partner.country_id.code" t-esc="partner.nif"/>
+							<Name t-esc="partner.name"/>
+							<Address t-att-CountryCode="partner.country_id.code">
+								<AddressDetail t-esc="partner.street"/>
+								<t t-if="partner.country_id.code == 'CV'">
+									<AddressCode t-esc="partner.location_id.efatura_code"/>
+								</t>
+							</Address>
+							<Contacts>
+								<Telephone t-esc="record.get_dfe_phone_number(partner.phone)"/>
+								<Mobilephone t-esc="record.get_dfe_phone_number(partner.mobile)"/>
+								<Telefax t-esc="partner.fax"/>
+								<Email t-esc="partner.email"/>
+								<Website t-esc="partner.website"/>
+							</Contacts>
+						</ReceiverParty>
+						<Lines>
+							<t t-foreach="invoice_line_values" t-as="line_values">
+								<t t-call="account_edi_efatura.account_debit_note_line_efatura_export"/>
+							</t>
+						</Lines>
+						<Totals>
+							<PriceExtensionTotalAmount t-esc="record.get_amount_value(record.dfe_total_amount, currency)"/>
+							<DiscountTotalAmount t-esc="record.get_amount_value(record.discount_total, currency)"/>
+							<NetTotalAmount t-esc="record.get_amount_value(record.amount_untaxed, currency)"/>
+							<TaxTotalAmount t-esc="record.get_amount_value(record.amount_tax, currency)"/>
+							<PayableAmount t-esc="record.get_amount_value(record.amount_total, currency)"/>
+						</Totals>
+						<References>
+							<Reference>
+								<t t-if="record.is_old_document">
+									<FiscalDocument IsOldDocument="true" t-esc="record.get_old_invoice_number(record.debit_origin_id.id)"/>
+								</t>
+								<t t-else="">
+									<FiscalDocument IsOldDocument="false" t-esc="record.debit_origin_id.code_uid"/>
+								</t>
+							</Reference>
+						</References>
+						<Note t-esc="record.dfe_issue_reason"/>
+					</DebitNote>
+					<Transmission>
+						<IssueMode t-esc="record.dfe_transmission_mode_id.shortcut"/>
+						<TransmitterTaxId t-att-CountryCode="record.company_id.dfe_transmitter_id.country_id.code" t-esc="record.company_id.dfe_transmitter_id.nif"/>
+						<Software>
+							<Code t-esc="record.company_id.software_code"/>
+							<Name t-esc="record.company_id.software_name"/>
+							<Version t-esc="record.company_id.software_version"/>
+						</Software>
+						<t t-if="record.dfe_transmission_mode_id.shortcut != '1'">
+							<Contingency>
+								<LedCode t-esc="record.journal_id.dfe_led_id.code"/>
+								<IssueDate t-esc="record.format_current_date()"/>
+								<IssueTime t-esc="record.get_current_time()"/>
+								<ReasonTypeCode t-esc="record.dfe_contingency_id.shortcut"/>
+								<ReasonDescription t-esc="record.dfe_contingency_description" />
+							</Contingency>
+						</t>
+					</Transmission>
+					<RepositoryCode t-esc="record.repository_pe.shortcut"/>
+				</Dfe>
+			</t>
+        </template>
+
+        <template id="efatura_event_export">
+			<t t-translation="off">
+				<Event t-att-Id="record.event_id" Version="1.0" t-att-EventTypeCode="record.event_type_code" xmlns="urn:cv:efatura:xsd:v1.0">
+					<EmitterTaxId t-att-CountryCode="record.company_id.partner_id.country_id.code" t-esc="record.company_id.nif"/>
+					<IssueDateTime t-esc="record.get_event_issue_datetime(record.event_issue_date)"/>
+					<IssueReasonDescription t-esc="record.event_reason_description"/>
+					<t t-if="record.event_type_code=='FDC'">
+						<t t-if="record.invoice_id">
+							<IUD t-esc="record.invoice_id.code_uid"/>
+						</t>
+						<t t-if="record.origin_payment_id">
+							<IUD t-esc="record.payment_id.code_uid"/>
+						</t>
+					</t>
+					<t t-if="record.event_type_code=='UDN'">
+						<t t-if="record.invoice_id">
+							<LedCode t-esc="record.invoice_id.journal_id.dfe_led_id.code"/>
+							<Serie t-esc="record.invoice_id.dfe_serie"/>
+							<DocumentTypeCode t-esc="record.invoice_id.journal_id.dfe_doc_type_code"/>
+							<DocumentNumberStart t-esc="record.invoice_id.dfe_number"/>
+							<DocumentNumberEnd t-esc="record.event_end_number"/>
+						</t>
+						<t t-if="record.origin_payment_id">
+							<LedCode t-esc="record.payment_id.journal_id.dfe_led_id.code"/>
+							<Serie t-esc="record.origin_payment_id.dfe_serie"/>
+							<DocumentTypeCode t-esc="record.origin_payment_id.journal_id.dfe_doc_type_code"/>
+							<DocumentNumberStart t-esc="record.origin_payment_id.dfe_number"/>
+							<DocumentNumberEnd t-esc="record.event_end_number"/>
+						</t>
+					</t>
+					<Transmission>
+						<IssueMode>1</IssueMode>
+						<TransmitterTaxId t-att-CountryCode="record.company_id.dfe_transmitter_id.country_id.code" t-esc="record.company_id.dfe_transmitter_id.nif"/>
+						<Software>
+							<Code t-esc="record.company_id.software_code"/>
+							<Name t-esc="record.company_id.software_name"/>
+							<Version t-esc="record.company_id.software_version"/>
+						</Software>
+					</Transmission>
+					<t t-if="record.invoice_id">
+						<RepositoryCode t-esc="record.repository_pe.shortcut"/>
+					</t>
+					<t t-if="record.origin_payment_id">
+						<RepositoryCode t-esc="record.repository_pe.shortcut"/>
+					</t>
+				</Event>
+			</t>
+        </template>
+
+        <template id="account_transport_document_line_efatura_export">
+			<Line LineTypeCode="N">
+				<Id t-esc="line.id"/>
+				<Quantity UnitCode="EA" IsStandardUnitCode="true" t-esc="record.get_amount_value(line.quantity,currency)"/>
+				<Price t-esc="record.get_amount_transport_line_price_unit(line.id, currency)"/>
+				<PriceExtension t-esc="record.get_amount_transport_line_price_extension(line.id, currency)"/>
+				<Discount ValueType="P" t-esc="record.get_amount_value(line.discount, currency)"/>
+				<NetTotal t-esc="record.get_amount_value(line.price_subtotal, currency)"/>
+				<t t-foreach="line.tax_ids" t-as="tax">
+					<Tax t-att-TaxTypeCode="tax.dfe_code_type_tax_id.shortcut">
+						<t t-if="tax.dfe_code_type_tax_id.shortcut == 'NA'">
+							<TaxExemptionReasonCode t-esc="line.dfe_reason_not_settlement_tax_id.shortcut"/>
+						</t>
+						<t t-else="">
+							<TaxPercentage t-esc="record.get_amount_value(tax.amount, currency)"/>
+						</t>
+					</Tax>
+				</t>
+				<Item>
+					<Description t-esc="line.product_id.name"/>
+					<EmitterIdentification t-esc="line.product_id.default_code"/>
+				</Item>
+			</Line>			
+        </template>
+		
+        <template id="account_transport_document_efatura_export">
+            <t t-set="currency" t-value="record.currency_id or record.company_currency_id"/>
+			<t t-translation="off">
+				<Dfe
+					xmlns="urn:cv:efatura:xsd:v1.0" Version="1.0" t-att-Id="record.code_uid" DocumentTypeCode="7">
+					<Transport>
+						<LedCode t-esc="record.dfe_document_led_id.code"/>
+						<Serie t-esc="record.dfe_serie"/>
+						<DocumentNumber t-esc="record.dfe_number"/>
+						<IssueDate t-esc="record.get_document_date(record.dfe_document_date)"/>
+						<IssueTime t-esc="record.get_document_time(record.dfe_document_date)"/>
+						<ReceiverTypeCode t-esc="record.receiver_type_code"/>
+						<TransportDocumentTypeCode t-esc="record.transport_document_type_code"/>
+						
+						<EmitterParty>
+							<TaxId t-att-CountryCode="record.company_id.partner_id.country_id.code" t-esc="record.company_id.nif"/>
+							<Name t-esc="record.company_id.name"/>
+							<Address t-att-CountryCode="record.company_id.partner_id.country_id.code">
+								<AddressDetail t-esc="record.company_id.street"/>
+								<AddressCode t-esc="record.company_id.location_id.efatura_code"/>
+							</Address>
+							<Contacts>
+								<Telephone t-esc="record.get_dfe_phone_number(record.company_id.phone)"/>
+								<Mobilephone t-esc="record.get_dfe_phone_number(record.company_id.mobile)"/>
+								<Telefax t-esc="record.company_id.fax"/>
+								<Email t-esc="record.company_id.email"/>
+								<Website t-esc="record.company_id.website"/>
+							</Contacts>
+						</EmitterParty>
+						<t t-set="receiver" t-value="record.partner_id"/>
+						<ReceiverParty>
+							<TaxId t-att-CountryCode="receiver.country_id.code" t-esc="receiver.nif"/>
+							<Name t-esc="receiver.name"/>
+							<Address t-att-CountryCode="receiver.country_id.code">
+								<AddressDetail t-esc="receiver.street"/>
+								<AddressCode t-esc="receiver.location_id.efatura_code"/>
+							</Address>
+							<Contacts>
+								<Telephone t-esc="record.get_dfe_phone_number(receiver.phone)"/>
+								<Mobilephone t-esc="record.get_dfe_phone_number(receiver.mobile)"/>
+								<Telefax t-esc="receiver.fax"/>
+								<Email t-esc="receiver.email"/>
+								<Website t-esc="receiver.website"/>
+							</Contacts>
+						</ReceiverParty>
+						<t t-set="transporter" t-value="record.transporter_id"/>
+						<TransportServiceProviderParty>
+							<TaxId t-att-CountryCode="transporter.country_id.code" t-esc="transporter.nif"/>
+							<Name t-esc="transporter.name"/>
+							<Address t-att-CountryCode="transporter.country_id.code">
+								<AddressDetail t-esc="transporter.street"/>
+								<AddressCode t-esc="transporter.location_id.efatura_code"/>
+							</Address>
+							<Contacts>
+								<Telephone t-esc="record.get_dfe_phone_number(transporter.phone)"/>
+								<Mobilephone t-esc="record.get_dfe_phone_number(transporter.mobile)"/>
+								<Telefax t-esc="transporter.fax"/>
+								<Email t-esc="transporter.email"/>
+								<Website t-esc="transporter.website"/>
+							</Contacts>
+						</TransportServiceProviderParty>
+						<Lines>
+							<t t-foreach="record.line_ids" t-as="line">
+								<t t-call="account_edi_efatura.account_transport_document_line_efatura_export"/>
+							</t>
+						</Lines>	
+						<TransportRoute>
+							<t t-foreach="record.route_ids" t-as="rec_route">
+								<TransportLocation>
+									<Address t-att-CountryCode="rec_route.partner_id.country_id.code">
+										<AddressDetail t-esc="rec_route.partner_id.street"/>
+										<AddressCode t-esc="rec_route.partner_id.location_id.efatura_code"/>
+									</Address>
+									<Duration>
+										<StartDate t-esc="record.get_document_date(rec_route.start_datetime)"/>
+										<StartTime t-esc="record.get_document_time(rec_route.start_datetime)"/>
+										<EndDate t-esc="record.get_document_date(rec_route.end_datetime)"/>
+										<EndTime t-esc="record.get_document_time(rec_route.end_datetime)"/>
+									</Duration>
+
+									<TransportModeCode t-esc="rec_route.transport_mode_code"/>
+
+									<VehicleRegistrationCode t-esc="rec_route.vehicle_registration_code"/>
+								</TransportLocation>
+							</t>
+						</TransportRoute>
+						
+						<Note t-esc="record.notes"/>
+					</Transport>
+					<Transmission>
+						<IssueMode t-esc="record.dfe_transmission_mode_id.shortcut"/>
+						<TransmitterTaxId t-att-CountryCode="record.company_id.dfe_transmitter_id.country_id.code" t-esc="record.company_id.dfe_transmitter_id.nif"/>
+						<Software>
+							<Code t-esc="record.company_id.software_code"/>
+							<Name t-esc="record.company_id.software_name"/>
+							<Version t-esc="record.company_id.software_version"/>
+						</Software>
+					</Transmission>
+					<RepositoryCode t-esc="record.repository_pe.shortcut"/>
+				</Dfe>
+			</t>
+        </template>
+
+		<!-- ################################################# RETURN NOTE INVOICE TEMPLATE ######################################## -->
+        <template id="account_return_note_line_efatura_export">
+            <t t-set="line" t-value="line_values['line']"/>
+			<Line LineTypeCode="N">
+				<Id t-esc="line.id"/>
+				<Quantity UnitCode="EA" IsStandardUnitCode="true" t-esc="record.get_amount_value(line.quantity,currency)"/>
+				<Price t-esc="record.get_amount_invoice_line_price_unit(line.id, currency)"/>
+				<PriceExtension t-esc="record.get_amount_invoice_line_price_extension(line.id, currency)"/>
+				<Discount ValueType="P" t-esc="record.get_amount_value(line.discount, currency)"/>
+				<NetTotal t-esc="record.get_amount_value(line.price_subtotal, currency)"/>
+				<t t-foreach="line_values['tax_details']" t-as="tax_vals">
+					<t t-set="tax" t-value="tax_vals['tax']"/>
+					<Tax t-att-TaxTypeCode="tax.dfe_code_type_tax_id.shortcut">
+						<t t-if="tax.dfe_code_type_tax_id.shortcut == 'NA'">
+							<TaxExemptionReasonCode t-esc="line.dfe_reason_not_settlement_tax_id.shortcut"/>
+						</t>
+						<t t-else="">
+							<TaxPercentage t-esc="record.get_amount_value(tax.amount, currency)"/>
+						</t>
+					</Tax>
+				</t>
+				<Item>
+					<Description t-esc="line.product_id.name"/>
+					<EmitterIdentification t-esc="line.product_id.default_code"/>
+				</Item>
+			</Line>			
+        </template>
+	
+        <template id="account_return_note_efatura_export">
+            <t t-set="currency" t-value="record.currency_id or record.company_currency_id"/>
+			<t t-translation="off">
+				<Dfe
+					xmlns="urn:cv:efatura:xsd:v1.0"
+					Version="1.0"
+					t-att-Id="record.code_uid"
+					DocumentTypeCode="8">
+					<ReturnNote>
+						<LedCode t-esc="record.journal_id.dfe_led_id.code"/>
+						<Serie t-esc="record.dfe_serie"/>
+						<DocumentNumber t-esc="record.dfe_number"/>
+						<IssueDate t-esc="record.get_invoice_date(record.dfe_invoice_date)"/>
+						<IssueTime t-esc="record.get_invoice_time(record.dfe_invoice_date)"/>
+						<IssueReasonCode t-esc="record.dfe_reason_id.shortcut"/>
+						<EmitterParty>
+							<TaxId t-att-CountryCode="record.company_id.partner_id.country_id.code" t-esc="record.company_id.nif"/>
+							<Name t-esc="record.company_id.name"/>
+							<Address t-att-CountryCode="record.company_id.partner_id.country_id.code">
+								<AddressDetail t-esc="record.company_id.street"/>
+								<AddressCode t-esc="record.company_id.location_id.efatura_code"/>
+							</Address>
+							<Contacts>
+								<Telephone t-esc="record.get_dfe_phone_number(record.company_id.phone)"/>
+								<Mobilephone t-esc="record.get_dfe_phone_number(record.company_id.mobile)"/>
+								<Telefax t-esc="record.company_id.fax"/>
+								<Email t-esc="record.company_id.email"/>
+								<Website t-esc="record.company_id.website"/>
+							</Contacts>
+						</EmitterParty>
+						<t t-set="partner" t-value="record.commercial_partner_id"/>
+						<ReceiverParty>
+							<TaxId t-att-CountryCode="partner.country_id.code" t-esc="partner.nif"/>
+							<Name t-esc="partner.name"/>
+							<Address t-att-CountryCode="partner.country_id.code">
+								<AddressDetail t-esc="partner.street"/>
+								<t t-if="partner.country_id.code == 'CV'">
+									<AddressCode t-esc="partner.location_id.efatura_code"/>
+								</t>
+							</Address>
+							<Contacts>
+								<Telephone t-esc="record.get_dfe_phone_number(partner.phone)"/>
+								<Mobilephone t-esc="record.get_dfe_phone_number(partner.mobile)"/>
+								<Telefax t-esc="partner.fax"/>
+								<Email t-esc="partner.email"/>
+								<Website t-esc="partner.website"/>
+							</Contacts>
+						</ReceiverParty>
+						<Lines>
+							<t t-foreach="invoice_line_values" t-as="line_values">
+								<t t-call="account_edi_efatura.account_return_note_line_efatura_export"/>
+							</t>
+						</Lines>
+						<Totals>
+							<PriceExtensionTotalAmount t-esc="record.get_amount_value(record.dfe_total_amount, currency)"/>
+							<DiscountTotalAmount t-esc="record.get_amount_value(record.discount_total, currency)"/>
+							<NetTotalAmount t-esc="record.get_amount_value(record.amount_untaxed, currency)"/>
+							<TaxTotalAmount t-esc="record.get_amount_value(record.amount_tax, currency)"/>
+							<PayableAmount t-esc="record.get_amount_value(record.amount_total, currency)"/>
+						</Totals>
+						<References>
+							<Reference>
+								<t t-if="record.is_old_document">
+									<FiscalDocument IsOldDocument="true" t-esc="record.get_old_invoice_number(record.reversed_entry_id.id)"/>
+								</t>
+								<t t-else="">
+									<FiscalDocument IsOldDocument="false" t-esc="record.reversed_entry_id.code_uid"/>
+								</t>
+							</Reference>
+						</References>
+						<Note t-esc="record.dfe_issue_reason"/>
+					</ReturnNote>
+					<Transmission>
+						<IssueMode t-esc="record.dfe_transmission_mode_id.shortcut"/>
+						<TransmitterTaxId t-att-CountryCode="record.company_id.dfe_transmitter_id.country_id.code" t-esc="record.company_id.dfe_transmitter_id.nif"/>
+						<Software>
+							<Code t-esc="record.company_id.software_code"/>
+							<Name t-esc="record.company_id.software_name"/>
+							<Version t-esc="record.company_id.software_version"/>
+						</Software>
+						<t t-if="record.dfe_transmission_mode_id.shortcut != '1'">
+							<Contingency>
+								<LedCode t-esc="record.journal_id.dfe_led_id.code"/>
+								<IssueDate t-esc="record.format_current_date()"/>
+								<IssueTime t-esc="record.get_current_time()"/>
+								<ReasonTypeCode t-esc="record.dfe_contingency_id.shortcut"/>
+								<ReasonDescription t-esc="record.dfe_contingency_description" />
+							</Contingency>
+						</t>
+					</Transmission>
+					<RepositoryCode t-esc="record.repository_pe.shortcut"/>
+				</Dfe>
+			</t>
+        </template>
+		
+    </data>
+</odoo>

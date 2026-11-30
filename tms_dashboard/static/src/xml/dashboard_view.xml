@@ -1,0 +1,603 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+
+    <t t-name="tms_dashboard.TMSDashboard">
+
+        <div class="o_tms_dashboard p-3">
+
+            <!-- =========================================================
+                 HEADER
+                 ========================================================= -->
+            <section class="dashboard_main_section mb-4">
+                <div class="row align-items-center">
+                    <div class="col-md-8">
+                        <h2 class="section-header">
+                            TMS Dashboard
+                        </h2>
+                    </div>
+                    <div class="col-md-4 text-end">
+                        <select
+                            class="form-select w-auto d-inline-block"
+                            t-on-change="onPeriodChange"
+                        >
+                            <option value="this_week">
+                                Esta Semana
+                            </option>
+                            <option value="this_month">
+                                Este Mês
+                            </option>
+                            <option value="this_quarter">
+                                Este Trimestre
+                            </option>
+                            <option value="this_year">
+                                Este Ano
+                            </option>
+                        </select>
+                    </div>
+                </div>
+                <hr/>
+            </section>
+
+            <!-- =========================================================
+                 1. KPIs
+                 ========================================================= -->
+            <section class="dashboard_main_section mb-4">
+                <div class="row">
+                    <div class="col-sm-12 col-md-3 mb-3">
+                        <div class="dashboard-card dashboard-card--guests card-shadow p-3 h-100">
+                            <div class="d-flex align-items-center">
+                                <div
+                                    class="dashboard-card__icon-container bg-mauve-light d-flex justify-content-center align-items-center rounded-circle me-3"
+                                    style="width: 50px; height: 50px;"
+                                >
+                                    <i class="fa fa-users text-mauve fa-lg"></i>
+                                </div>
+                                <div class="dashboard-card__details">
+                                    <h3 class="mb-0">
+                                        <t t-out="state.stats.guests"/>
+                                    </h3>
+                                    <h6 class="text-muted text-uppercase mt-1">
+                                        Total Guests
+                                    </h6>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-sm-12 col-md-3 mb-3">
+                        <div class="dashboard-card dashboard-card--reservations card-shadow p-3 h-100">
+                            <div class="d-flex align-items-center">
+                                <div
+                                    class="dashboard-card__icon-container bg-mauve-light d-flex justify-content-center align-items-center rounded-circle me-3"
+                                    style="width: 50px; height: 50px;"
+                                >
+                                    <i class="fa fa-globe text-mauve fa-lg"></i>
+                                </div>
+                                <div class="dashboard-card__details">
+                                    <h3 class="mb-0">
+                                        <t t-out="state.stats.reservations"/>
+                                    </h3>
+                                    <h6 class="text-muted text-uppercase mt-1">
+                                        Total Reservations
+                                    </h6>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-sm-12 col-md-3 mb-3">
+                        <div class="dashboard-card dashboard-card--stays card-shadow p-3 h-100">
+                            <div class="d-flex align-items-center">
+                                <div
+                                    class="dashboard-card__icon-container bg-mauve-light d-flex justify-content-center align-items-center rounded-circle me-3"
+                                    style="width: 50px; height: 50px;"
+                                >
+                                    <i class="fa fa-bed text-mauve fa-lg"></i>
+                                </div>
+                                <div class="dashboard-card__details">
+                                    <h3 class="mb-0">
+                                        <t t-out="state.stats.stays"/>
+                                    </h3>
+                                    <h6 class="text-muted text-uppercase mt-1">
+                                        Total Stays
+                                    </h6>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-sm-12 col-md-3 mb-3">
+                        <div class="dashboard-card dashboard-card--revenue card-shadow p-3 h-100">
+                            <div class="d-flex align-items-center">
+                                <div
+                                    class="dashboard-card__icon-container bg-mauve-light d-flex justify-content-center align-items-center rounded-circle me-3"
+                                    style="width: 50px; height: 50px;"
+                                >
+                                    <i class="fa fa-usd text-mauve fa-lg"></i>
+                                </div>
+                                <div class="dashboard-card__details">
+                                    <h3 class="mb-0">
+                                        <t t-out="state.stats.revenue"/>
+                                    </h3>
+                                    <h6 class="text-muted text-uppercase mt-1">
+                                        Total Revenue
+                                    </h6>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+
+            <!-- =========================================================
+                 2. TODAY
+                 ========================================================= -->
+            <section class="dashboard_main_section mb-4">
+                <div class="row">
+                    <div class="col-sm-12 col-md-3 mb-3">
+                        <div class="dashboard-card dashboard-card--guests-today card-shadow p-3 h-100">
+                            <div class="d-flex align-items-center">
+                                <div
+                                    class="dashboard-card__icon-container bg-mauve-light d-flex justify-content-center align-items-center rounded-circle me-3"
+                                    style="width: 50px; height: 50px;"
+                                >
+                                    <i class="fa fa-users text-mauve fa-lg"></i>
+                                </div>
+
+                                <div class="dashboard-card__details">
+                                    <h3 class="mb-0">
+                                        <t t-out="state.propertyStats.guests_today"/>
+                                    </h3>
+                                    <p class="text-muted mb-0">
+                                        Guests Today
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-sm-12 col-md-3 mb-3">
+                        <div class="dashboard-card dashboard-card--stays-today card-shadow p-3 h-100">
+                            <div class="d-flex align-items-center">
+                                <div
+                                    class="dashboard-card__icon-container bg-mauve-light d-flex justify-content-center align-items-center rounded-circle me-3"
+                                    style="width: 50px; height: 50px;"
+                                >
+                                    <i class="fa fa-bed text-mauve fa-lg"></i>
+                                </div>
+                                <div class="dashboard-card__details">
+                                    <h3 class="mb-0">
+                                        <t t-out="state.propertyStats.stays_today"/>
+                                    </h3>
+                                    <p class="text-muted mb-0">
+                                        Stays Today
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-sm-12 col-md-3 mb-3">
+                        <div class="dashboard-card dashboard-card--arrivals-today card-shadow p-3 h-100">
+                            <div class="d-flex align-items-center">
+                                <div
+                                    class="dashboard-card__icon-container bg-mauve-light d-flex justify-content-center align-items-center rounded-circle me-3"
+                                    style="width: 50px; height: 50px;"
+                                >
+                                    <i class="fa fa-sign-in text-mauve fa-lg"></i>
+                                </div>
+                                <div class="dashboard-card__details">
+                                    <h3 class="mb-0">
+                                        <t t-out="state.propertyStats.arrivals_today"/>
+                                    </h3>
+                                    <p class="text-muted mb-0">
+                                        Arrivals Today
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-sm-12 col-md-3 mb-3">
+                        <div class="dashboard-card dashboard-card--departures-today card-shadow p-3 h-100">
+                            <div class="d-flex align-items-center">
+                                <div
+                                    class="dashboard-card__icon-container bg-mauve-light d-flex justify-content-center align-items-center rounded-circle me-3"
+                                    style="width: 50px; height: 50px;"
+                                >
+                                    <i class="fa fa-road text-mauve fa-lg"></i>
+                                </div>
+                                <div class="dashboard-card__details">
+                                    <h3 class="mb-0">
+                                        <t t-out="state.propertyStats.departures_today"/>
+                                    </h3>
+                                    <p class="text-muted mb-0">
+                                        Departures Today
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- =========================================================
+                 3. ROOMS / OCCUPANCY
+                 ========================================================= -->
+            <t t-if="state.isManager">
+                <section class="dashboard_main_section mb-4">
+                    <div class="row">
+                        <!-- OCCUPANCY -->
+                        <div class="col-12 col-md-4 mb-3">
+                            <div class="chart-container card-shadow p-3 h-100">
+                                <h3 class="h5">
+                                    Occupancy Rate (%)
+                                </h3>
+                                <hr/>
+                                <div class="row text-center mt-4">
+                                    <div
+                                        class="col-6"
+                                        style="border-right: 1px solid #ced4da;"
+                                    >
+                                        <h6 class="text-muted fw-bold">
+                                            Rate
+                                        </h6>
+                                        <h1>
+                                            <b>
+                                                <t t-out="state.occupancyGoal[3]"/>
+                                                %
+                                            </b>
+                                        </h1>
+                                    </div>
+
+                                    <div class="col-6">
+                                        <h6 class="text-muted fw-bold">
+                                            Rooms
+                                        </h6>
+                                        <h1>
+                                            <b>
+                                                <t t-out="state.occupancyGoal[1]"/>
+                                            </b>
+                                        </h1>
+                                    </div>
+                                </div>
+								<!-- Substitua o bloco do Gauge no seu XML por este: -->
+								<div class="gauge gauge--liveupdate mt-4" style="height: 150px;">
+									<div class="gauge__container">
+										<div class="gauge__marker"></div>
+										<div class="gauge__background"></div>
+										<div class="gauge__center"></div>
+										<!-- O estilo de rotação é aplicado aqui -->
+										<div class="gauge__data" t-att-style="'transform: ' + gaugeRotationStyle"></div>
+										<div class="gauge__needle" t-att-style="'transform: ' + gaugeRotationStyle"></div>
+									</div>
+									<div class="gauge__labels mdl-typography__headline mt-2">
+										<span class="gauge__label--low"><b><t t-out="state.occupancyGoal[0]">0</t></b></span>
+										<span class="gauge__label--spacer"></span>
+										<span class="gauge__label--high"><b><t t-out="state.occupancyGoal[1]">0</t></b></span>
+									</div>
+								</div>
+
+                                <div class="row text-center mt-4">
+                                    <div class="col-12">
+                                        <h6 class="text-muted fw-bold">
+                                            Average length of stay
+                                        </h6>
+                                        <h3>
+                                            <b>
+                                                <t t-out="state.occupancyGoal[4]"/>
+                                                days
+                                            </b>
+                                        </h3>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- ROOMS -->
+                        <div class="col-12 col-md-8 mb-3">
+                            <div class="chart-container card-shadow p-3 h-100">
+                                <h3 class="h5">
+                                    Rooms Availability
+                                </h3>
+                                <hr/>
+                                <div class="table-responsive">
+                                    <table class="table table-hover align-middle">
+                                        <thead class="table-light">
+                                            <tr>
+                                                <th>Room</th>
+                                                <th>Type</th>
+                                                <th>Nº of Bookings</th>
+                                                <th>AVG Length of Stay</th>
+                                                <th>Status</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <t
+                                                t-foreach="state.roomsAvailability"
+                                                t-as="room"
+                                                t-key="room[0]"
+                                            >
+                                                <tr>
+                                                    <td>
+                                                        <t t-out="room[0]"/>
+                                                    </td>
+                                                    <td>
+                                                        <t t-out="room[1]"/>
+                                                    </td>
+                                                    <td>
+                                                        <t t-out="room[2]"/>
+                                                    </td>
+                                                    <td>
+                                                        <t t-out="room[3]"/>
+                                                    </td>
+                                                    <td>
+                                                        <i
+                                                            class="fa me-2"
+                                                            t-att-class="{
+                                                                'fa-circle text-success': room[4] === 'Available',
+                                                                'fa-circle text-warning': room[4] === 'Stop sale',
+                                                                'fa-minus text-secondary': room[4] === 'Not available',
+                                                                'fa-circle text-muted':
+                                                                    room[4] !== 'Available'
+                                                                    and room[4] !== 'Stop sale'
+                                                                    and room[4] !== 'Not available'
+                                                            }"
+                                                        ></i>
+                                                        <t t-out="room[4]"/>
+                                                    </td>
+                                                </tr>
+                                            </t>
+
+                                            <tr t-if="!state.roomsAvailability.length">
+                                                <td
+                                                    colspan="5"
+                                                    class="text-center text-muted"
+                                                >
+                                                    No data available
+                                                </td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- =====================================================
+                     4. CHARTS
+                     ===================================================== -->
+
+                <section class="dashboard_main_section mb-4">
+                    <div class="row">
+                        <div class="col-12 col-md-7 mb-3">
+                            <div class="chart-container card-shadow p-3">
+                                <h3 class="h5">
+                                    Occupancy Rate by Year (%)
+                                </h3>
+                                <hr/>
+                                <div
+                                    class="chart"
+                                    style="position: relative; height: 300px;"
+                                >
+                                    <canvas t-ref="canvasOccupancyYear"></canvas>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-md-5 mb-3">
+                            <div class="chart-container card-shadow p-3 mb-3">
+                                <h3 class="h5">
+                                    Occupancy Rate by Month (%)
+                                </h3>
+                                <hr/>
+                                <div
+                                    class="chart"
+                                    style="position: relative; height: 200px;"
+                                >
+                                    <canvas t-ref="canvasOccupancyMonth"></canvas>
+                                </div>
+                            </div>
+                            <div class="chart-container card-shadow p-3">
+                                <h3 class="h5">
+                                    Occupancy Rate by Week (%)
+                                </h3>
+                                <hr/>
+                                <div
+                                    class="chart"
+                                    style="position: relative; height: 200px;"
+                                >
+                                    <canvas t-ref="canvasOccupancyWeek"></canvas>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- BOOKING CHARTS -->
+                    <div class="row mt-3">
+                        <div class="col-12 col-md-4 mb-3">
+                            <div class="chart-container card-shadow p-3">
+                                <h3 class="h5">
+                                    Booking by Channel (%)
+                                </h3>
+                                <hr/>
+                                <div
+                                    class="graph_canvas"
+                                    style="position: relative; height: 250px;"
+                                >
+                                    <canvas t-ref="canvasBookingChannel"></canvas>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-md-4 mb-3">
+                            <div class="chart-container card-shadow p-3">
+                                <h3 class="h5">
+                                    Booking by Room Typology (%)
+                                </h3>
+                                <hr/>
+                                <div
+                                    class="graph_canvas"
+                                    style="position: relative; height: 250px;"
+                                >
+                                    <canvas t-ref="canvasBookingTypology"></canvas>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-md-4 mb-3">
+                            <div class="chart-container card-shadow p-3">
+                                <h3 class="h5">
+                                    Booking by Motive (%)
+                                </h3>
+                                <hr/>
+                                <div
+                                    class="graph_canvas"
+                                    style="position: relative; height: 250px;"
+                                >
+                                    <canvas t-ref="canvasBookingMotive"></canvas>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+					
+                    <!-- REVENUE -->
+                    <div class="row mt-3">
+                        <!-- TYPOLOGY -->
+                        <div class="col-12 col-md-4 mb-3">
+                            <div class="chart-container card-shadow p-3 h-100">
+                                <h3 class="h5">
+                                    Top Room Typology Revenue
+                                </h3>
+                                <hr/>
+                                <div class="table-responsive">
+                                    <table class="table table-hover align-middle">
+                                        <thead class="table-light">
+                                            <tr>
+                                                <th>Typology</th>
+                                                <th class="text-end">
+                                                    Revenue
+                                                </th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <t
+                                                t-foreach="state.topRevenueByRoomTypology"
+                                                t-as="row"
+                                                t-key="row[0]"
+                                            >
+                                                <tr>
+                                                    <td>
+                                                        <t t-out="row[0]"/>
+                                                    </td>
+                                                    <td class="text-end revenue_val">
+                                                        <t t-out="row[2]"/>
+                                                    </td>
+                                                </tr>
+                                            </t>
+                                            <tr t-if="!state.topRevenueByRoomTypology.length">
+                                                <td
+                                                    colspan="2"
+                                                    class="text-center text-muted"
+                                                >
+                                                    No data
+                                                </td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+						
+                        <!-- CONDITION -->
+                        <div class="col-12 col-md-4 mb-3">
+                            <div class="chart-container card-shadow p-3 h-100">
+                                <h3 class="h5">
+                                    Top Booking Room Conditions Revenue
+                                </h3>
+                                <hr/>
+                                <div class="table-responsive">
+                                    <table class="table table-hover align-middle">
+                                        <thead class="table-light">
+                                            <tr>
+                                                <th>Condition</th>
+                                                <th class="text-end">
+                                                    Revenue
+                                                </th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <t
+                                                t-foreach="state.topRevenueByRoomCondition"
+                                                t-as="row"
+                                                t-key="row[0]"
+                                            >
+                                                <tr>
+                                                    <td>
+                                                        <t t-out="row[0]"/>
+                                                    </td>
+                                                    <td class="text-end revenue_val">
+                                                        <t t-out="row[2]"/>
+                                                    </td>
+                                                </tr>
+                                            </t>
+                                            <tr t-if="!state.topRevenueByRoomCondition.length">
+                                                <td
+                                                    colspan="2"
+                                                    class="text-center text-muted"
+                                                >
+                                                    No data
+                                                </td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- PRICELIST -->
+                        <div class="col-12 col-md-4 mb-3">
+                            <div class="chart-container card-shadow p-3 h-100">
+                                <h3 class="h5">
+                                    Top Booking Price List Revenue
+                                </h3>
+                                <hr/>
+                                <div class="table-responsive">
+                                    <table class="table table-hover align-middle">
+                                        <thead class="table-light">
+                                            <tr>
+                                                <th>Price List</th>
+                                                <th class="text-end">
+                                                    Revenue
+                                                </th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <t
+                                                t-foreach="state.topRevenueByPricelist"
+                                                t-as="row"
+                                                t-key="row[0]"
+                                            >
+                                                <tr>
+                                                    <td>
+                                                        <t t-out="row[0]"/>
+                                                    </td>
+                                                    <td class="text-end revenue_val">
+                                                        <t t-out="row[2]"/>
+                                                    </td>
+                                                </tr>
+                                            </t>
+                                            <tr t-if="!state.topRevenueByPricelist.length">
+                                                <td
+                                                    colspan="2"
+                                                    class="text-center text-muted"
+                                                >
+                                                    No data
+                                                </td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </t>
+        </div>
+    </t>
+</templates>

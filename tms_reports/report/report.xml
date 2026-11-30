@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <record id="action_report_guests" model="ir.actions.report">
+        <field name="name">Guests Stats</field>
+        <field name="model">tms.guests.report.wizard</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">tms_reports.guests_report</field>
+        <field name="report_file">tms_reports.guests_report</field>
+        <field name="binding_model_id" ref="model_tms_guests_report_wizard" />
+        <field name="binding_type">report</field>
+    </record>
+
+    <record id="action_report_rooms" model="ir.actions.report">
+        <field name="name">Bookings by Rooms</field>
+        <field name="model">tms.rooms.report.wizard</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">tms_reports.rooms_report</field>
+        <field name="report_file">tms_reports.rooms_report</field>
+        <field name="binding_model_id" ref="model_tms_rooms_report_wizard" />
+        <field name="binding_type">report</field>
+    </record>
+
+    <record id="action_report_bookings" model="ir.actions.report">
+        <field name="name">Bookings by Rooms</field>
+        <field name="model">tms.bookings.report.wizard</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">tms_reports.bookings_report</field>
+        <field name="report_file">tms_reports.bookings_report</field>
+        <field name="binding_model_id" ref="model_tms_rooms_report_wizard" />
+        <field name="binding_type">report</field>
+    </record>
+
+    <record id="action_report_tourist_tax" model="ir.actions.report">
+        <field name="name">Tourist Tax</field>
+        <field name="model">tms.tourist.tax.report.wizard</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">tms_reports.tourist_tax</field>
+        <field name="report_file">tms_reports.tourist_tax</field>
+        <field name="binding_model_id" ref="model_tms_tourist_tax_report_wizard" />
+        <field name="binding_type">report</field>
+    </record>
+
+</odoo>

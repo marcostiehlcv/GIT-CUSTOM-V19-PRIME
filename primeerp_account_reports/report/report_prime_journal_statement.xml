@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+	<template id="report_prime_journal_statement">
+		<t t-call="web.html_container">
+			<t t-call="web.external_layout">
+				<t t-foreach="docs" t-as="o">
+					<div class="page">
+
+						<h2>Journal Statement</h2>
+
+						<div class="row mt32">
+							<div class="col-6">
+								<p>
+									<t t-if="o.date_from"><strong>Date from :</strong> <span t-field="o.date_from" t-options="{'widget': 'date'}"/><br/></t>
+									<t t-if="o.date_to"><strong>Date to :</strong> <span t-field="o.date_to" t-options="{'widget': 'date'}"/></t>
+								</p>
+								<t t-if="o.journal_ids"><p><strong>Journals:</strong> <span t-esc="o.get_journals_name()" /></p></t>
+								<br/>
+							</div>
+						</div>
+					</div>
+					<div class="page">
+						<t t-foreach="o.journal_ids" t-as="rec">
+							<p><strong><span t-field="rec.name" /></strong></p>
+
+							<table class="table table-sm table-reports">
+								<thead>
+									<tr>
+										<th width="10%">Date</th>
+										<th width="60%">Move</th>
+										<th width="10%" class="text-right">Amount Untaxed</th>
+										<th width="10%" class="text-right">Amount Tax</th>
+										<th width="10%" class="text-right">Total</th>
+									</tr>
+								</thead>
+								<tbody>
+									<t t-raw="o.get_journal_movements(rec.id)"/>
+								</tbody>
+							</table>
+							<p style="page-break-before:always;"> </p>
+						</t>
+					</div>						
+				</t>
+			</t>
+		</t>
+	</template>
+
+</odoo>

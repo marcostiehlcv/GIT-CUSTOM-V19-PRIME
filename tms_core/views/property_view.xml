@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+		<!-- PROPERTIES VIEWS -->
+        <record id="view_tms_property_tree" model="ir.ui.view">
+            <field name="name">tms.property.tree</field>
+            <field name="model">tms.property</field>
+            <field name="priority" eval="8" />
+            <field name="arch" type="xml">
+                <list string="Properties">
+                    <field name="name" />
+					<field name="property_type_id"/>
+					<field name="island_id" />
+					<field name="county_id" />
+                </list>
+            </field>
+        </record>
+		
+        <record id="view_tms_property_form" model="ir.ui.view">
+            <field name="name">tms.property.form</field>
+            <field name="model">tms.property</field>
+            <field name="priority" eval="8" />
+            <field name="arch" type="xml">
+                <form string="Property">
+					<header>
+						<button name="action_generate_api_key"
+								invisible="id == False or api_key != ''"
+								type="object" string="Generate API Key" class="oe_highlight" groups="base.group_system"/>
+					</header>
+                    <sheet>
+						<field name="image_1920" widget="image" class="oe_avatar" options="{'preview_image': 'image_128'}"/>
+		                <div class="oe_title">
+		                    <label for="name" class="oe_edit_only"/>
+		                    <h2><field name="name" placeholder="Property Name..."/></h2>
+		                </div>
+                        <notebook>
+                            <page name="general_information" string="General Information">
+                                <group name="general_detail">
+									<group>
+										<field name="ebusiness_id" />
+									</group>
+									<group>
+										<field name="property_type_id" />
+									</group>
+								</group>
+								<separator string="Location" colspan="4"/>
+								<group>
+									<group>
+										<field name="country_id"/>
+										<field name="county_id"/>
+										<field name="zone_id"/>
+									</group>
+									<group>
+										<field name="island_id"/>
+										<field name="parish_id"/>
+										<field name="place_id"/>
+									</group>
+								</group>
+                            </page>
+                            <page name="extras" string="Extras">
+                                <group>
+									<group>
+										<field name="number_stars"/>
+										<field name="number_beds"/>
+									</group>
+									<group>
+										<field name="number_rooms"/>
+										<field name="extra_bed" />
+									</group>
+                                </group>
+							</page>
+                            <page name="description" string="Description">
+								<separator string="Description" colspan="4"/>
+                                <group col="4" colspan="4">
+                                    <field name="description" nolabel="1" widget="html"/>
+                                </group>
+							</page>
+							<page name="rooms" string="Rooms">
+								<field name="room_line" colspan="4" nolabel="1">
+									<list string="Rooms">
+										<field name="name" />
+										<field name="room_type_id" />
+										<field name="capacity" />
+									</list>
+								</field>
+							</page>
+							<page name="pricelists" string="Pricelists">
+								<field name="pricelist_line" colspan="4" nolabel="1">
+									<list string="Pricelists">
+										<field name="name" />
+										<field name="start_date" />
+										<field name="end_date" />
+										<field name="online_pricelist" />
+								    </list>
+								    <form string="Pricelist">
+									  <sheet>
+										 <group col="4" colspan="4" name="general_detail">
+											<field name="name" />
+											<field name="start_date" />
+											<field name="end_date" />
+											<field name="currency_id" />
+											<field name="property_id" invisible="1" />
+										 </group>
+										 <notebook colspan="4">
+											<page name="items" string="Items">
+											   <group string="Items" name="items">
+												  <field name="item_ids" nolabel="1" context="{'default_property_id':property_id}">
+													 <list string="Items">
+														<field name="categ_id" />
+														<field name="max_adults" />
+														<field name="max_occupancy" />
+														<field name="fixed_price" />
+														<field name="additional_price" />
+													 </list>
+													 <form string="Item">
+														<group col="4">
+														   <field name="property_id" invisible="1" />
+														   <field name="applied_on" />
+														   <field name="categ_id" context="{'product_category_filter_by_property': True, 'property_id': property_id}" />
+														   <field name="max_adults" />
+														   <field name="max_occupancy" />
+														   <field name="fixed_price" />
+														   <field name="additional_price" />
+														</group>
+													 </form>
+												  </field>
+											   </group>
+											</page>
+											<page name="description" string="Pricelist Description">
+											   <group>
+												  <field name="pricelist_description" nolabel="1" colspan="4" widget="html" />
+											   </group>
+											</page>
+										 </notebook>
+									  </sheet>
+								   </form>
+								</field>
+							 </page>
+							<page name="amenities" string="Amenities">
+								<field name="amenities_ids" colspan="4" nolabel="1" domain="[('amenity_type','=','property')]" />
+							</page>
+                            <page name="policies" string="Policies">
+								<separator string="Policies PT" colspan="4"/>
+                                <group>
+									<field name="policies" nolabel="1" widget="html"/>
+                                </group>
+								<separator string="Policies EN" colspan="4"/>
+                                <group>
+									<field name="policies_en" nolabel="1" widget="html"/>
+                                </group>
+							</page>
+                            <page name="system" string="System">
+                                <group col="4" colspan="4">
+									<field name="sequence_code"/>
+									<field name="api_key"/>
+									<field name="company_id"/>
+                                </group>
+							</page>
+                        </notebook>
+                    </sheet>
+                    <!-- Chatter -->
+                    <chatter reload_on_attachment="True"/>
+                </form>
+            </field>
+        </record>
+		
+        <record id="view_tms_property_search" model="ir.ui.view">
+            <field name="name">tms.property.search</field>
+            <field name="model">tms.property</field>
+            <field name="arch" type="xml">
+                <search string="Property">
+                    <field name="name" />
+                    <field name="property_type_id" />
+                    <field name="country_id" />
+                    <field name="island_id" />
+                    <field name="county_id" />
+                    <field name="parish_id" />
+					<field name="api_key"/>
+                    <group>
+                        <filter name="property_type_id" string="Property Type" domain="" context="{'group_by':'property_type_id'}" />
+                        <filter name="country" string="Country" domain="" context="{'group_by':'country_id'}" />
+                        <filter name="island" string="Island" domain="" context="{'group_by':'island_id'}" />
+						<filter name="county_id" string="County" domain="" context="{'group_by':'county_id'}"/>
+						<filter name="parish_id" string="Parish" domain="" context="{'group_by':'parish_id'}"/>
+                    </group>
+                </search>
+            </field>
+        </record>
+		
+        <record model="ir.actions.act_window" id="act_open_tms_property_view">
+            <field name="name">Properties</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">tms.property</field>
+            <field name="view_mode">list,form</field>
+            <field name="search_view_id" ref="view_tms_property_search" />
+            <field name="domain">[]</field>
+            <field name="context">{}</field>
+        </record>
+        <record model="ir.actions.act_window.view" id="act_open_tms_property_view_form">
+            <field name="act_window_id" ref="act_open_tms_property_view" />
+            <field name="sequence" eval="20" />
+            <field name="view_mode">form</field>
+            <field name="view_id" ref="view_tms_property_form" />
+        </record>
+        <record model="ir.actions.act_window.view" id="act_open_tms_property_view_tree">
+            <field name="act_window_id" ref="act_open_tms_property_view" />
+            <field name="sequence" eval="10" />
+            <field name="view_mode">list</field>
+            <field name="view_id" ref="view_tms_property_tree" />
+        </record>
+		
+        <record model="ir.actions.act_window" id="act_open_tms_property_hotel_view">
+            <field name="name">Properties</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">tms.property</field>
+            <field name="view_mode">list,form</field>
+            <field name="search_view_id" ref="view_tms_property_search" />
+            <field name="domain">[]</field>
+            <field name="context">{}</field>
+        </record>
+        <record model="ir.actions.act_window.view" id="act_open_tms_property_hotel_view_form">
+            <field name="act_window_id" ref="act_open_tms_property_hotel_view" />
+            <field name="sequence" eval="20" />
+            <field name="view_mode">form</field>
+            <field name="view_id" ref="view_tms_property_form" />
+        </record>
+        <record model="ir.actions.act_window.view" id="act_open_tms_property_hotel_view_tree">
+            <field name="act_window_id" ref="act_open_tms_property_hotel_view" />
+            <field name="sequence" eval="10" />
+            <field name="view_mode">list</field>
+            <field name="view_id" ref="view_tms_property_tree" />
+        </record>
+		
+</odoo>

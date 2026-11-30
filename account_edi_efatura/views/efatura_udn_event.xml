@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <data>
+
+		<!-- EFATURA UDN EVENTS -->
+        <record id="view_account_efatura_udn_event_tree" model="ir.ui.view">
+            <field name="name">account.efatura.udn.event.tree</field>
+            <field name="model">account.efatura.udn.event</field>
+            <field name="priority" eval="8" />
+            <field name="arch" type="xml">
+                <list string="UDN Events" create="false" edit="false">
+                    <field name="event_id" />
+                    <field name="event_issue_date" />
+                    <field name="year" />
+                    <field name="led_id" />
+                    <field name="dfe_document_type_id" />
+                    <field name="event_start_number" />
+                    <field name="event_end_number" />
+                    <field name="state" />
+                </list>
+            </field>
+        </record>
+		
+        <record id="view_account_efatura_udn_event_form" model="ir.ui.view">
+            <field name="name">account.efatura.udn.event.form</field>
+            <field name="model">account.efatura.udn.event</field>
+            <field name="priority" eval="8" />
+            <field name="arch" type="xml">
+                <form string="UDN Event" create="false">
+                    <sheet>
+						<group col="4" colspan="4" name="general_detail">
+							<field name="event_id" />
+							<field name="event_issue_date" />
+							<field name="year" />
+							<field name="led_id" />
+							<field name="dfe_document_type_id" />
+							<field name="event_start_number" />
+							<field name="event_end_number" />
+							<field name="state" />
+							<field name="event_reason_description" />
+							<field name="message_source" />
+							<field name="message_type" />
+							<field name="message_datetime" />
+							<field name="message_code" />
+							<field name="message_description" />
+						</group>
+                    </sheet>
+                </form>
+            </field>
+        </record>
+		
+        <record id="view_account_efatura_udn_event_search" model="ir.ui.view">
+            <field name="name">account.efatura.udn.event.search</field>
+            <field name="model">account.efatura.udn.event</field>
+            <field name="priority" eval="8" />
+            <field name="arch" type="xml">
+                <search string="UDN Events">
+                    <field name="event_id" />
+                    <field name="event_issue_date" />
+                    <field name="year" />
+                    <field name="led_id" />
+                    <field name="dfe_document_type_id" />
+                    <field name="event_start_number" />
+                    <field name="event_end_number" />
+                    <field name="state" />
+                </search>
+            </field>
+        </record>
+
+        <record model="ir.actions.act_window" id="act_open_account_efatura_udn_event_view">
+            <field name="name">UDN Events</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">account.efatura.udn.event</field>
+            <field name="view_mode">list,form</field>
+            <field name="search_view_id" ref="view_account_efatura_udn_event_search" />
+            <field name="domain">[]</field>
+            <field name="context">{}</field>
+			<field name="help" type="html">
+              <p class="o_view_nocontent_smiling_face">
+                Add a new event.
+              </p>
+            </field>
+        </record>
+        <record model="ir.actions.act_window.view" id="act_open_account_efatura_udn_event_view_form">
+            <field name="act_window_id" ref="act_open_account_efatura_udn_event_view" />
+            <field name="sequence" eval="20" />
+            <field name="view_mode">form</field>
+            <field name="view_id" ref="view_account_efatura_udn_event_form" />
+        </record>
+        <record model="ir.actions.act_window.view" id="act_open_account_efatura_udn_event_view_tree">
+            <field name="act_window_id" ref="act_open_account_efatura_udn_event_view" />
+            <field name="sequence" eval="10" />
+            <field name="view_mode">list</field>
+            <field name="view_id" ref="view_account_efatura_udn_event_tree" />
+        </record>
+
+    </data>
+</odoo>

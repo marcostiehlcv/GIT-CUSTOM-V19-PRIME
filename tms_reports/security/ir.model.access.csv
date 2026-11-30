@@ -1,0 +1,6 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_tms_guests_report_wizard_hotel,name_tms_guests_report_hotel,model_tms_guests_report_wizard,tms_core.group_tms_hotel,1,1,1,1
+access_tms_rooms_report_wizard_hotel,name_tms_rooms_report_hotel,model_tms_rooms_report_wizard,tms_core.group_tms_hotel,1,1,1,1
+access_tms_bookings_report_wizard_hotel,name_tms_bookings_report_hotel,model_tms_bookings_report_wizard,tms_core.group_tms_hotel,1,1,1,1
+access_tms_tourist_tax_report_wizard_manager,tms_tourist_tax_report_wizard_manager,model_tms_tourist_tax_report_wizard,tms_core.group_tms_hotel,1,1,1,1
+

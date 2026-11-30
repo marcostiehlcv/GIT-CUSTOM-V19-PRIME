@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <record id="wizard_efatura_nif_search_form" model="ir.ui.view">
+            <field name="name">efatura.nif.search.form</field>
+            <field name="model">efatura.nif.search</field>
+            <field name="arch" type="xml">
+                <form string="Search NIF">
+					<group col="4">
+						<field name="nif" />
+						<field name="name" />
+					</group>
+					<group col="4" colspan="4">
+						<field name="search_nif_line" colspan="4" nolabel="1" create="0">
+							<list string="Search Results" edit="false" create="false">
+								<field name="tax_id" />
+								<field name="name" />
+								<field name="type_description" />
+							</list>
+						</field>
+					</group>
+                    <footer>
+                        <button string='Search' name="action_search_nif" type="object" class="btn-primary"/>
+                        <button string="Cancel" class="btn-secondary" special="cancel"/>
+                    </footer>
+               </form>
+            </field>
+        </record>
+
+		<record id="wizard_efatura_nif_search_action" model="ir.actions.act_window">
+			<field name="name">Search NIF</field>
+			<field name="res_model">efatura.nif.search</field>
+			<field name="view_mode">form</field>
+			<field name="target">new</field>
+		</record>
+
+    </data>
+</odoo>

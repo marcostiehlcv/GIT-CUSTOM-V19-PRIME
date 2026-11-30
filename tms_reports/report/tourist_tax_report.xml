@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <template id="tourist_tax">
+        <t t-call="web.html_container">
+            <t t-call="web.external_layout">
+                <div class="page">
+                    <div class="oe_structure" />
+                    <h2>Tourist Tax Report</h2>
+                    <br></br>
+                    Date from <b>
+                    <t t-esc="form_data['date_from']" />
+                </b> to <b>
+                <t t-esc="form_data['date_to']" />
+            </b>
+            <br></br>
+            <br></br>
+            <h5>Total of guests: <t t-esc="total_guests_data" />
+            </h5>
+            <h5>Grand Total of Tourist Tax (CVE): <t t-esc="total_tourist_tax_data" t-esc-options='{"widget": "monetary"}' />
+            </h5>
+            <br></br>
+            <h5>Bookings:</h5>
+            <table class="table">
+                <thead class="thead-dark">
+                    <tr>
+                        <th scope="col">Reservation No.</th>
+                        <th scope="col">Check-in</th>
+                        <th scope="col">Check-out</th>
+                        <th scope="col" class="text-center">Duration</th>
+                        <th scope="col" class="text-center">Guests</th>
+                        <th scope="col" class="text-right">Tourist Tax (CVE)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <t t-foreach="list_reservations" t-as="data">
+                        <tr>
+                            <td>
+                                <t t-esc="data['reservation_no']" />
+                            </td>
+                            <td>
+                                <span t-esc="data['checkin']" />
+                            </td>
+                            <td>
+                                <span t-esc="data['checkout']" />
+                            </td>
+                            <td class="text-center">
+                                <t t-esc="data['duration']" />
+                            </td>
+                            <td class="text-center">
+                                <t t-esc="data['totla_guest']" />
+                            </td>
+                            <td class="text-right">
+                                <t t-esc="data['tourist_tax_total']" t-esc-options='{"widget": "monetary"}' />
+                            </td>
+                        </tr>
+                    </t>
+                </tbody>
+            </table>
+            <br></br>
+        </div>
+        <div class="footer">
+            <br></br>
+            <div class="row" style="font-size: 13px;">
+                <div class="col-6" style="text-align: left;">
+                          Page <span class="page" />
+ of <span class="topage" />
+            </div>
+            <div class="col-6" style="text-align: right;">
+                          Report extracted from Prime TMS at
+                <span t-esc="time.strftime('%Y-%m-%d %H:%M:%S')" />
+            </div>
+        </div>
+    </div>
+</t>
+</t>
+</template>
+</odoo>

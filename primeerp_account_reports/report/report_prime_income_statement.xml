@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+	<template id="report_prime_account_income_statement">
+		<t t-call="web.html_container">
+			<t t-call="web.external_layout">
+				<t t-foreach="docs" t-as="o">
+					<div class="page">
+						<style>
+
+.table-dm {
+width: 100%;
+margin-bottom: 0.75rem;
+color: #212529;
+}
+
+.table-dm th,
+.table-dm td {
+padding: 0.75rem;
+vertical-align: top;
+}
+
+.table-dm th,
+.table-dm td,
+.table-dm thead th,
+.table-dm tbody + tbody {
+border: 0;
+}
+.table-dm thead th {
+font-size:100%;
+font-weight:bold;
+}
+.table-dm tbody td {
+font-size:90%;
+}
+						</style>
+						<h2>Income Statement</h2>
+
+						<div class="row mt32">
+							<div class="col-4">
+								<p>
+									<t t-if="o.start_date"><strong>Date from :</strong> <span t-field="o.start_date" t-options="{'widget': 'date'}"/><br/></t>
+									<t t-if="o.end_date"><strong>Date to :</strong> <span t-field="o.end_date" t-options="{'widget': 'date'}"/></t>
+								</p>
+							</div>
+						</div>
+					
+						<table class="table-dm" style="border:1px solid #000000;">
+							<thead style="border:1px solid #000000;font-size:100%;">
+								<tr>
+									<th width="60%" style="border-right:1px solid #000000;">Rubric</th>
+									<th width="10%" style="border-right:1px solid #000000;">Notes</th>
+									<th width="15%" class="text-right" style="border-right:1px solid #000000;">Period N</th>
+									<th width="15%" class="text-right">Period N-1</th>
+								</tr>
+							</thead>
+							<tbody>
+								<tr>
+									<td style="border-right:1px solid #000000;">Vendas e Prestação de serviços</td>
+									<td style="border-right:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;"><t t-esc="o.get_dm_data(o.start_date,o.end_date,'vendas_prestacao_servicos')"/></td>
+									<td class="text-right"></td>
+								</tr>
+								<tr>
+									<td style="border-right:1px solid #000000;">Subsídios à exploração</td>
+									<td style="border-right:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;"><t t-esc="o.get_dm_data(o.start_date,o.end_date,'subsidio_exploracao')"/></td>
+									<td class="text-right"></td>
+								</tr>
+								<tr>
+									<td style="border-right:1px solid #000000;">Ganhos/perdas imputados de subsidiárias, associadas e empreendimentos conjuntos</td>
+									<td style="border-right:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;"></td>
+									<td class="text-right"></td>
+								</tr>
+								<tr>
+									<td style="border-right:1px solid #000000;">Variação nos inventários da produção</td>
+									<td style="border-right:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;"><t t-esc="o.get_dm_data(o.start_date,o.end_date,'variacao_inventarios_producao')"/></td>
+									<td class="text-right"></td>
+								</tr>
+								<tr>
+									<td style="border-right:1px solid #000000;">Trabalhos para a própria entidade</td>
+									<td style="border-right:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;"><t t-esc="o.get_dm_data(o.start_date,o.end_date,'trabalhos_propria_entidade')"/></td>
+									<td class="text-right"></td>
+								</tr>
+								<tr>
+									<td style="border-right:1px solid #000000;">Custo das mercadorias vendidas e das matérias consumidas</td>
+									<td style="border-right:1px solid #000000;border-bottom:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;border-bottom:1px solid #000000;"></td>
+									<td class="text-right" style="border-bottom:1px solid #000000;"><t t-esc="o.get_dm_data(o.start_date,o.end_date,'gastos_mercadorias_vendidas_consumidas')"/></td>
+								</tr>
+								<tr>
+									<td class="text-right" style="border-right:1px solid #000000;"><strong>Resultado operacional bruto</strong></td>
+									<td style="border-right:1px solid #000000;border-bottom:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;border-bottom:1px solid #000000;"></td>
+									<td class="text-right" style="border-bottom:1px solid #000000;"></td>
+								</tr>
+								<tr>
+									<td style="border-right:1px solid #000000;">Fornecimentos e serviços externos</td>
+									<td style="border-right:1px solid #000000;border-bottom:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;border-bottom:1px solid #000000;"></td>
+									<td class="text-right" style="border-bottom:1px solid #000000;"></td>
+								</tr>
+								<tr>
+									<td class="text-right" style="border-right:1px solid #000000;"><strong>Valor acrescentado bruto</strong></td>
+									<td style="border-right:1px solid #000000;border-bottom:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;border-bottom:1px solid #000000;"></td>
+									<td class="text-right" style="border-bottom:1px solid #000000;"></td>
+								</tr>
+								<tr>
+									<td style="border-right:1px solid #000000;">Gastos com o pessoal</td>
+									<td style="border-right:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;"></td>
+									<td class="text-right"></td>
+								</tr>
+								<tr>
+									<td style="border-right:1px solid #000000;">Imparidade de inventários (perdas/reversões)</td>
+									<td style="border-right:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;"></td>
+									<td class="text-right"></td>
+								</tr>
+								<tr>
+									<td style="border-right:1px solid #000000;">Imparidade de dívidas a receber (perdas/reversões)</td>
+									<td style="border-right:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;"></td>
+									<td class="text-right"></td>
+								</tr>
+								<tr>
+									<td style="border-right:1px solid #000000;">Provisões (aumentos/reduções)</td>
+									<td style="border-right:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;"></td>
+									<td class="text-right"></td>
+								</tr>
+								<tr>
+									<td style="border-right:1px solid #000000;">Imparidade de investimentos não depreciáveis/amortizáveis (perdas/reversões)</td>
+									<td style="border-right:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;"></td>
+									<td class="text-right"></td>
+								</tr>
+								<tr>
+									<td style="border-right:1px solid #000000;">Aumentos/reduções de justo valor</td>
+									<td style="border-right:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;"></td>
+									<td class="text-right"></td>
+								</tr>
+								<tr>
+									<td style="border-right:1px solid #000000;">Outros rendimentos e ganhos</td>
+									<td style="border-right:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;"></td>
+									<td class="text-right"></td>
+								</tr>
+								<tr>
+									<td style="border-right:1px solid #000000;">Outros gastos e perdas</td>
+									<td style="border-right:1px solid #000000;border-bottom:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;border-bottom:1px solid #000000;"></td>
+									<td class="text-right" style="border-bottom:1px solid #000000;"></td>
+								</tr>
+								<tr>
+									<td class="text-right" style="border-right:1px solid #000000;"><strong>Resultado antes de depreciações, gastos de financiamento e impostos</strong></td>
+									<td style="border-right:1px solid #000000;border-bottom:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;border-bottom:1px solid #000000;"></td>
+									<td class="text-right" style="border-bottom:1px solid #000000;"></td>
+								</tr>
+								<tr>
+									<td style="border-right:1px solid #000000;">Gastos/reversões de depreciação e de amortização</td>
+									<td style="border-right:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;"></td>
+									<td class="text-right"></td>
+								</tr>
+								<tr>
+									<td style="border-right:1px solid #000000;">Imparidade de investimentos depreciáveis/amortizáveis (perdas/reversões)</td>
+									<td style="border-right:1px solid #000000;border-bottom:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;border-bottom:1px solid #000000;"></td>
+									<td class="text-right" style="border-bottom:1px solid #000000;"></td>
+								</tr>
+								<tr>
+									<td class="text-right" style="border-right:1px solid #000000;"><strong>Resultado operacional (antes de gastos de financiamento e impostos)</strong></td>
+									<td style="border-right:1px solid #000000;border-bottom:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;border-bottom:1px solid #000000;"></td>
+									<td class="text-right" style="border-bottom:1px solid #000000;"></td>
+								</tr>
+								<tr>
+									<td style="border-right:1px solid #000000;">Juros e rendimentos similares obtidos</td>
+									<td style="border-right:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;"></td>
+									<td class="text-right"></td>
+								</tr>
+								<tr>
+									<td style="border-right:1px solid #000000;">Juros e gastos similares suportados</td>
+									<td style="border-right:1px solid #000000;border-bottom:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;border-bottom:1px solid #000000;"></td>
+									<td class="text-right" style="border-bottom:1px solid #000000;"></td>
+								</tr>
+								<tr>
+									<td class="text-right" style="border-right:1px solid #000000;"><strong>Resultado antes de impostos</strong></td>
+									<td style="border-right:1px solid #000000;border-bottom:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;border-bottom:1px solid #000000;"></td>
+									<td class="text-right" style="border-bottom:1px solid #000000;"></td>
+								</tr>
+								<tr>
+									<td style="border-right:1px solid #000000;">Imposto sobre o rendimento do período</td>
+									<td style="border-right:1px solid #000000;border-bottom:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;border-bottom:1px solid #000000;"></td>
+									<td class="text-right" style="border-bottom:1px solid #000000;"></td>
+								</tr>
+								<tr>
+									<td class="text-right" style="border-right:1px solid #000000;"><strong>Resultado líquido do período</strong></td>
+									<td style="border-right:1px solid #000000;"></td>
+									<td class="text-right" style="border-right:1px solid #000000;"></td>
+									<td class="text-right"></td>
+								</tr>
+							</tbody>
+						</table>
+
+					</div>						
+				</t>
+			</t>
+		</t>
+	</template>
+</odoo>

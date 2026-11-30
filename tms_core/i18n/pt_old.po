@@ -1,0 +1,2761 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* tms_core
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 17.0-20240628\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-01-12 10:11+0000\n"
+"PO-Revision-Date: 2025-01-12 10:11+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: tms_core
+#: model:ir.model.fields.selection,name:tms_core.selection__product_pricelist_item__applied_on__2_product_category
+msgid " Product Category"
+msgstr "Categoria de Artigo"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__product_variant_count
+msgid "# Product Variants"
+msgstr "# Variantes de Produtos"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__task_count
+msgid "# Tasks"
+msgstr "# Tarefas"
+
+#. module: tms_core
+#: model:ir.model.fields,help:tms_core.field_tms_property__type
+msgid ""
+"- Contact: Use this to organize the contact details of employees of a given company (e.g. CEO, CFO, ...).\n"
+"- Invoice Address: Preferred address for all invoices. Selected by default when you invoice an order that belongs to this company.\n"
+"- Delivery Address: Preferred address for all deliveries. Selected by default when you deliver an order that belongs to this company.\n"
+"- Other: Other address for the company (e.g. subsidiary, ...)"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields.selection,name:tms_core.selection__tms_ebusiness_contract__adherence__1
+msgid "1 Year Minimum"
+msgstr "Mínimo de 1 Ano"
+
+#. module: tms_core
+#: model:ir.model.fields.selection,name:tms_core.selection__tms_ebusiness_contract__adherence__2
+msgid "2 Years Minimum"
+msgstr "Mínimo de 2 Anos"
+
+#. module: tms_core
+#: model:ir.model.fields.selection,name:tms_core.selection__tms_ebusiness_contract__adherence__3
+msgid "3 Years Minimum"
+msgstr "Mínimo de 3 Anos"
+
+#. module: tms_core
+#: model:ir.model.fields,help:tms_core.field_tms_room__description_sale
+msgid ""
+"A description of the Product that you want to communicate to your customers."
+" This description will be copied to every Sales Order, Delivery Order and "
+"Customer Invoice/Credit Note"
+msgstr "Fatura/Nota de Crédito de Cliente"
+
+#. module: tms_core
+#: model:ir.model.fields,help:tms_core.field_tms_room__detailed_type
+msgid ""
+"A storable product is a product for which you manage stock. The Inventory app has to be installed.\n"
+"A consumable product is a product for which stock is not managed.\n"
+"A service is a non-material product you provide."
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__api_key
+msgid "API Key"
+msgstr "Chave API"
+
+#. module: tms_core
+#: model:tms.entity.type,name:tms_core.entity_type_accommodation
+msgid "Accommodation"
+msgstr "Alojamento"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__property_account_payable_id
+msgid "Account Payable"
+msgstr "Conta a Pagar"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__property_account_receivable_id
+msgid "Account Receivable"
+msgstr "Conta a Receber"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__account_tag_ids
+msgid "Account Tags"
+msgstr "Etiquetas Conta"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_ebusiness__message_needaction
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__message_needaction
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__message_needaction
+msgid "Action Needed"
+msgstr "Ação Necessária"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__active
+msgid "Active"
+msgstr "Ativo"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__active_lang_count
+msgid "Active Lang Count"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__activity_ids
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__activity_ids
+msgid "Activities"
+msgstr "Atividades"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__activity_exception_decoration
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__activity_state
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__activity_state
+msgid "Activity State"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__activity_type_icon
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__activity_type_icon
+msgid "Activity Type Icon"
+msgstr ""
+
+#. module: tms_core
+#: model_terms:ir.actions.act_window,help:tms_core.act_open_tms_amenity_view
+msgid "Add a new led."
+msgstr "Adicionar novo LED"
+
+#. module: tms_core
+#: model_terms:ir.actions.act_window,help:tms_core.act_open_tms_room_type_view
+msgid "Add a new room type."
+msgstr "Adicionar nova tipologia de quarto"
+
+#. module: tms_core
+#: model_terms:ir.actions.act_window,help:tms_core.act_open_tms_room_view
+msgid "Add a new room."
+msgstr "Adicionar novo quarto"
+
+#. module: tms_core
+#: model_terms:ir.actions.act_window,help:tms_core.act_open_tms_service_type_view
+msgid "Add a new service type."
+msgstr "Adicionar novo tipo de serviço"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_product_pricelist_item__additional_price
+msgid "Additional Price"
+msgstr "Preço Adicional"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_product_pricelist_item__additional_price_euros
+msgid "Additional Price (Euros)"
+msgstr "Preço Adicional (Euros)"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__additional_product_tag_ids
+msgid "Additional Product Tags"
+msgstr "Etiquetas de Produto Adicionais"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__additional_info
+msgid "Additional info"
+msgstr "Informação adicional"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_ebusiness_contact__address
+msgid "Address"
+msgstr "Morada"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__type
+msgid "Address Type"
+msgstr "Tipo de Endereço"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_ebusiness_contract__adherence
+msgid "Adherence"
+msgstr "Adesão"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__all_product_tag_ids
+msgid "All Product Tag"
+msgstr "Todas as etiquetas de produto"
+
+#. module: tms_core
+#: model:ir.model.fields,help:tms_core.field_tms_property__lang
+msgid ""
+"All the emails and documents sent to this contact will be translated in this"
+" language."
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__altitude
+msgid "Altitude"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.actions.act_window,name:tms_core.act_open_tms_amenity_view
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__amenities_ids
+#: model:ir.ui.menu,name:tms_core.menu_tms_amenities_sub
+#: model_terms:ir.ui.view,arch_db:tms_core.view_tms_amenity_search
+#: model_terms:ir.ui.view,arch_db:tms_core.view_tms_amenity_tree
+#: model_terms:ir.ui.view,arch_db:tms_core.view_tms_property_form
+#: model_terms:ir.ui.view,arch_db:tms_core.view_tms_room_form
+msgid "Amenities"
+msgstr "Amenidades"
+
+#. module: tms_core
+#: model:ir.model,name:tms_core.model_tms_amenity
+#: model_terms:ir.ui.view,arch_db:tms_core.view_tms_amenity_form
+msgid "Amenity"
+msgstr "Amenidade"
+
+#. module: tms_core
+#: model:tms.entity.type,name:tms_core.entity_type_accommodation_2
+msgid "Aparthotel"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_product_pricelist_item__applied_on
+msgid "Apply On"
+msgstr "Aplicar Em"
+
+#. module: tms_core
+#: model:ir.model.fields.selection,name:tms_core.selection__tms_ebusiness__state__approved
+msgid "Approved"
+msgstr "Aprovado"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_ebusiness__message_attachment_count
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__message_attachment_count
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__message_attachment_count
+msgid "Attachment Count"
+msgstr "Nº Anexos"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__product_template_attribute_value_ids
+msgid "Attribute Values"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields.selection,name:tms_core.selection__tms_room__status__available
+msgid "Available"
+msgstr "Disponível"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__avatar_1920
+msgid "Avatar"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__avatar_1024
+msgid "Avatar 1024"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__avatar_128
+msgid "Avatar 128"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__avatar_256
+msgid "Avatar 256"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__avatar_512
+msgid "Avatar 512"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__bank_account_count
+msgid "Bank"
+msgstr "Banco"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__bank_ids
+msgid "Banks"
+msgstr "Bancos"
+
+#. module: tms_core
+#: model:tms.entity.type,name:tms_core.entity_type_catering_1
+msgid "Bar"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__barcode
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__barcode
+msgid "Barcode"
+msgstr "Código de Barras"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__is_blacklisted
+msgid "Blacklist"
+msgstr "Lista Negra"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__mobile_blacklisted
+msgid "Blacklisted Phone Is Mobile"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__phone_blacklisted
+msgid "Blacklisted Phone is Phone"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__message_bounce
+msgid "Bounce"
+msgstr ""
+
+#. module: tms_core
+#: model:tms.entity.type,name:tms_core.entity_type_accommodation_3
+msgid "Boutique Hotel"
+msgstr ""
+
+#. module: tms_core
+#: model:tms.entity.type,name:tms_core.entity_type_catering_2
+msgid "Cafe"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__can_image_1024_be_zoomed
+msgid "Can Image 1024 be zoomed"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__can_publish
+msgid "Can Publish"
+msgstr "Pode publicar"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__can_image_variant_1024_be_zoomed
+msgid "Can Variant Image 1024 be zoomed"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__purchase_ok
+msgid "Can be Purchased"
+msgstr "Pode ser comprado"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__sale_ok
+msgid "Can be Sold"
+msgstr "Pode ser vendido"
+
+#. module: tms_core
+#: model_terms:ir.ui.view,arch_db:tms_core.view_tms_create_company_property_wizard
+msgid "Cancel"
+msgstr "Cancelar"
+
+#. module: tms_core
+#: model:ir.model.fields.selection,name:tms_core.selection__tms_ebusiness__state__cancel
+msgid "Cancelled"
+msgstr "Cancelado"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__capacity
+msgid "Capacity"
+msgstr "Capacidade"
+
+#. module: tms_core
+#: model:tms.entity.type,name:tms_core.entity_type_catering
+msgid "Catering"
+msgstr "Restauração"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__certifications_count
+msgid "Certifications Count"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__channel_ids
+msgid "Channels"
+msgstr "Canais"
+
+#. module: tms_core
+#: model:ir.model.fields,help:tms_core.field_tms_property__is_company
+msgid "Check if the contact is a company, otherwise it is a person"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,help:tms_core.field_tms_property__employee
+msgid "Check this box if this contact is an Employee."
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__city
+msgid "City"
+msgstr "Cidade"
+
+#. module: tms_core
+#: model_terms:ir.actions.act_window,help:tms_core.act_open_product_pricelist_tms_view
+msgid "Click to add new Pricelist."
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_amenity__code
+#: model:ir.model.fields,field_description:tms_core.field_tms_entity_type__code
+msgid "Code"
+msgstr "Código"
+
+#. module: tms_core
+#: model:ir.model.fields,help:tms_core.field_tms_property__peppol_eas
+msgid ""
+"Code used to identify the Endpoint for BIS Billing 3.0 and its derivatives.\n"
+"             List available at https://docs.peppol.eu/poacc/billing/3.0/codelist/eas/"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__color
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__color
+msgid "Color Index"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__combination_indices
+msgid "Combination Indices"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__commercial_partner_id
+msgid "Commercial Entity"
+msgstr "Entidade Comercial"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__ref_company_ids
+msgid "Companies that refers to partner"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_product_pricelist__company_id
+#: model:ir.model.fields,field_description:tms_core.field_tms_create_company_property_wizard__company_id
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__company_id
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__company_id
+msgid "Company"
+msgstr "Empresa"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__certifications_company_count
+msgid "Company Certifications Count"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__company_registry
+msgid "Company ID"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_create_company_property_wizard__company_location_id
+msgid "Company Location"
+msgstr "Localização da Empresa"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_create_company_property_wizard__company_nif
+msgid "Company NIF"
+msgstr "NIF da Empresa"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_create_company_property_wizard__company_name
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__company_name
+msgid "Company Name"
+msgstr "Nome da Empresa"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__commercial_company_name
+msgid "Company Name Entity"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__company_type
+msgid "Company Type"
+msgstr "Tipo de Empresa"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_create_company_property_wizard__company_vat
+msgid "Company VAT"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__partner_gid
+msgid "Company database ID"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__contact_address
+msgid "Complete Address"
+msgstr "Endereço Completo"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__complete_name
+msgid "Complete Name"
+msgstr "Nome Completo"
+
+#. module: tms_core
+#: model:ir.model.fields.selection,name:tms_core.selection__tms_ebusiness__state__conceived
+msgid "Conceived"
+msgstr "Concebido"
+
+#. module: tms_core
+#: model:ir.ui.menu,name:tms_core.menu_tms_prime_hotel_configuration
+#: model:ir.ui.menu,name:tms_core.menu_tms_prime_hotel_management_configuration
+msgid "Configuration"
+msgstr "Configuração"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__child_ids
+msgid "Contact"
+msgstr "Contato"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_ebusiness__contacts_line
+#: model_terms:ir.ui.view,arch_db:tms_core.view_tms_ebusiness_form
+msgid "Contacts"
+msgstr "Contatos"
+
+#. module: tms_core
+#: model_terms:ir.ui.view,arch_db:tms_core.view_tms_ebusiness_form
+msgid "Contract"
+msgstr "Contrato"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_ebusiness_contract__contract_date
+msgid "Contract Date"
+msgstr "Data do Contrato"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_ebusiness_contract__contract_number
+msgid "Contract Number"
+msgstr "Nº Contrato"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_ebusiness__contract_line
+#: model_terms:ir.ui.view,arch_db:tms_core.view_tms_ebusiness_form
+msgid "Contracts"
+msgstr "Contratos"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__standard_price
+msgid "Cost"
+msgstr "Custo"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__cost_currency_id
+msgid "Cost Currency"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,help:tms_core.field_tms_property__message_bounce
+msgid "Counter of the number of bounced emails for this contact"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_ebusiness__country_id
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__country_id
+#: model_terms:ir.ui.view,arch_db:tms_core.view_tms_ebusiness_search
+#: model_terms:ir.ui.view,arch_db:tms_core.view_tms_property_search
+msgid "Country"
+msgstr "País"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__country_code
+msgid "Country Code"
+msgstr "Código País"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_ebusiness__county_id
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__county_id
+#: model_terms:ir.ui.view,arch_db:tms_core.view_tms_ebusiness_search
+#: model_terms:ir.ui.view,arch_db:tms_core.view_tms_property_search
+msgid "County"
+msgstr "Concelho"
+
+#. module: tms_core
+#: model_terms:ir.ui.view,arch_db:tms_core.view_tms_create_company_property_wizard
+msgid "Create"
+msgstr "Criar"
+
+#. module: tms_core
+#: model:ir.model.fields.selection,name:tms_core.selection__tms_create_company_property_wizard__company_mode__create
+msgid "Create Company"
+msgstr "Criar Empresa"
+
+#. module: tms_core
+#. odoo-python
+#: code:addons/tms_core/models/ebusiness.py:0
+#: model_terms:ir.ui.view,arch_db:tms_core.view_tms_create_company_property_wizard
+#, python-format
+msgid "Create Company and Property"
+msgstr "Criar Empresa e Empreendimento"
+
+#. module: tms_core
+#: model:ir.model,name:tms_core.model_tms_create_company_property_wizard
+msgid "Create Company for Property Wizard"
+msgstr "Assistente para Criar Empresa de Empreendimento"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_create_company_property_wizard__company_mode
+msgid "Create Company?"
+msgstr "Criar Empresa?"
+
+#. module: tms_core
+#: model_terms:ir.ui.view,arch_db:tms_core.view_tms_ebusiness_form
+msgid "Create Property"
+msgstr "Criar Empreendimento"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_amenity__create_uid
+#: model:ir.model.fields,field_description:tms_core.field_tms_create_company_property_wizard__create_uid
+#: model:ir.model.fields,field_description:tms_core.field_tms_ebusiness__create_uid
+#: model:ir.model.fields,field_description:tms_core.field_tms_ebusiness_contact__create_uid
+#: model:ir.model.fields,field_description:tms_core.field_tms_ebusiness_contract__create_uid
+#: model:ir.model.fields,field_description:tms_core.field_tms_entity_type__create_uid
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__create_uid
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__create_uid
+#: model:ir.model.fields,field_description:tms_core.field_tms_room_image__create_uid
+msgid "Created by"
+msgstr "Criado por"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_amenity__create_date
+#: model:ir.model.fields,field_description:tms_core.field_tms_create_company_property_wizard__create_date
+#: model:ir.model.fields,field_description:tms_core.field_tms_ebusiness__create_date
+#: model:ir.model.fields,field_description:tms_core.field_tms_ebusiness_contact__create_date
+#: model:ir.model.fields,field_description:tms_core.field_tms_ebusiness_contract__create_date
+#: model:ir.model.fields,field_description:tms_core.field_tms_entity_type__create_date
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__create_date
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__create_date
+#: model:ir.model.fields,field_description:tms_core.field_tms_room_image__create_date
+msgid "Created on"
+msgstr "Criado em"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__credit_limit
+msgid "Credit Limit"
+msgstr "Limite de Crédito"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__credit_to_invoice
+msgid "Credit To Invoice"
+msgstr "Crédito a Faturar"
+
+#. module: tms_core
+#: model:ir.model.fields,help:tms_core.field_tms_property__credit_limit
+msgid "Credit limit specific to this partner."
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__currency_id
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__currency_id
+msgid "Currency"
+msgstr "Moeda"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__property_payment_term_id
+msgid "Customer Payment Terms"
+msgstr "Termos de Pagamento do Cliente"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__customer_rank
+msgid "Customer Rank"
+msgstr "Classificação do cliente"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__partner_ref
+msgid "Customer Ref"
+msgstr "Referência do cliente"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__taxes_id
+#: model_terms:ir.ui.view,arch_db:tms_core.view_tms_room_form
+msgid "Customer Taxes"
+msgstr "Impostos do Cliente"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__date
+msgid "Date"
+msgstr "Data"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_ebusiness__date_online
+msgid "Date Online"
+msgstr "Data Online"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_product_pricelist__day_use
+msgid "Day Use"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__days_sales_outstanding
+msgid "Days Sales Outstanding (DSO)"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_ebusiness_contact__default_contact
+msgid "Default contact"
+msgstr "Contato por defeito"
+
+#. module: tms_core
+#: model:ir.model.fields,help:tms_core.field_tms_room__supplier_taxes_id
+msgid "Default taxes used when buying the product."
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,help:tms_core.field_tms_room__taxes_id
+msgid "Default taxes used when selling the product."
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,help:tms_core.field_tms_room__uom_id
+msgid "Default unit of measure used for all stock operations."
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,help:tms_core.field_tms_room__uom_po_id
+msgid ""
+"Default unit of measure used for purchase orders. It must be in the same "
+"category as the default unit of measure."
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__trust
+msgid "Degree of trust you have in this debtor"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__description
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__description
+#: model:ir.model.fields,field_description:tms_core.field_tms_room_image__description
+#: model_terms:ir.ui.view,arch_db:tms_core.view_tms_property_form
+msgid "Description"
+msgstr "Descrição"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_amenity__display_name
+#: model:ir.model.fields,field_description:tms_core.field_tms_create_company_property_wizard__display_name
+#: model:ir.model.fields,field_description:tms_core.field_tms_ebusiness__display_name
+#: model:ir.model.fields,field_description:tms_core.field_tms_ebusiness_contact__display_name
+#: model:ir.model.fields,field_description:tms_core.field_tms_ebusiness_contract__display_name
+#: model:ir.model.fields,field_description:tms_core.field_tms_entity_type__display_name
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__display_name
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__display_name
+#: model:ir.model.fields,field_description:tms_core.field_tms_room_image__display_name
+msgid "Display Name"
+msgstr "Nome a Exibir"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__product_document_ids
+msgid "Documents"
+msgstr "Documentss"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__product_document_count
+msgid "Documents Count"
+msgstr "Nº Documentos"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_ebusiness__domain
+msgid "Domain"
+msgstr "Domínio"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__duplicated_bank_account_partners_count
+msgid "Duplicated Bank Account Partners Count"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.actions.act_window,name:tms_core.act_open_tms_ebusiness_view
+#: model:ir.model,name:tms_core.model_tms_ebusiness
+#: model:ir.model.fields,field_description:tms_core.field_tms_create_company_property_wizard__ebusiness_id
+#: model:ir.model.fields,field_description:tms_core.field_tms_ebusiness_contact__ebusiness_id
+#: model:ir.model.fields,field_description:tms_core.field_tms_ebusiness_contract__ebusiness_id
+#: model:ir.ui.menu,name:tms_core.menu_tms_ebusiness
+#: model_terms:ir.ui.view,arch_db:tms_core.view_tms_ebusiness_form
+#: model_terms:ir.ui.view,arch_db:tms_core.view_tms_ebusiness_search
+#: model_terms:ir.ui.view,arch_db:tms_core.view_tms_ebusiness_tree
+msgid "Ebusiness"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model,name:tms_core.model_tms_ebusiness_contract
+msgid "Ebusiness Contract"
+msgstr "Contrato Ebusiness"
+
+#. module: tms_core
+#: model_terms:ir.ui.view,arch_db:tms_core.view_tms_ebusiness_form
+msgid "Ebusiness Name..."
+msgstr "Nome Ebusiness..."
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__type_id
+msgid "Ebusiness Type"
+msgstr "Tipo Ebusiness"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_product_pricelist__type_code
+msgid "Ebusiness Type Code"
+msgstr "Código Tipo Ebusiness"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_ebusiness__type_id
+msgid "Ebusiness type"
+msgstr "Tipo Ebusiness"
+
+#. module: tms_core
+#: model:ir.model.fields,help:tms_core.field_tms_property__partner_share
+msgid ""
+"Either customer (not a user), either shared user. Indicated the current "
+"partner is a customer without access or with a limited access created for "
+"sharing data."
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_ebusiness_contact__email
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__email
+msgid "Email"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__employee
+msgid "Employee"
+msgstr "Funcionário"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__employee_ids
+msgid "Employees"
+msgstr "Funcionários"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__employees_count
+msgid "Employees Count"
+msgstr "Nº Funcionários"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_ebusiness_contract__end_date
+msgid "End Date"
+msgstr "Data Fim"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_product_pricelist__end_date
+msgid "End date"
+msgstr "Data Fim"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__end_date
+msgid "End date unavailability"
+msgstr "Data Fim Indisponibilidade"
+
+#. module: tms_core
+#: model:ir.model,name:tms_core.model_tms_entity_type
+#: model:ir.model.fields,field_description:tms_core.field_tms_create_company_property_wizard__property_type_id
+msgid "Entity type"
+msgstr "Tipo de Entidade"
+
+#. module: tms_core
+#: model:ir.model.fields,help:tms_core.field_tms_property__vies_valid
+msgid "European VAT numbers are automatically checked on the VIES database."
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__property_account_expense_id
+msgid "Expense Account"
+msgstr "Conta de Despesas"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_product_product__extra_bed
+#: model:ir.model.fields,field_description:tms_core.field_product_template__extra_bed
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__extra_bed
+msgid "Extra Bed"
+msgstr "Cama extra"
+
+#. module: tms_core
+#: model_terms:ir.ui.view,arch_db:tms_core.view_tms_property_form
+msgid "Extras"
+msgstr ""
+
+#. module: tms_core
+#: model:tms.entity.type,name:tms_core.entity_type_accommodation_5
+msgid "Family House"
+msgstr "Casa Familiar"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__priority
+msgid "Favorite"
+msgstr "Favorito"
+
+#. module: tms_core
+#: model:ir.model.fields,help:tms_core.field_tms_property__phone_sanitized
+msgid ""
+"Field used to store sanitized phone number. Helps speeding up searches and "
+"comparisons."
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__fiscal_country_codes
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__fiscal_country_codes
+msgid "Fiscal Country Codes"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__property_account_position_id
+msgid "Fiscal Position"
+msgstr "Posição Fiscal"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_ebusiness__message_follower_ids
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__message_follower_ids
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__message_follower_ids
+msgid "Followers"
+msgstr "Seguidores"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_ebusiness__message_partner_ids
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__message_partner_ids
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__message_partner_ids
+msgid "Followers (Partners)"
+msgstr "Seguidores (Parceiros)"
+
+#. module: tms_core
+#: model:ir.model.fields,help:tms_core.field_tms_property__activity_type_icon
+#: model:ir.model.fields,help:tms_core.field_tms_room__activity_type_icon
+msgid "Font awesome icon e.g. fa-tasks"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__ubl_cii_format
+msgid "Format"
+msgstr "Formato"
+
+#. module: tms_core
+#: model:ir.model.fields,help:tms_core.field_tms_property__email_formatted
+msgid "Format email address \"Name <email@domain>\""
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__email_formatted
+msgid "Formatted Email"
+msgstr "Formato email"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_room_image__from_main_image
+msgid "From Main Image"
+msgstr ""
+
+#. module: tms_core
+#: model_terms:ir.ui.view,arch_db:tms_core.view_tms_ebusiness_form
+#: model_terms:ir.ui.view,arch_db:tms_core.view_tms_property_form
+msgid "General Information"
+msgstr "Informações Gerais"
+
+#. module: tms_core
+#: model_terms:ir.ui.view,arch_db:tms_core.view_tms_property_form
+msgid "Generate API Key"
+msgstr "Gerar Chave API"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__partner_latitude
+msgid "Geo Latitude"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__partner_longitude
+msgid "Geo Longitude"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,help:tms_core.field_tms_room__packaging_ids
+msgid "Gives the different ways to package the same product."
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,help:tms_core.field_tms_room__sequence
+msgid "Gives the sequence order when displaying a product list"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields.selection,name:tms_core.selection__product_pricelist_item__applied_on__3_global
+msgid "Global"
+msgstr "Todos os Artigos"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__google_map_url
+msgid "Google Map URL"
+msgstr "URL Google Map"
+
+#. module: tms_core
+#: model_terms:ir.ui.view,arch_db:tms_core.view_tms_ebusiness_search
+#: model_terms:ir.ui.view,arch_db:tms_core.view_tms_entity_type_search
+#: model_terms:ir.ui.view,arch_db:tms_core.view_tms_property_search
+msgid "Group By..."
+msgstr "Agrupar Por..."
+
+#. module: tms_core
+#: model:tms.entity.type,name:tms_core.entity_type_accommodation_8
+msgid "Guest House"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_product_pricelist__has_default_property
+msgid "Has Default Property"
+msgstr "Tem Empreendimento por defeito"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_ebusiness__has_message
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__has_message
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__has_message
+msgid "Has Message"
+msgstr "Tem Mensagem"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__has_unreconciled_entries
+msgid "Has Unreconciled Entries"
+msgstr "Tem Movimentos não reconciliados"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_ebusiness__domain_registered
+msgid "Has a registered domain?"
+msgstr "Tem um domínio registado?"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_ebusiness__has_related_entity
+msgid "Has related Entity"
+msgstr "Tem entidade associada?"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_ebusiness__has_site
+msgid "Has site"
+msgstr "Tem site"
+
+#. module: tms_core
+#: model:ir.module.category,description:tms_core.module_category_tms
+msgid "Helps you manage TMS."
+msgstr ""
+
+#. module: tms_core
+#: model:res.groups,name:tms_core.group_tms_hotel
+#: model:tms.entity.type,name:tms_core.entity_type_accommodation_9
+msgid "Hotel"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_amenity__id
+#: model:ir.model.fields,field_description:tms_core.field_tms_create_company_property_wizard__id
+#: model:ir.model.fields,field_description:tms_core.field_tms_ebusiness__id
+#: model:ir.model.fields,field_description:tms_core.field_tms_ebusiness_contact__id
+#: model:ir.model.fields,field_description:tms_core.field_tms_ebusiness_contract__id
+#: model:ir.model.fields,field_description:tms_core.field_tms_entity_type__id
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__id
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__id
+#: model:ir.model.fields,field_description:tms_core.field_tms_room_image__id
+msgid "ID"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_ebusiness_contact__id_number
+msgid "ID Number"
+msgstr "Nº Identificação"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__im_status
+msgid "IM Status"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__activity_exception_icon
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__activity_exception_icon
+msgid "Icon"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,help:tms_core.field_tms_property__activity_exception_icon
+#: model:ir.model.fields,help:tms_core.field_tms_room__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,help:tms_core.field_tms_ebusiness__message_needaction
+#: model:ir.model.fields,help:tms_core.field_tms_property__message_needaction
+#: model:ir.model.fields,help:tms_core.field_tms_room__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,help:tms_core.field_tms_ebusiness__message_has_error
+#: model:ir.model.fields,help:tms_core.field_tms_ebusiness__message_has_sms_error
+#: model:ir.model.fields,help:tms_core.field_tms_property__message_has_error
+#: model:ir.model.fields,help:tms_core.field_tms_property__message_has_sms_error
+#: model:ir.model.fields,help:tms_core.field_tms_room__message_has_error
+#: model:ir.model.fields,help:tms_core.field_tms_room__message_has_sms_error
+msgid "If checked, some messages have a delivery error."
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,help:tms_core.field_tms_property__is_blacklisted
+msgid ""
+"If the email address is on the blacklist, the contact won't receive mass "
+"mailing anymore, from any list"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,help:tms_core.field_tms_property__phone_sanitized_blacklisted
+msgid ""
+"If the sanitized phone number is on the blacklist, the contact won't receive"
+" mass mailing sms anymore, from any list"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,help:tms_core.field_tms_room__active
+msgid ""
+"If unchecked, it will allow you to hide the product without removing it."
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_amenity__image
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__image_1920
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__image_1920
+#: model:ir.model.fields,field_description:tms_core.field_tms_room_image__image
+msgid "Image"
+msgstr "Imagem"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__image_1024
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__image_1024
+msgid "Image 1024"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__image_128
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__image_128
+msgid "Image 128"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__image_256
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__image_256
+msgid "Image 256"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__image_512
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__image_512
+msgid "Image 512"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_room_image__image_alt
+msgid "Image Label"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_amenity__image_url
+msgid "Image URL"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_product_pricelist_item__max_adults
+msgid "Included Occupancy"
+msgstr "Ocupação Inluída"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__property_account_income_id
+msgid "Income Account"
+msgstr "Conta de Receitas"
+
+#. module: tms_core
+#: model:ir.model.fields,help:tms_core.field_tms_property__mobile_blacklisted
+msgid ""
+"Indicates if a blacklisted sanitized phone number is a mobile number. Helps "
+"distinguish which number is blacklisted             when there is both a "
+"mobile and phone field in a model."
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,help:tms_core.field_tms_property__phone_blacklisted
+msgid ""
+"Indicates if a blacklisted sanitized phone number is a phone number. Helps "
+"distinguish which number is blacklisted             when there is both a "
+"mobile and phone field in a model."
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__industry_id
+msgid "Industry"
+msgstr "Indústria"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__contact_address_inline
+msgid "Inlined Complete Address"
+msgstr ""
+
+#. module: tms_core
+#: model:tms.entity.type,name:tms_core.entity_type_accommodation_13
+msgid "Inn"
+msgstr "Pousada"
+
+#. module: tms_core
+#: model:ir.model.fields.selection,name:tms_core.selection__tms_ebusiness__state__inserted
+msgid "Inserted"
+msgstr "Inserido"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__default_code
+msgid "Internal Reference"
+msgstr "Referência Interna"
+
+#. module: tms_core
+#: model:ir.model.fields,help:tms_core.field_tms_room__barcode
+msgid "International Article Number used for product identification."
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__vies_valid
+msgid "Intra-Community Valid"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__invoice_warn
+msgid "Invoice"
+msgstr "Fatura"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__invoice_ids
+msgid "Invoices"
+msgstr "Faturas"
+
+#. module: tms_core
+#: model_terms:ir.ui.view,arch_db:tms_core.view_tms_room_form
+msgid "Invoicing"
+msgstr "Faturação"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_ebusiness__active
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__active
+msgid "Is Active?"
+msgstr "Ativo?"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_product_product__iscategid
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__iscategid
+msgid "Is Categ"
+msgstr "É Categoria"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_ebusiness__message_is_follower
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__message_is_follower
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__message_is_follower
+msgid "Is Follower"
+msgstr "É Seguidor"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__is_product_variant
+msgid "Is Product Variant"
+msgstr "É Variante de Produto"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__is_public
+msgid "Is Public"
+msgstr "É Público"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__is_published
+msgid "Is Published"
+msgstr "Está Publicado"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_product_product__is_room
+#: model:ir.model.fields,field_description:tms_core.field_product_product__isroom
+#: model:ir.model.fields,field_description:tms_core.field_product_template__is_room
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__is_room
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__isroom
+msgid "Is Room"
+msgstr "É um quarto"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_product_product__isroom_available
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__isroom_available
+msgid "Is Room Available?"
+msgstr "Quarto Disponível?"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_product_product__isservice
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__isservice
+msgid "Is Service"
+msgstr "É um serviço"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_product_category__is_standard
+msgid "Is Standard?"
+msgstr "É Padrão?"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__is_company
+msgid "Is a Company"
+msgstr "É uma Empresa"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__has_configurable_attributes
+msgid "Is a configurable product"
+msgstr "É um produto configurável"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_product_category__isroomtype
+msgid "Is room type?"
+msgstr "É do tipo quarto?"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_product_category__isservicetype
+msgid "Is service type?"
+msgstr "É do tipo serviço?"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_ebusiness__island_id
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__island_id
+#: model_terms:ir.ui.view,arch_db:tms_core.view_tms_ebusiness_search
+#: model_terms:ir.ui.view,arch_db:tms_core.view_tms_property_search
+msgid "Island"
+msgstr "Ilha"
+
+#. module: tms_core
+#: model_terms:ir.ui.view,arch_db:tms_core.view_product_pricelist_tms_form
+#: model_terms:ir.ui.view,arch_db:tms_core.view_tms_property_form
+msgid "Item"
+msgstr ""
+
+#. module: tms_core
+#: model_terms:ir.ui.view,arch_db:tms_core.view_product_pricelist_tms_form
+#: model_terms:ir.ui.view,arch_db:tms_core.view_tms_property_form
+msgid "Items"
+msgstr "Itens"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__function
+msgid "Job Position"
+msgstr "Cargo"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__journal_item_count
+msgid "Journal Items"
+msgstr "Itens do Diário"
+
+#. module: tms_core
+#: model:ir.model.fields,help:tms_core.field_tms_room__property_account_income_id
+msgid ""
+"Keep this field empty to use the default value from the product category."
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,help:tms_core.field_tms_room__property_account_expense_id
+msgid ""
+"Keep this field empty to use the default value from the product category. If"
+" anglo-saxon accounting with automated valuation method is configured, the "
+"expense account on the product category will be used."
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__lang
+msgid "Language"
+msgstr "Idioma"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_amenity__write_uid
+#: model:ir.model.fields,field_description:tms_core.field_tms_create_company_property_wizard__write_uid
+#: model:ir.model.fields,field_description:tms_core.field_tms_ebusiness__write_uid
+#: model:ir.model.fields,field_description:tms_core.field_tms_ebusiness_contact__write_uid
+#: model:ir.model.fields,field_description:tms_core.field_tms_ebusiness_contract__write_uid
+#: model:ir.model.fields,field_description:tms_core.field_tms_entity_type__write_uid
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__write_uid
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__write_uid
+#: model:ir.model.fields,field_description:tms_core.field_tms_room_image__write_uid
+msgid "Last Updated by"
+msgstr "Última Atualização por"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_amenity__write_date
+#: model:ir.model.fields,field_description:tms_core.field_tms_create_company_property_wizard__write_date
+#: model:ir.model.fields,field_description:tms_core.field_tms_ebusiness__write_date
+#: model:ir.model.fields,field_description:tms_core.field_tms_ebusiness_contact__write_date
+#: model:ir.model.fields,field_description:tms_core.field_tms_ebusiness_contract__write_date
+#: model:ir.model.fields,field_description:tms_core.field_tms_entity_type__write_date
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__write_date
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__write_date
+#: model:ir.model.fields,field_description:tms_core.field_tms_room_image__write_date
+msgid "Last Updated on"
+msgstr "Última Atualização em"
+
+#. module: tms_core
+#: model:ir.model.fields,help:tms_core.field_tms_property__last_time_entries_checked
+msgid ""
+"Last time the invoices & payments matching was performed for this partner. "
+"It is set either if there's not at least an unreconciled debit and an "
+"unreconciled credit or if you click the \"Done\" button."
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__last_time_entries_checked
+msgid "Latest Invoices & Payments Matching Date"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__latitude
+msgid "Latitude"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__location_id
+#: model_terms:ir.ui.view,arch_db:tms_core.view_tms_ebusiness_form
+#: model_terms:ir.ui.view,arch_db:tms_core.view_tms_property_form
+msgid "Location"
+msgstr "Localização"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__longitude
+msgid "Longitude"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__main_image
+msgid "Main Image"
+msgstr "Imagem Principal"
+
+#. module: tms_core
+#: model:res.groups,name:tms_core.group_tms_manager
+msgid "Manager"
+msgstr "Gestor"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__max_adult
+msgid "Max adult"
+msgstr "Máx. Adultos"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__max_child
+msgid "Max child"
+msgstr "Máx. Crianças"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_product_pricelist_item__max_occupancy
+msgid "Maximum Occupancy"
+msgstr "Ocupação Máxima"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_ebusiness__message_has_error
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__message_has_error
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__message_has_error
+msgid "Message Delivery error"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__invoice_warn_msg
+msgid "Message for Invoice"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_ebusiness__message_ids
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__message_ids
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__message_ids
+msgid "Messages"
+msgstr "Mensagens"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_ebusiness_contact__mobile
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__mobile
+msgid "Mobile"
+msgstr "Telemóvel"
+
+#. module: tms_core
+#: model:ir.model.fields.selection,name:tms_core.selection__tms_ebusiness__state__mounted
+msgid "Mounted"
+msgstr "Montado"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__my_activity_date_deadline
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_ebusiness_contact__nif
+msgid "NIF"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_amenity__name
+#: model:ir.model.fields,field_description:tms_core.field_tms_ebusiness__name
+#: model:ir.model.fields,field_description:tms_core.field_tms_ebusiness_contact__name
+#: model:ir.model.fields,field_description:tms_core.field_tms_entity_type__name
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__name
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__name
+#: model:ir.model.fields,field_description:tms_core.field_tms_room_image__name
+msgid "Name"
+msgstr "Nome"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_ebusiness_contract__name
+msgid "Name of the contract"
+msgstr "Nome do contrato"
+
+#. module: tms_core
+#: model:ir.model.fields.selection,name:tms_core.selection__tms_ebusiness__state__draft
+msgid "New"
+msgstr "Novo"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__activity_date_deadline
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__activity_summary
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__activity_summary
+msgid "Next Activity Summary"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__activity_type_id
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__activity_type_id
+msgid "Next Activity Type"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__email_normalized
+msgid "Normalized Email"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__comment
+msgid "Notes"
+msgstr "Notas"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_ebusiness__message_needaction_counter
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__message_needaction_counter
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__message_needaction_counter
+msgid "Number of Actions"
+msgstr "Nº de Ações"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_product_category__num_adults
+msgid "Number of adults"
+msgstr "Nº de Adultos"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__number_beds
+msgid "Number of beds"
+msgstr "Nº de Camas"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_product_category__num_children
+#: model:ir.model.fields,field_description:tms_core.field_product_pricelist_item__max_children
+msgid "Number of children"
+msgstr "Nº de Crianças"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_ebusiness__message_has_error_counter
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__message_has_error_counter
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__message_has_error_counter
+msgid "Number of errors"
+msgstr "Nº de Erros"
+
+#. module: tms_core
+#: model:ir.model.fields,help:tms_core.field_tms_ebusiness__message_needaction_counter
+#: model:ir.model.fields,help:tms_core.field_tms_property__message_needaction_counter
+#: model:ir.model.fields,help:tms_core.field_tms_room__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,help:tms_core.field_tms_ebusiness__message_has_error_counter
+#: model:ir.model.fields,help:tms_core.field_tms_property__message_has_error_counter
+#: model:ir.model.fields,help:tms_core.field_tms_room__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__pricelist_item_count
+msgid "Number of price rules"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_product_category__num_rooms
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__number_rooms
+msgid "Number of rooms"
+msgstr "Nº de Quartos"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__number_stars
+msgid "Number of stars"
+msgstr "Nº de Estrelas"
+
+#. module: tms_core
+#: model:ir.model.fields.selection,name:tms_core.selection__tms_room__status__occupied
+msgid "Occupied"
+msgstr "Ocupado"
+
+#. module: tms_core
+#: model:ir.model.fields.selection,name:tms_core.selection__tms_ebusiness__state__online
+msgid "Online"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_product_pricelist__online_pricelist
+msgid "Online Pricelist"
+msgstr "Lista de Preços Online"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_entity_type__sequence
+msgid "Order"
+msgstr "Ordem"
+
+#. module: tms_core
+#: model:tms.entity.type,name:tms_core.entity_type_accommodation_10
+msgid "Other"
+msgstr "Outro"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_entity_type__parent_id
+#: model_terms:ir.ui.view,arch_db:tms_core.view_tms_entity_type_search
+msgid "Parent"
+msgstr "Ascendente"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_entity_type__parent_code
+msgid "Parent Code"
+msgstr "Código Ascendente"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__parent_name
+msgid "Parent name"
+msgstr "Nome Ascendente"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_ebusiness__parish_id
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__parish_id
+#: model_terms:ir.ui.view,arch_db:tms_core.view_tms_ebusiness_search
+#: model_terms:ir.ui.view,arch_db:tms_core.view_tms_property_search
+msgid "Parish"
+msgstr "Freguesia"
+
+#. module: tms_core
+#: model:tms.entity.type,name:tms_core.entity_type_accommodation_11
+msgid "Parking Camp"
+msgstr "Parque de Campismo"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__contract_ids
+msgid "Partner Contracts"
+msgstr "Contratos do Parceiro"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__use_partner_credit_limit
+msgid "Partner Limit"
+msgstr "Limite Parceiro"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__same_company_registry_partner_id
+msgid "Partner with same Company Registry"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__same_vat_partner_id
+msgid "Partner with same Tax ID"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,help:tms_core.field_tms_property__partner_id
+msgid "Partner-related data of the property"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__debit_limit
+msgid "Payable Limit"
+msgstr "Limite a Pagar"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__payment_token_count
+msgid "Payment Token Count"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__payment_token_ids
+msgid "Payment Tokens"
+msgstr "Tokens de Pagamento"
+
+#. module: tms_core
+#: model:tms.entity.type,name:tms_core.entity_type_accommodation_12
+msgid "Pension"
+msgstr "Pensão"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__peppol_endpoint
+msgid "Peppol Endpoint"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__peppol_eas
+msgid "Peppol e-address (EAS)"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_ebusiness_contract__percentage
+msgid "Percentage"
+msgstr "Percentagem"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__perform_vies_validation
+msgid "Perform Vies Validation"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_ebusiness_contact__phone
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__phone
+msgid "Phone"
+msgstr "Telefone"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__phone_sanitized_blacklisted
+msgid "Phone Blacklisted"
+msgstr "Telefones na Lista Negra"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__phone_mobile_search
+msgid "Phone/Mobile"
+msgstr "Telefone/Telemóvel"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_ebusiness__photo
+msgid "Photo"
+msgstr "Foto"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_ebusiness__place_id
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__place_id
+msgid "Place"
+msgstr "Lugar"
+
+#. module: tms_core
+#: model_terms:ir.ui.view,arch_db:tms_core.view_tms_property_form
+msgid "Policies"
+msgstr "Políticas"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__policies_en
+#: model_terms:ir.ui.view,arch_db:tms_core.view_tms_property_form
+msgid "Policies EN"
+msgstr "Políticas EN"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__policies
+#: model_terms:ir.ui.view,arch_db:tms_core.view_tms_property_form
+msgid "Policies PT"
+msgstr "Políticas PT"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_product_pricelist_item__fixed_price_euros
+msgid "Price (Euros)"
+msgstr "Preço (Euros)"
+
+#. module: tms_core
+#: model:ir.model.fields,help:tms_core.field_tms_room__list_price
+msgid "Price at which the product is sold to customers."
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model,name:tms_core.model_product_pricelist
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__property_product_pricelist
+#: model_terms:ir.ui.view,arch_db:tms_core.view_product_pricelist_tms_form
+#: model_terms:ir.ui.view,arch_db:tms_core.view_tms_property_form
+msgid "Pricelist"
+msgstr "Lista de preços"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_product_pricelist__pricelist_description
+#: model_terms:ir.ui.view,arch_db:tms_core.view_product_pricelist_tms_form
+#: model_terms:ir.ui.view,arch_db:tms_core.view_tms_property_form
+msgid "Pricelist Description"
+msgstr "Descrição Lista de Preços"
+
+#. module: tms_core
+#: model:ir.model.fields,help:tms_core.field_product_pricelist_item__applied_on
+msgid "Pricelist Item applicable on selected option"
+msgstr "Item de Lista de Preços aplicável na opção selecionada"
+
+#. module: tms_core
+#: model:ir.model,name:tms_core.model_product_pricelist_item
+msgid "Pricelist items"
+msgstr "Regra de Lista de Preços"
+
+#. module: tms_core
+#: model:ir.actions.act_window,name:tms_core.act_open_product_pricelist_tms_view
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__pricelist_line
+#: model:ir.ui.menu,name:tms_core.menu_tms_manager_product_pricelist
+#: model:ir.ui.menu,name:tms_core.menu_tms_product_pricelist
+#: model_terms:ir.ui.view,arch_db:tms_core.view_product_pricelist_tms_search
+#: model_terms:ir.ui.view,arch_db:tms_core.view_product_pricelist_tms_tree
+#: model_terms:ir.ui.view,arch_db:tms_core.view_tms_property_form
+msgid "Pricelists"
+msgstr "Listas de Preços"
+
+#. module: tms_core
+#: model:ir.ui.menu,name:tms_core.menu_tms_prime_hotel_root
+msgid "Prime Hotel"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model,name:tms_core.model_product_template
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__product_variant_id
+#: model:ir.model.fields.selection,name:tms_core.selection__product_pricelist_item__applied_on__1_product
+msgid "Product"
+msgstr "Produto"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__attribute_line_ids
+msgid "Product Attributes"
+msgstr "Atributos Produto"
+
+#. module: tms_core
+#: model:ir.model,name:tms_core.model_product_category
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__categ_id
+msgid "Product Category"
+msgstr "Categoria de Artigo"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__packaging_ids
+msgid "Product Packages"
+msgstr "Pacotes Produto"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__product_tmpl_id
+msgid "Product Template"
+msgstr "Modelo de Produto"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__product_tag_ids
+msgid "Product Template Tags"
+msgstr "Etiquetas Modelo de Produto"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__product_tooltip
+msgid "Product Tooltip"
+msgstr "Etiqueta de Produto"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__detailed_type
+msgid "Product Type"
+msgstr "Tipo de Produto"
+
+#. module: tms_core
+#: model:ir.model,name:tms_core.model_product_product
+#: model:ir.model.fields.selection,name:tms_core.selection__product_pricelist_item__applied_on__0_product_variant
+msgid "Product Variant"
+msgstr "Variante de Artigo"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__product_id
+msgid "Product_id"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__product_variant_ids
+msgid "Products"
+msgstr "Produtos"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__project_ids
+msgid "Projects"
+msgstr "Projetos"
+
+#. module: tms_core
+#: model:ir.actions.act_window,name:tms_core.act_open_tms_property_view
+#: model:ir.model,name:tms_core.model_tms_property
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__product_properties
+#: model:ir.ui.menu,name:tms_core.menu_tms_hotel_property
+#: model:ir.ui.menu,name:tms_core.menu_tms_manager_property
+#: model_terms:ir.ui.view,arch_db:tms_core.view_tms_property_tree
+msgid "Properties"
+msgstr "Empreendimentos"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_product_pricelist__property_id
+#: model:ir.model.fields,field_description:tms_core.field_product_pricelist_item__property_id
+#: model:ir.model.fields,field_description:tms_core.field_product_product__property_id
+#: model:ir.model.fields,field_description:tms_core.field_product_template__property_id
+#: model:ir.model.fields,field_description:tms_core.field_res_users__property_id
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__property_id
+#: model:ir.model.fields.selection,name:tms_core.selection__tms_amenity__amenity_type__property
+#: model_terms:ir.ui.view,arch_db:tms_core.view_tms_property_form
+#: model_terms:ir.ui.view,arch_db:tms_core.view_tms_property_search
+msgid "Property"
+msgstr "Empreendimento"
+
+#. module: tms_core
+#: model_terms:ir.ui.view,arch_db:tms_core.view_tms_property_form
+msgid "Property Name..."
+msgstr "Nome de Empreendimento..."
+
+#. module: tms_core
+#: model_terms:ir.ui.view,arch_db:tms_core.view_tms_property_search
+msgid "Property Type"
+msgstr "Tipo de Empreendimento"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__property_type_id
+msgid "Property type"
+msgstr "Tipo de Empreendimento"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__extra_bed
+msgid "Provide extra bed?"
+msgstr "Fornece acama extra?"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_product_pricelist__publish_online
+msgid "Publish Online?"
+msgstr "Publicar Online?"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__description_purchase
+msgid "Purchase Description"
+msgstr "Descrição de Compra"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__uom_po_id
+msgid "Purchase UoM"
+msgstr "UdM Compra"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_ebusiness__rating_ids
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__rating_ids
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__rating_ids
+msgid "Ratings"
+msgstr "Classificações"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__reason_unavailability
+msgid "Reason for unavailability"
+msgstr "Motivo da indisponibilidade"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__ref
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__code
+msgid "Reference"
+msgstr "Referência"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__parent_id
+msgid "Related Company"
+msgstr "Empresa Associada"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__ebusiness_id
+msgid "Related Ebusiness"
+msgstr "Ebusiness Associado"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_create_company_property_wizard__partner_id
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__partner_id
+msgid "Related Partner"
+msgstr "Parceiro Associado"
+
+#. module: tms_core
+#: model:ir.model.fields,help:tms_core.field_tms_property__employee_ids
+msgid "Related employees based on their private address"
+msgstr ""
+
+#. module: tms_core
+#: model:tms.entity.type,name:tms_core.entity_type_rent_a_car
+msgid "Rent-a-Car"
+msgstr ""
+
+#. module: tms_core
+#: model:tms.entity.type,name:tms_core.entity_type_accommodation_14
+msgid "Residential"
+msgstr "Residencial"
+
+#. module: tms_core
+#: model:tms.entity.type,name:tms_core.entity_type_accommodation_15
+msgid "Resort"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__activity_user_id
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__activity_user_id
+msgid "Responsible User"
+msgstr "Utilizador Responsável"
+
+#. module: tms_core
+#: model:tms.entity.type,name:tms_core.entity_type_catering_5
+msgid "Restaurant"
+msgstr "Restaurante"
+
+#. module: tms_core
+#: model:ir.model.fields,help:tms_core.field_tms_property__website_id
+msgid "Restrict publishing to this website."
+msgstr "Restringir publicação no website."
+
+#. module: tms_core
+#: model:ir.actions.act_window,name:tms_core.act_open_tms_room_view
+#: model:ir.model,name:tms_core.model_tms_room
+#: model:ir.model.fields,field_description:tms_core.field_tms_room_image__room_id
+#: model:ir.model.fields.selection,name:tms_core.selection__tms_amenity__amenity_type__room
+#: model_terms:ir.ui.view,arch_db:tms_core.view_tms_room_form
+#: model_terms:ir.ui.view,arch_db:tms_core.view_tms_room_search
+#: model_terms:ir.ui.view,arch_db:tms_core.view_tms_room_tree
+msgid "Room"
+msgstr "Quarto"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__amenities_ids
+msgid "Room Amenities"
+msgstr "Amenidades do Quarto"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__room_images
+#: model_terms:ir.ui.view,arch_db:tms_core.view_tms_room_form
+msgid "Room Images"
+msgstr "Imagens do Quarto"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__room_type_id
+#: model_terms:ir.ui.view,arch_db:tms_core.view_tms_room_type_form
+msgid "Room Type"
+msgstr "Tipo de Quarto"
+
+#. module: tms_core
+#: model:ir.actions.act_window,name:tms_core.act_open_tms_room_type_view
+#: model_terms:ir.ui.view,arch_db:tms_core.view_tms_room_type_search
+#: model_terms:ir.ui.view,arch_db:tms_core.view_tms_room_type_tree
+msgid "Room Types"
+msgstr "Tipos de Quartos"
+
+#. module: tms_core
+#: model_terms:ir.ui.view,arch_db:tms_core.view_tms_room_form
+msgid "Room Unavailability"
+msgstr "Indisponibilidade do Quarto"
+
+#. module: tms_core
+#. odoo-python
+#: code:addons/tms_core/models/room.py:0
+#, python-format
+msgid "Room capacity must be more than 0"
+msgstr "A capacidade do quarto deve ser maior do que 0"
+
+#. module: tms_core
+#: model_terms:ir.ui.view,arch_db:tms_core.view_tms_room_form
+msgid "Room designation..."
+msgstr "Designação do quarto..."
+
+#. module: tms_core
+#: model:ir.model,name:tms_core.model_tms_room_image
+msgid "Room images"
+msgstr "Imagens do quarto"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__room_line
+#: model:ir.ui.menu,name:tms_core.menu_tms_manager_rooms_sub
+#: model:ir.ui.menu,name:tms_core.menu_tms_rooms_sub
+#: model_terms:ir.ui.view,arch_db:tms_core.view_tms_property_form
+msgid "Rooms"
+msgstr "Quartos"
+
+#. module: tms_core
+#: model:ir.ui.menu,name:tms_core.menu_tms_manager_rooms_config
+#: model:ir.ui.menu,name:tms_core.menu_tms_rooms_config
+msgid "Rooms Config"
+msgstr "Configuração de Quartos"
+
+#. module: tms_core
+#: model:ir.ui.menu,name:tms_core.menu_tms_manager_rooms_types_sub
+msgid "Rooms Types"
+msgstr "Tipos de Quartos"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_ebusiness__message_has_sms_error
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__message_has_sms_error
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__description_sale
+msgid "Sales Description"
+msgstr "Descrição de Vendas"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__list_price
+msgid "Sales Price"
+msgstr "Preço de Venda"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__user_id
+msgid "Salesperson"
+msgstr "Vendedor"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__lst_price
+msgid "Sales Price"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__phone_sanitized
+msgid "Sanitized Number"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields.selection,name:tms_core.selection__tms_create_company_property_wizard__company_mode__select
+msgid "Select Company"
+msgstr "Selecionar Empresa"
+
+#. module: tms_core
+#: model:ir.model.fields,help:tms_core.field_tms_property__invoice_warn
+msgid ""
+"Selecting the \"Warning\" option will notify user with the message, "
+"Selecting \"Blocking Message\" will throw an exception with the message and "
+"block the flow. The Message has to be written in the next field."
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__self
+msgid "Self"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_ebusiness_contact__send_email
+msgid "Send email"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__sequence
+#: model:ir.model.fields,field_description:tms_core.field_tms_room_image__sequence
+msgid "Sequence"
+msgstr "Ordem"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__sequence_code
+msgid "Sequence Code"
+msgstr "Código Ordem"
+
+#. module: tms_core
+#. odoo-python
+#: code:addons/tms_core/models/res_users.py:0
+#, python-format
+msgid "Sequence code not found for Property %s"
+msgstr ""
+
+#. module: tms_core
+#: model_terms:ir.ui.view,arch_db:tms_core.view_tms_service_type_form
+msgid "Service Type"
+msgstr "Tipo de Serviço"
+
+#. module: tms_core
+#: model_terms:ir.ui.view,arch_db:tms_core.view_tms_ebusiness_form
+msgid "Services"
+msgstr "Serviços"
+
+#. module: tms_core
+#: model:ir.actions.act_window,name:tms_core.act_open_tms_service_type_view
+#: model:ir.ui.menu,name:tms_core.menu_tms_manager_services_types_sub
+#: model_terms:ir.ui.view,arch_db:tms_core.view_tms_service_type_search
+#: model_terms:ir.ui.view,arch_db:tms_core.view_tms_service_type_tree
+msgid "Services Types"
+msgstr "Tipos de Serviços"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__partner_share
+msgid "Share Partner"
+msgstr "Partilhar Parceiro"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__show_credit_limit
+msgid "Show Credit Limit"
+msgstr "Exibir Limite de Crédito"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__signup_expiration
+msgid "Signup Expiration"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__signup_token
+msgid "Signup Token"
+msgstr "Token de Registo"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__signup_type
+msgid "Signup Token Type"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__signup_valid
+msgid "Signup Token is Valid"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__signup_url
+msgid "Signup URL"
+msgstr "URL Registo"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_ebusiness__site
+msgid "Site"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_room_image__image_small
+msgid "Small Image"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,help:tms_core.field_product_product__tourist_tax
+#: model:ir.model.fields,help:tms_core.field_product_template__tourist_tax
+#: model:ir.model.fields,help:tms_core.field_tms_room__tourist_tax
+msgid "Specify if the product is a tourist tax."
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,help:tms_core.field_product_product__extra_bed
+#: model:ir.model.fields,help:tms_core.field_product_template__extra_bed
+#: model:ir.model.fields,help:tms_core.field_tms_room__extra_bed
+msgid "Specify if the product is an extra bed."
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__starred_message_ids
+msgid "Starred Message"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_ebusiness_contract__start_date
+msgid "Start Date"
+msgstr "Data Início"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_product_pricelist__start_date
+msgid "Start date"
+msgstr "Data Início"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__start_date
+msgid "Start date unavailability"
+msgstr "Data Início Indisponibilidade"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_ebusiness__state
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__state_id
+#: model_terms:ir.ui.view,arch_db:tms_core.view_tms_ebusiness_search
+msgid "State"
+msgstr "Estado"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__status
+msgid "Status"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,help:tms_core.field_tms_property__activity_state
+#: model:ir.model.fields,help:tms_core.field_tms_room__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr ""
+
+#. module: tms_core
+#: model:tms.entity.type,name:tms_core.entity_type_catering_3
+msgid "Steakhouse"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__street
+msgid "Street"
+msgstr "Rua"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__street2
+msgid "Street2"
+msgstr "Rua 2"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__supplier_rank
+msgid "Supplier Rank"
+msgstr ""
+
+#. module: tms_core
+#: model_terms:ir.ui.view,arch_db:tms_core.view_tms_room_form
+msgid "Supplier Taxes"
+msgstr "Impostos de Fornecedor"
+
+#. module: tms_core
+#: model_terms:ir.ui.view,arch_db:tms_core.view_tms_property_form
+msgid "System"
+msgstr "Sistema"
+
+#. module: tms_core
+#: model:ir.module.category,name:tms_core.module_category_tms
+#: model_terms:ir.ui.view,arch_db:tms_core.product_template_form_view_tms
+msgid "TMS"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.ui.menu,name:tms_core.menu_tms_prime_hotel_management_root
+msgid "TMS Management"
+msgstr "Gestão do TMS"
+
+#. module: tms_core
+#: model:ir.actions.server,name:tms_core.ir_cron_update_tms_room_images_ir_actions_server
+msgid "TMS: Update Rooms Images"
+msgstr "TMS: Atualizar Imagens de Quartos"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__category_id
+msgid "Tags"
+msgstr "Etiquetas"
+
+#. module: tms_core
+#: model:ir.model.fields,help:tms_core.field_tms_room__account_tag_ids
+msgid ""
+"Tags to be set on the base and tax journal items created for this product."
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__task_ids
+msgid "Tasks"
+msgstr "Tarefas"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__vat
+msgid "Tax ID"
+msgstr "NIF"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__tax_string
+msgid "Tax String"
+msgstr ""
+
+#. module: tms_core
+#: model:tms.entity.type,name:tms_core.entity_type_catering_4
+msgid "Terrace"
+msgstr "Terraço"
+
+#. module: tms_core
+#: model:ir.model.fields,help:tms_core.field_tms_property__country_code
+msgid ""
+"The ISO country code in two chars. \n"
+"You can use this field for quick search."
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,help:tms_core.field_tms_property__vat
+msgid ""
+"The Tax Identification Number. Values here will be validated based on the "
+"country format. You can use '/' to indicate that the partner is not subject "
+"to tax."
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,help:tms_core.field_tms_property__property_account_position_id
+msgid ""
+"The fiscal position determines the taxes/accounts used for this contact."
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,help:tms_core.field_tms_property__website_url
+msgid "The full URL to access the document through the website."
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,help:tms_core.field_tms_property__user_id
+msgid "The internal user in charge of this contact."
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,help:tms_core.field_tms_property__has_unreconciled_entries
+msgid ""
+"The partner has at least one unreconciled debit and credit since last time "
+"the invoices & payments matching was performed."
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,help:tms_core.field_tms_property__company_registry
+msgid ""
+"The registry number of the company. Use it if it is different from the Tax "
+"ID. It must be unique across all partners of a same country"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,help:tms_core.field_tms_room__lst_price
+msgid ""
+"The sale price is managed from the product template. Click on the 'Configure"
+" Variants' button to set the extra attribute prices."
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,help:tms_core.field_tms_property__property_account_payable_id
+msgid ""
+"This account will be used instead of the default one as the payable account "
+"for the current partner"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,help:tms_core.field_tms_property__property_account_receivable_id
+msgid ""
+"This account will be used instead of the default one as the receivable "
+"account for the current partner"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,help:tms_core.field_tms_property__email_normalized
+msgid ""
+"This field is used to search on email address as the primary email field can"
+" contain more than strictly an email address."
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,help:tms_core.field_tms_room__price_extra
+msgid "This is the sum of the extra price of all attributes"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,help:tms_core.field_tms_property__property_supplier_payment_term_id
+msgid ""
+"This payment term will be used instead of the default one for purchase "
+"orders and vendor bills"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,help:tms_core.field_tms_property__property_payment_term_id
+msgid ""
+"This payment term will be used instead of the default one for sales orders "
+"and customer invoices"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,help:tms_core.field_tms_property__property_product_pricelist
+msgid ""
+"This pricelist will be used, instead of the default one, for sales to the "
+"current partner"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__tz
+msgid "Timezone"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__tz_offset
+msgid "Timezone offset"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__title
+msgid "Title"
+msgstr "Título"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__total_invoiced
+msgid "Total Invoiced"
+msgstr "Total Faturado"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__debit
+msgid "Total Payable"
+msgstr "Total a Pagar"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__credit
+msgid "Total Receivable"
+msgstr "Total a Receber"
+
+#. module: tms_core
+#: model:ir.model.fields,help:tms_core.field_tms_property__credit
+msgid "Total amount this customer owes you."
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,help:tms_core.field_tms_property__debit
+msgid "Total amount you have to pay to this vendor."
+msgstr ""
+
+#. module: tms_core
+#: model:tms.entity.type,name:tms_core.entity_type_accommodation_7
+msgid "Tourist Complex"
+msgstr "Complexo Turístico"
+
+#. module: tms_core
+#: model:tms.entity.type,name:tms_core.entity_type_accommodation_6
+msgid "Tourist House"
+msgstr "Casa Turística"
+
+#. module: tms_core
+#: model:tms.entity.type,name:tms_core.entity_type_accommodation_1
+#: model:tms.entity.type,name:tms_core.entity_type_accommodation_4
+msgid "Tourist Village"
+msgstr "Vila Turística"
+
+#. module: tms_core
+#: model:tms.entity.type,name:tms_core.entity_type_avt
+msgid "Travel Agency"
+msgstr "Agência de Viagem"
+
+#. module: tms_core
+#: model:ir.model.fields,help:tms_core.field_product_pricelist__has_default_property
+msgid "True, if User creating pricelist has related property."
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_amenity__amenity_type
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__type
+#: model_terms:ir.ui.view,arch_db:tms_core.view_tms_ebusiness_search
+msgid "Type"
+msgstr "Tipo"
+
+#. module: tms_core
+#: model_terms:ir.ui.view,arch_db:tms_core.view_tms_entity_type_form
+msgid "Type of entity"
+msgstr "Tipo de Entidade"
+
+#. module: tms_core
+#: model:ir.model.fields,help:tms_core.field_tms_property__activity_exception_decoration
+#: model:ir.model.fields,help:tms_core.field_tms_room__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_product_product__tourist_tax
+#: model:ir.model.fields,field_description:tms_core.field_product_template__tourist_tax
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__tourist_tax
+msgid "Type tourist tax"
+msgstr "Tipo de taxa turística"
+
+#. module: tms_core
+#: model:ir.ui.menu,name:tms_core.menu_tms_entities_types_sub
+msgid "Types of Entities"
+msgstr "Tipos de Entidades"
+
+#. module: tms_core
+#: model:ir.actions.act_window,name:tms_core.act_open_tms_entity_type_view
+#: model_terms:ir.ui.view,arch_db:tms_core.view_tms_entity_type_search
+msgid "Types of Entity"
+msgstr "Tipos de Entidades"
+
+#. module: tms_core
+#: model_terms:ir.ui.view,arch_db:tms_core.view_tms_entity_type_tree
+msgid "Types of entity"
+msgstr "Tipos de Entidades"
+
+#. module: tms_core
+#: model:ir.model.fields,help:tms_core.field_tms_property__peppol_endpoint
+msgid ""
+"Unique identifier used by the BIS Billing 3.0 and its derivatives, also "
+"known as 'Endpoint ID'."
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__uom_id
+msgid "Unit of Measure"
+msgstr "Unidade de Medida"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__uom_name
+msgid "Unit of Measure Name"
+msgstr "Nome Unidade de Medida"
+
+#. module: tms_core
+#: model:ir.model.fields,help:tms_core.field_tms_property__barcode
+msgid "Use a barcode to identify this contact."
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model,name:tms_core.model_res_users
+msgid "User"
+msgstr "Utilizador"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__user_ids
+msgid "Users"
+msgstr "Utilizadores"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__valid_product_template_attribute_line_ids
+msgid "Valid Product Attribute Lines"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,help:tms_core.field_tms_room__standard_price
+msgid ""
+"Value of the product (automatically computed in AVCO).\n"
+"        Used to value the product when the purchase cost is not known (e.g. inventory adjustment).\n"
+"        Used to compute margins on sale orders."
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__image_variant_1920
+msgid "Variant Image"
+msgstr "Imagem Variante"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__image_variant_1024
+msgid "Variant Image 1024"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__image_variant_128
+msgid "Variant Image 128"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__image_variant_256
+msgid "Variant Image 256"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__image_variant_512
+msgid "Variant Image 512"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__price_extra
+msgid "Variant Price Extra"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__variant_seller_ids
+msgid "Variant Seller"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__product_template_variant_value_ids
+msgid "Variant Values"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__property_supplier_payment_term_id
+msgid "Vendor Payment Terms"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__supplier_taxes_id
+msgid "Vendor Taxes"
+msgstr "Impostos de Fornecedor"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__seller_ids
+msgid "Vendors"
+msgstr "Vendedores"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__vies_vat_to_check
+msgid "Vies Vat To Check"
+msgstr ""
+
+#. module: tms_core
+#: model:tms.entity.type,name:tms_core.entity_type_accommodation_16
+msgid "Village"
+msgstr "Aldeia"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__website_published
+msgid "Visible on current website"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__visitor_ids
+msgid "Visitors"
+msgstr "Visitantes"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__volume
+msgid "Volume"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__volume_uom_name
+msgid "Volume unit of measure label"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__website_id
+msgid "Website"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__website
+msgid "Website Link"
+msgstr "Link Website"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_ebusiness__website_message_ids
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__website_message_ids
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__website_message_ids
+msgid "Website Messages"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__website_url
+msgid "Website URL"
+msgstr "URL Website"
+
+#. module: tms_core
+#: model:ir.model.fields,help:tms_core.field_tms_ebusiness__website_message_ids
+#: model:ir.model.fields,help:tms_core.field_tms_property__website_message_ids
+#: model:ir.model.fields,help:tms_core.field_tms_room__website_message_ids
+msgid "Website communication history"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__weight
+msgid "Weight"
+msgstr "Peso"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_room__weight_uom_name
+msgid "Weight unit of measure label"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,help:tms_core.field_tms_property__tz
+msgid ""
+"When printing documents and exporting/importing data, time values are computed according to this timezone.\n"
+"If the timezone is not set, UTC (Coordinated Universal Time) is used.\n"
+"Anywhere else, time values are computed according to the time offset of your web client."
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__zip
+msgid "Zip"
+msgstr "Cód. Postal"
+
+#. module: tms_core
+#: model:ir.model.fields,field_description:tms_core.field_tms_ebusiness__zone_id
+#: model:ir.model.fields,field_description:tms_core.field_tms_property__zone_id
+msgid "Zone"
+msgstr "Zona"
+
+#. module: tms_core
+#: model:ir.model.fields,help:tms_core.field_tms_property__days_sales_outstanding
+msgid ""
+"[(Total Receivable/Total Revenue) * number of days since the first invoice] "
+"for this customer"
+msgstr ""
+
+#. module: tms_core
+#: model:ir.model,name:tms_core.model_tms_ebusiness_contact
+msgid "tms.ebusiness.contact"
+msgstr ""

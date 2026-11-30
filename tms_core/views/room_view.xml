@@ -1,0 +1,266 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <data>
+
+		<!-- ROOMS TYPES -->
+		<record id="view_tms_room_type_form" model="ir.ui.view">
+			<field name="name">tms.room.type.form</field>
+			<field name="model">product.category</field>
+			<field name="arch" type="xml">
+				<form string="Room Type">
+					<sheet>
+						<group col="4" colspan="4" name="general_detail">
+							<field name="name"/>
+							<field name="isroomtype"/>
+							<field name="isservicetype"/>
+							<field name="num_adults"/>
+							<field name="num_children"/>
+							<field name="num_rooms"/>
+							<field name="is_standard"/>
+						</group>
+					</sheet>
+				</form>
+			</field>
+		</record>
+		
+		<!-- Tree view of room type -->
+		<record id="view_tms_room_type_tree" model="ir.ui.view">
+			<field name="name">tms.room.type.tree</field>
+			<field name="model">product.category</field>
+			<field name="arch" type="xml">
+                <list string="Room Types">
+					<field name="name" />
+					<field name="num_rooms" />
+                </list>
+			</field>
+		</record>
+		
+        <record id="view_tms_room_type_search" model="ir.ui.view">
+            <field name="name">tms.room.type.search</field>
+            <field name="model">product.category</field>
+            <field name="priority" eval="8" />
+            <field name="arch" type="xml">
+                <search string="Room Types">
+					<field name="name" />
+					<!-- <field name="num_rooms" /> -->
+                </search>
+            </field>
+        </record>
+
+        <record model="ir.actions.act_window" id="act_open_tms_room_type_view">
+            <field name="name">Room Types</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">product.category</field>
+            <field name="view_mode">list,form</field>
+            <field name="search_view_id" ref="view_tms_room_type_search" />
+            <field name="domain">[('isroomtype','=',True)]</field>
+            <field name="context">{'default_isroomtype': True}</field>
+			<field name="help" type="html">
+              <p class="o_view_nocontent_smiling_face">
+                Add a new room type.
+              </p>
+            </field>
+        </record>
+        <record model="ir.actions.act_window.view" id="act_open_tms_room_type_view_form">
+            <field name="act_window_id" ref="act_open_tms_room_type_view" />
+            <field name="sequence" eval="20" />
+            <field name="view_mode">form</field>
+            <field name="view_id" ref="view_tms_room_type_form" />
+        </record>
+        <record model="ir.actions.act_window.view" id="act_open_tms_room_type_view_tree">
+            <field name="act_window_id" ref="act_open_tms_room_type_view" />
+            <field name="sequence" eval="10" />
+            <field name="view_mode">list</field>
+            <field name="view_id" ref="view_tms_room_type_tree" />
+        </record>
+
+		<!-- Services Types -->
+		<record id="view_tms_service_type_form" model="ir.ui.view">
+			<field name="name">tms.service.type.form</field>
+			<field name="model">product.category</field>
+			<field name="arch" type="xml">
+				<form string="Service Type">
+					<sheet>
+						<group col="4" colspan="4" name="general_detail">
+							<field name="name"/>
+							<field name="isroomtype"/>
+							<field name="isservicetype"/>
+							<field name="num_adults"/>
+							<field name="num_children"/>
+							<field name="num_rooms"/>
+							<field name="is_standard"/>
+						</group>
+					</sheet>
+				</form>
+			</field>
+		</record>
+		
+		<!-- Tree view of room type -->
+		<record id="view_tms_service_type_tree" model="ir.ui.view">
+			<field name="name">tms.service.type.tree</field>
+			<field name="model">product.category</field>
+			<field name="arch" type="xml">
+                <list string="Services Types">
+					<field name="name" />
+					<field name="num_rooms" />
+                </list>
+			</field>
+		</record>
+		
+        <record id="view_tms_service_type_search" model="ir.ui.view">
+            <field name="name">tms.service.type.search</field>
+            <field name="model">product.category</field>
+            <field name="priority" eval="8" />
+            <field name="arch" type="xml">
+                <search string="Services Types">
+					<field name="name" />
+					<!-- <field name="num_rooms" /> -->
+                </search>
+            </field>
+        </record>
+
+        <record model="ir.actions.act_window" id="act_open_tms_service_type_view">
+            <field name="name">Services Types</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">product.category</field>
+            <field name="view_mode">list,form</field>
+            <field name="search_view_id" ref="view_tms_service_type_search" />
+            <field name="domain">[('isservicetype','=',True)]</field>
+            <field name="context">{'default_isservicetype': True}</field>
+			<field name="help" type="html">
+              <p class="o_view_nocontent_smiling_face">
+                Add a new service type.
+              </p>
+            </field>
+        </record>
+        <record model="ir.actions.act_window.view" id="act_open_tms_service_type_view_form">
+            <field name="act_window_id" ref="act_open_tms_service_type_view" />
+            <field name="sequence" eval="20" />
+            <field name="view_mode">form</field>
+            <field name="view_id" ref="view_tms_service_type_form" />
+        </record>
+        <record model="ir.actions.act_window.view" id="act_open_tms_service_type_view_tree">
+            <field name="act_window_id" ref="act_open_tms_service_type_view" />
+            <field name="sequence" eval="10" />
+            <field name="view_mode">list</field>
+            <field name="view_id" ref="view_tms_service_type_tree" />
+        </record>
+
+		<!-- ROOMS -->
+		<record id="view_tms_room_form" model="ir.ui.view">
+			<field name="name">tms.room.form</field>
+			<field name="model">tms.room</field>
+			<field name="arch" type="xml">
+				<form string="Room">
+					<sheet>
+						<field name="image_1920" widget="image" class="oe_avatar" options="{'preview_image': 'image_128'}"/>
+						<!-- <field name="main_image" widget="image" class="oe_avatar"/> -->
+		                <div class="oe_title">
+		                    <label for="name" class="oe_edit_only"/>
+		                    <h2><field name="name" placeholder="Room designation..."/></h2>
+		                </div>
+						<group col="4" colspan="4" name="general_detail">
+							<field name="property_id" required="1"/>
+							<field name="room_type_id" />
+							<field name="default_code" required="1" />
+							<field name="status" />
+							<field name="capacity" />
+						</group>
+						<group col="4" name="unavailability" invisible="status == 'available'">
+							<separator string="Room Unavailability" col="4" colspan="4"/>
+							<field name="start_date" />
+							<field name="end_date" />
+							<field name="reason_unavailability" />
+						</group>
+                        <notebook colspan="4">
+							<page string="Amenities">
+								<separator string="Amenities" />
+								<field name="amenities_ids" colspan="4" nolabel="1" domain="[('amenity_type','=','room')]" />
+							</page>
+							<page string="Room Images">
+								<field name="room_images" context="{'default_name': name}">
+									<list editable="bottom">
+										<field name="sequence" widget="handle"/>
+										<field name="name"/>
+										<field name="description"/>
+										<field name="image_alt"/>
+										<field name="image" widget="image" height="64" required="1"/>
+									</list>
+								</field>
+							</page>
+							<page string="Invoicing" name="invoicing">
+								<group name="properties">
+									<field
+										name="supplier_taxes_id"
+										widget="many2many_tags"
+										string="Supplier Taxes"
+									/>
+									<field
+										name="taxes_id"
+										widget="many2many_tags"
+										string="Customer Taxes"
+									/>
+								</group>
+							</page>
+						</notebook>
+					</sheet>
+				</form>
+			</field>
+		</record>
+		
+		<!-- Tree view of room -->
+		<record id="view_tms_room_tree" model="ir.ui.view">
+			<field name="name">tms.room.tree</field>
+			<field name="model">tms.room</field>
+			<field name="arch" type="xml">
+				<list string="Room">
+                    <field name="name" />
+                    <field name="property_id" />
+					<field name="room_type_id" />
+					<field name="capacity" />
+				</list>
+			</field>
+		</record>
+		
+        <record id="view_tms_room_search" model="ir.ui.view">
+            <field name="name">tms.room.search</field>
+            <field name="model">tms.room</field>
+            <field name="priority" eval="8" />
+            <field name="arch" type="xml">
+                <search string="Room">
+					<field name="name" />
+					<field name="property_id" />
+					<field name="room_type_id" />
+                </search>
+            </field>
+        </record>
+
+        <record model="ir.actions.act_window" id="act_open_tms_room_view">
+            <field name="name">Room</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">tms.room</field>
+            <field name="view_mode">list,form</field>
+            <field name="search_view_id" ref="view_tms_room_search" />
+            <field name="domain">[]</field>
+            <field name="context">{}</field>
+			<field name="help" type="html">
+              <p class="o_view_nocontent_smiling_face">
+                Add a new room.
+              </p>
+            </field>
+        </record>
+        <record model="ir.actions.act_window.view" id="act_open_tms_room_view_form">
+            <field name="act_window_id" ref="act_open_tms_room_view" />
+            <field name="sequence" eval="20" />
+            <field name="view_mode">form</field>
+            <field name="view_id" ref="view_tms_room_form" />
+        </record>
+        <record model="ir.actions.act_window.view" id="act_open_tms_room_view_tree">
+            <field name="act_window_id" ref="act_open_tms_room_view" />
+            <field name="sequence" eval="10" />
+            <field name="view_mode">list</field>
+            <field name="view_id" ref="view_tms_room_tree" />
+        </record>
+
+    </data>
+</odoo>

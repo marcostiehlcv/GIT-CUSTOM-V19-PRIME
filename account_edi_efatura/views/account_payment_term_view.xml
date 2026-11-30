@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+	<data>
+
+		<!-- Views for Account Payment Term Form View -->
+
+		<record model="ir.ui.view" id="account_payment_term_efatura_form">
+			<field name="name">account.payment.term.efatura.form</field>
+			<field name="model">account.payment.term</field>
+			<field name="inherit_id" ref="account.view_payment_term_form"/>
+			<field name="arch" type="xml">
+				<field name="name" position="after">
+					<field name="code" />
+				</field> 
+			</field>
+		</record>
+		 		
+	</data>
+</odoo>

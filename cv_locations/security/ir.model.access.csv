@@ -1,0 +1,5 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_cv_location_readonly,nam_cv_location_readonly,model_cv_location,,1,0,0,0
+access_cv_location_group_system,name_cv_location_group_system,model_cv_location,base.group_system,1,1,1,1
+access_cv_ine_location_readonly,nam_cv_ine_location_readonly,model_cv_ine_location,,1,0,0,0
+access_cv_ine_location_group_system,name_cv_ine_location_group_system,model_cv_ine_location,base.group_system,1,1,1,1

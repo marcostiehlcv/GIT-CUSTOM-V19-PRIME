@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <template id="bookings_report">
+        <t t-call="web.html_container">
+            <t t-call="web.external_layout">
+                <div class="page">
+                    <div class="oe_structure"/>
+                    <h2>Bookings Report</h2>
+                    <br></br>
+                    Date from <b><t t-esc="form_data['date_from']"/></b> to <b><t t-esc="form_data['date_to']"/></b>
+                    <br></br><br></br>
+                    <h5>Total of bookings: <t t-esc="total_bookings"/></h5>
+                    <br></br>
+                    <table class="table">
+                        <thead class="thead-dark">
+                            <tr>
+                                <th scope="col" style="width:25%;">Guests</th>
+                                <th scope="col">Room</th>
+                                <th scope="col" style="width:15%;">Conditions</th>
+                                <th scope="col" style="text-align:center;">Duration</th>
+                                <th scope="col">Check-in</th>
+                                <th scope="col">Check-out</th>
+                            </tr>
+                        </thead>
+                        <tbody style="Font-size: 12 px;">
+                            <t t-foreach="bookings_data" t-as="data">
+                                <tr>
+                                    <td><t t-esc="data['guests']"/></td>
+                                    <td><t t-esc="data['room']"/></td>
+                                    <td><t t-esc="data['conditions']"/></td>
+                                    <td style="text-align:center;"><t t-esc="data['duration']"/></td>
+                                    <td><t t-esc="data['checkin']"/></td>
+                                    <td><t t-esc="data['checkout']"/></td>
+                                </tr>
+                            </t>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="footer">
+                    <br></br>
+                    <div class="row" style="font-size: 13px;">
+                        <div class="col-6" style="text-align: left;">
+                          Page <span class="page"/> of <span class="topage"/>
+                        </div>
+                        <div class="col-6" style="text-align: right;">
+                          Report extracted from Prime TMS at
+                        <span t-esc="time.strftime('%Y-%m-%d %H:%M:%S')"/>
+                        </div>
+                    </div>
+                </div>
+            </t>
+        </t>
+    </template>
+</odoo>

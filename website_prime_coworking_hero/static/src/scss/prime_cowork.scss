@@ -1,0 +1,158 @@
+// Hero Coworking — tudo sob .s_prime_cowork
+// Layouts: spc-l-frame (Moldura) · spc-l-window (Janela) · spc-l-diptych (Díptico) · spc-l-mosaic (Mosaico)
+// Transições: spc-t-fade (Desvanecer) · spc-t-rise (Subir) · spc-kb (zoom lento, só com Desvanecer)
+$spc-blue: #224086;
+$spc-line: #D9DFEA;
+$spc-muted: #6B7489;
+$spc-empty: #EEF1F6;
+
+.s_prime_cowork {
+    background: #fff;
+    position: relative;
+
+    .spc-stage { position: relative; height: 720px; overflow: hidden; }
+    .spc-stage > .container { height: 100%; }
+    .spc-stage > .container > .row { height: 100%; align-items: center; }
+    .spc-copy { position: relative; z-index: 3; }
+    .spc-eyebrow { margin: 0 0 1.25rem; font-size: .875rem; font-weight: 600; letter-spacing: .02em; color: $spc-blue; }
+    .spc-title { color: $spc-blue; font-size: clamp(2.5rem, 4.4vw, 4rem); line-height: 1.05; font-weight: 600; letter-spacing: -.022em; margin: 0; text-wrap: balance; }
+    .spc-lead { margin: 2rem 0 0; font-size: 1.1875rem; line-height: 1.6; color: #3A4358; max-width: 30rem; }
+    .spc-actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 2.5rem; }
+    .spc-btn-ghost { background: #fff; color: #1A2238; border-color: #D5DBE7; }
+    .spc-btn-ghost:hover { background: #fff; color: #1A2238; border-color: $spc-blue; }
+
+    // ---------- media base ----------
+    .spc-media { position: absolute; left: calc(50% + 16px); z-index: 1; }
+    .spc-slide { position: absolute; inset: 0; z-index: 0; }
+    .spc-slide.spc-prev { z-index: 1; }
+    .spc-slide.spc-active { z-index: 2; }
+    .spc-ph { position: absolute; overflow: hidden; background: $spc-empty; display: none; }
+    .spc-ph img { width: 100%; height: 100%; object-fit: cover; display: block; max-width: none; transform-origin: 50% 60%; backface-visibility: hidden; }
+    &.spc-kb .spc-ph img, &.spc-t-rise .spc-ph img { will-change: transform; }
+
+    .spc-ctrl { position: absolute; z-index: 5; display: none; align-items: center; gap: 10px; }
+    .spc-nav {
+        all: unset; cursor: pointer; box-sizing: border-box;
+        width: 40px; height: 40px; border-radius: 50%; background: #fff;
+        border: 1px solid $spc-line; color: $spc-blue;
+        display: flex; align-items: center; justify-content: center; font-size: 16px;
+        transition: border-color .2s;
+    }
+    .spc-nav:hover { border-color: $spc-blue; }
+    .spc-nav:focus-visible { outline: 2px solid $spc-blue; outline-offset: 3px; }
+    .spc-count { margin-left: 10px; font-size: 15px; color: #A3ABBD; font-variant-numeric: tabular-nums; }
+    .spc-count b { font-weight: 600; color: $spc-blue; }
+
+    // ---------- 1 · Moldura (igual ao hero de produtos) ----------
+    &.spc-l-frame .spc-media {
+        top: 64px; width: 940px; height: 800px; border-radius: 14px; overflow: hidden; background: $spc-empty;
+        box-shadow: 0 50px 100px -40px rgba(22, 44, 97, .30), 0 2px 8px rgba(22, 44, 97, .06);
+    }
+    &.spc-l-frame .spc-ph-1 { display: block; inset: 0; }
+
+    // ---------- 2 · Janela (sangrada até à margem, cantos retos) ----------
+    &.spc-l-window .spc-media { top: 0; right: 0; bottom: 0; }
+    &.spc-l-window .spc-ph-1 { display: block; inset: 0; }
+    &.spc-l-window .spc-ctrl { display: flex; left: 0; bottom: 0; width: 236px; height: 80px; background: #fff; }
+
+    // ---------- 3 · Díptico (retrato na linha + paisagem sangrada) ----------
+    &.spc-l-diptych .spc-media { top: 0; right: 0; bottom: 0; }
+    &.spc-l-diptych .spc-ph-2 { display: block; left: 0; top: 23%; bottom: 0; width: 37%; }
+    &.spc-l-diptych .spc-ph-1 { display: block; left: calc(37% + 24px); right: 0; top: 0; height: 74.5%; }
+    &.spc-l-diptych .spc-ctrl { display: flex; left: calc(37% + 24px); top: 74.5%; bottom: 0; }
+
+    // ---------- 4 · Mosaico (ambiente + 2 detalhes) ----------
+    &.spc-l-mosaic .spc-media { top: 64px; height: 800px; right: unquote("max(0px, calc(50% - 956px))"); }
+    &.spc-l-mosaic .spc-ph { display: block; border-radius: 14px; }
+    &.spc-l-mosaic .spc-ph-1 { left: 0; top: 0; bottom: 0; width: 60.4%; }
+    &.spc-l-mosaic .spc-ph-2 { left: calc(60.4% + 10px); right: 0; top: 0; height: 46.5%; }
+    &.spc-l-mosaic .spc-ph-3 { left: calc(60.4% + 10px); right: 0; top: calc(46.5% + 10px); bottom: 0; }
+
+    // ---------- Transição · Desvanecer ----------
+    // a foto anterior fica opaca por baixo enquanto a nova aparece por cima (sem "buraco" cinzento a meio)
+    &.spc-t-fade .spc-ph { opacity: 0; transition: opacity .9s cubic-bezier(.4, 0, .2, 1); will-change: opacity; }
+    &.spc-t-fade .spc-active .spc-ph { opacity: 1; }
+    &.spc-t-fade .spc-prev .spc-ph { opacity: 1; transition: none; }
+    &.spc-t-fade .spc-ph-2 { transition-delay: .12s; }
+    &.spc-t-fade .spc-ph-3 { transition-delay: .24s; }
+    &.spc-t-fade.spc-kb .spc-ph img { transform: scale(1); transition: transform 0s linear 1.4s; }
+    &.spc-t-fade.spc-kb.spc-ready .spc-active .spc-ph img,
+    &.spc-t-fade.spc-kb.spc-ready .spc-prev .spc-ph img { transform: scale(1.06); transition: transform var(--spc-dur, 8s) linear; }
+
+    // ---------- Transição · Subir (a foto nova sobe a partir da linha) ----------
+    // só opacity + transform (aceleradas pela GPU)
+    &.spc-t-rise .spc-ph { opacity: 0; transform: translate3d(0, 56px, 0); transition: none; will-change: opacity, transform; }
+    &.spc-t-rise .spc-prev .spc-ph { opacity: 1; transform: none; }
+    &.spc-t-rise .spc-active .spc-ph { opacity: 1; transform: none; transition: opacity .7s cubic-bezier(.4, 0, .2, 1), transform 1.3s cubic-bezier(.16, 1, .3, 1); }
+    &.spc-t-rise .spc-active .spc-ph-2 { transition-delay: .12s; }
+    &.spc-t-rise .spc-active .spc-ph-3 { transition-delay: .24s; }
+    &.spc-t-rise .spc-ph img { transform: scale(1.08); transform-origin: 50% 100%; transition: none; }
+    &.spc-t-rise .spc-prev .spc-ph img, &.spc-t-rise .spc-active .spc-ph img { transform: scale(1); }
+    &.spc-t-rise .spc-active .spc-ph img { transition: transform 1.6s cubic-bezier(.16, 1, .3, 1); }
+    &.spc-t-rise .spc-active .spc-ph-2 img { transition-delay: .12s; }
+    &.spc-t-rise .spc-active .spc-ph-3 img { transition-delay: .24s; }
+
+    // ---------- Linha de transição + separadores ----------
+    .spc-seam { position: relative; z-index: 4; border-top: 1px solid $spc-line; }
+    .spc-seam-left { position: relative; }
+    .spc-arrow {
+        position: absolute; top: -20px; left: calc(var(--bs-gutter-x, 1.5rem) * .5);
+        width: 40px; height: 40px; border-radius: 50%; background: #fff; border: 1px solid $spc-line;
+        display: flex; align-items: center; justify-content: center; color: $spc-blue;
+    }
+    .spc-tabs { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 1rem; }
+    .spc-tab { all: unset; cursor: pointer; position: relative; display: flex; flex-direction: column; padding-top: 18px; min-width: 0; }
+    .spc-tab:focus-visible { outline: 2px solid $spc-blue; outline-offset: 4px; }
+    .spc-bar { position: absolute; left: 0; right: 0; top: -2px; height: 3px; }
+    .spc-bar-fill { display: block; height: 3px; width: 100%; background: $spc-blue; transform: scaleX(0); transform-origin: left center; will-change: transform; }
+    .spc-tab-name { font-size: .875rem; font-weight: 600; color: $spc-muted; }
+    .spc-tab.spc-active .spc-tab-name { color: $spc-blue; }
+    .spc-tab-sub { margin-top: 3px; font-size: .8125rem; color: #8A92A6; }
+
+    @media (max-width: 1199.98px) {
+        .spc-stage { height: 640px; }
+        &.spc-l-frame .spc-media { width: 820px; height: 698px; top: 56px; }
+        &.spc-l-mosaic .spc-media { height: 698px; top: 56px; }
+    }
+    @media (max-width: 991.98px) {
+        .spc-stage { height: auto; padding-top: 3rem; }
+        .spc-stage > .container > .row { height: auto; }
+        &[class*="spc-l-"] .spc-media {
+            position: relative; inset: auto; width: auto; height: auto;
+            margin: 2.5rem calc(var(--bs-gutter-x, 1.5rem) * .5) 0;
+            aspect-ratio: 4 / 3; max-height: 460px; border-radius: 12px 12px 0 0; overflow: hidden; box-shadow: none;
+        }
+        &[class*="spc-l-"] .spc-ph-1 { display: block; inset: 0; width: auto; height: auto; border-radius: 0; }
+        &[class*="spc-l-"] .spc-ph-2, &[class*="spc-l-"] .spc-ph-3, &[class*="spc-l-"] .spc-ctrl { display: none; }
+        .spc-seam-left, .spc-tab-sub { display: none; }
+        .spc-tabs { padding-bottom: .5rem; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+        .spc-ph { transform: none !important; }
+        .spc-ph img { transform: none !important; transition: none !important; }
+    }
+}
+
+// No editor: sem animações, para se poder clicar e trocar cada foto
+body.editor_enable .s_prime_cowork .spc-ph,
+body.editor_enable .s_prime_cowork .spc-ph img,
+.o_editable .s_prime_cowork .spc-ph,
+.o_editable .s_prime_cowork .spc-ph img { transition: none !important; }
+body.editor_enable .s_prime_cowork .spc-tab.spc-active .spc-bar-fill,
+.o_editable .s_prime_cowork .spc-tab.spc-active .spc-bar-fill { transform: scaleX(1) !important; }
+
+// Painel de opções (só no editor)
+.spc-panel {
+    position: absolute; z-index: 1200; width: 380px; background: #fff; color: #1A2238;
+    border: 1px solid #D9DFEA; border-radius: 10px; box-shadow: 0 18px 40px -16px rgba(22, 44, 97, .35);
+    padding: 14px 16px; font: 13px/1.4 'Fira Sans', system-ui, sans-serif;
+    display: flex; flex-direction: column; gap: 10px;
+    .spc-panel-head { display: flex; justify-content: space-between; align-items: center; font-weight: 600; color: $spc-blue; }
+    .spc-panel-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+    .spc-panel-row > b { width: 100%; font-size: 11px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: #8A92A6; }
+    button { all: unset; cursor: pointer; padding: 6px 10px; border: 1px solid #D9DFEA; border-radius: 6px; font-size: 13px; color: #1A2238; }
+    button:hover { border-color: $spc-blue; }
+    button.on { background: $spc-blue; border-color: $spc-blue; color: #fff; }
+    .spc-x { border: 0; padding: 2px 6px; color: #8A92A6; }
+    .spc-hint { font-size: 12px; color: #8A92A6; }
+}

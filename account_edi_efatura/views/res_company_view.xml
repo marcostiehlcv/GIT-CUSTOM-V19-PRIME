@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+	<data>
+
+		<!-- Views for Company Form View -->
+
+		<record model="ir.ui.view" id="res_company_efatura_form">
+			<field name="name">res.company.efatura.form</field>
+			<field name="model">res.company</field>
+			<field name="inherit_id" ref="base.view_company_form"/>
+			<field name="arch" type="xml">
+				<field name="company_registry" position="after">
+					<field name="software_name" />
+					<field name="software_code" />
+					<field name="software_version" />
+					<field name="dfe_transmitter_id" />
+				</field> 
+			</field>
+		</record>
+		 		
+	</data>
+</odoo>

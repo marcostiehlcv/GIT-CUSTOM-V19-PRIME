@@ -1,0 +1,81 @@
+.o_booking_left {
+	text-align: center;
+	color: white;
+	background-color: @odoo-brand-optional;
+	padding: 8px;
+}
+
+.o_booking_left_request {
+	text-align: center;
+	color: white;
+	background-color: #f5c418;
+	padding: 8px;
+}
+
+.o_booking_left_pending {
+	text-align: center;
+	color: white;
+	background-color: #f7ad43;
+	padding: 8px;
+}
+
+.o_booking_left_checkin {
+	text-align: center;
+	color: white;
+	background-color: #3a8d47;
+	padding: 8px;
+}
+
+.o_booking_left_checkout {
+	text-align: center;
+	color: white;
+	background-color: #373052;
+	padding: 8px;
+}
+.o_booking_left_paid {
+	text-align: center;
+	color: white;
+	background-color: #303F9F;
+	padding: 8px;
+}
+
+.o_booking_left_no_show {
+	text-align: center;
+	color: white;
+	background-color: #7c749a;
+	padding: 8px;
+}
+
+.o_booking_left_cancelled {
+	text-align: center;
+	color: white;
+	background-color: #f40f1a;
+	padding: 8px;
+
+}
+
+.o_booking_left_confirmed {
+	text-align: center;
+	color: white;
+	background-color: #5bd970;
+	padding: 8px;
+
+}
+
+.o_day {
+	font-size: 18px;
+}
+.badge {
+	display: inline-block;
+    min-width: 10px;
+    padding: 3px 7px;
+    font-size: 12px;
+    font-weight: bold;
+    color: #ffffff;
+    line-height: 1;
+    vertical-align: middle;
+    white-space: nowrap;
+    text-align: center;
+    background-color: #aea79f;
+    border-radius: 10px;
+}

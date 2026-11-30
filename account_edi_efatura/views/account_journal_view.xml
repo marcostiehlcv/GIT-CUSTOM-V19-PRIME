@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+	<data>
+
+		<!-- Views for Account Journal Form View -->
+
+		<record model="ir.ui.view" id="account_journal_efatura_form">
+			<field name="name">account.journal.efatura.form</field>
+			<field name="model">account.journal</field>
+			<field name="inherit_id" ref="account.view_account_journal_form"/>
+			<field name="arch" type="xml">
+				<field name="type" position="after">
+					<field name="dfe_led_id" />
+					<field name="dfe_doc_type_id" />
+					<field name="invoice_receipt_payment_journal" />
+					<field name="sales_receipt_payment_journal" />
+				</field>
+				<field name="code" position="replace">
+					<field name="code" readonly = "dfe_led_id != False" />
+				</field> 
+			</field>
+		</record>
+		 		
+	</data>
+</odoo>

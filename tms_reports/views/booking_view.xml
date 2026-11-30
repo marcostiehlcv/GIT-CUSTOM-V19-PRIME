@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+	<data>
+
+		<record id="view_tms_booking_reports_form" model="ir.ui.view">
+            <field name="name">tms.booking.reports.form</field>
+            <field name="model">tms.booking</field>
+            <field name="inherit_id" ref="tms_reservation.view_tms_booking_form"/>
+            <field name="arch" type="xml">
+                <xpath expr="//button[@name='action_confirmed']" position="after">
+					<button name="action_print" type="object" string="Print Booking" invisible="id == False" class="oe_highlight"/>
+                </xpath>			
+			</field>
+        </record>
+
+	</data>
+</odoo>

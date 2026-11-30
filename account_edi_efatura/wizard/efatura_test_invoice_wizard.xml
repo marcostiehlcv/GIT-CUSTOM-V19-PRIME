@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<odoo>
+
+    <record id="view_efatura_test_invoice_wizard_form" model="ir.ui.view">
+        <field name="name">efatura.test.invoice.wizard.form</field>
+        <field name="model">efatura.test.invoice.wizard</field>
+        <field name="arch" type="xml">
+            <form string="Generate Test Invoices">
+				<sheet>
+                    <group string="Invoice">
+                        <group>
+                            <field name="company_id"/>
+                            <field name="partner_id"/>
+                            <field name="journal_id"/>
+                            <field name="invoice_date"/>
+                        </group>
+                        <group>
+                            <field name="invoice_count"/>
+                            <field name="lines_per_invoice"/>
+                            <field name="reference_prefix"/>
+                        </group>
+                    </group>
+
+                    <group string="Products">
+                        <field name="product_ids" widget="many2many_tags" options="{'no_create': True}"/>
+                        <div class="text-muted">
+                            If no products are selected, all saleable
+                            products will be used.
+                        </div>
+                    </group>
+
+                    <group string="Quantity">
+                        <group>
+                            <field name="quantity_min"/>
+							<field name="quantity_integer"/>
+						</group>
+                        <group>
+                            <field name="quantity_max"/>
+                        </group>
+                    </group>
+
+                    <group string="Price">
+                        <group>
+                            <field name="price_min"/>
+							<field name="price_integer"/>
+                        </group>
+                        <group>
+                            <field name="price_max"/>
+                        </group>
+                    </group>
+
+                    <group string="Discount">
+                        <field name="discount_enabled"/>
+                        <field name="discount_min" invisible="not discount_enabled"/>
+                        <field name="discount_max" invisible="not discount_enabled"/>
+                    </group>
+
+                    <group string="Taxes">
+                        <field name="tax_ids" widget="many2many_tags"/>
+                    </group>
+
+                    <group string="Options">
+                        <field name="post_invoices"/>
+                    </group>
+
+                    <separator string="Generation Summary"/>
+                    <group>
+                        <label for="generated_count" string="Total generated"/>
+                        <field name="generated_count" readonly="1"/>
+                    </group>
+                </sheet>
+
+                <footer>
+                    <button name="action_generate" string="Generate Invoices" type="object" class="btn-primary"/>
+                    <button string="Cancel" special="cancel" class="btn-secondary"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_efatura_test_invoice_wizard" model="ir.actions.act_window">
+        <field name="name">Generate Test Invoices</field>
+        <field name="res_model">efatura.test.invoice.wizard</field>
+        <field name="view_mode">form</field>
+        <field name="target">new</field>
+    </record>
+	
+
+</odoo>

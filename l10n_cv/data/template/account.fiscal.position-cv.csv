@@ -1,0 +1,2 @@
+"id","sequence","name","auto_apply","vat_required","country_id","country_group_id","tax_ids/tax_src_id","tax_ids/tax_dest_id","name@pt"
+"fiscal_position_national_customers","1","Cabo Verde","1","1","base.cv","","","","Cabo Verde"

@@ -1,0 +1,51 @@
+<odoo>
+	<data>
+			
+        <menuitem
+            id="menu_prime_import"
+            name="Prime Data Import"
+            web_icon="prime_import,static/description/icon.png" groups="base.group_system"
+            sequence="20"/>
+
+		<menuitem id="menu_prime_import_flat_tables"
+			parent="menu_prime_import"
+			sequence="5"
+			name="Flat Tables" groups="base.group_system"
+			/>		
+
+		<menuitem id="menu_prime_flat_partner"
+			name="Flat Partners"
+			parent="menu_prime_import_flat_tables"
+			sequence="5"
+			action="act_open_prime_flat_partner_view"
+			groups="base.group_system"/>
+
+		<menuitem id="menu_prime_flat_user"
+			name="Flat Users"
+			parent="menu_prime_import_flat_tables"
+			sequence="10"
+			action="act_open_prime_flat_user_view"
+			groups="base.group_system"/>
+
+		<menuitem id="menu_flat_cv_ine_location"
+			name="Flat INE Locations"
+			parent="menu_prime_import_flat_tables"
+			sequence="15"
+			action="act_open_flat_cv_ine_location_view"
+			groups="base.group_system"/>
+
+		<menuitem id="menu_flat_cv_location"
+			name="Flat Locations"
+			parent="menu_prime_import_flat_tables"
+			sequence="20"
+			action="act_open_flat_cv_location_view"
+			groups="base.group_system"/>
+
+		<menuitem id="menu_prime_import_actions"
+			parent="menu_prime_import"
+			sequence="10"
+			name="Actions" groups="base.group_system"
+			/>		
+
+	</data>
+</odoo>

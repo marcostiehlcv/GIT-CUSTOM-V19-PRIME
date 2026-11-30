@@ -1,0 +1,322 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <!-- ===================== FORM VIEW ===================== -->
+    <record id="view_cv_transport_document_form" model="ir.ui.view">
+        <field name="name">cv.transport.document.form</field>
+        <field name="model">cv.transport.document</field>
+        <field name="arch" type="xml">
+            <form string="Transport Document">
+                <header>
+                    <button name="action_fill_from_picking"
+                            string="Fill from Transfer"
+                            type="object" class="btn-secondary"
+                            invisible="state != 'draft' or not picking_id"/>
+                    <button name="action_send_to_dnre" string="Send to DNRE"
+                            type="object" class="btn-primary"
+                            invisible="state != 'draft'"/>
+                    <button name="action_send_dfe"
+                            string="Send DFE in contingency"
+                            type="object"
+                            groups="account.group_account_invoice"
+							invisible = "state == 'draft' or document_delivered == True"	
+							/>
+							
+                    <field name="state" widget="statusbar"
+                           statusbar_visible="draft,sent,accepted"/>
+                </header>
+                <sheet>
+					<field name="document_sent" invisible="1" />
+					<field name="document_delivered" invisible="1" />
+                    <div class="oe_button_box" name="button_box"/>
+                    <widget name="web_ribbon" title="Draft"
+                            bg_color="text-bg-warning"
+                            invisible="state != 'draft'"/>
+                    <widget name="web_ribbon" title="Accepted"
+                            bg_color="text-bg-success"
+                            invisible="state != 'accepted'"/>
+                    <widget name="web_ribbon" title="Rejected"
+                            bg_color="text-bg-danger"
+                            invisible="state != 'rejected'"/>
+
+                    <div class="oe_title">
+                        <label for="name"/>
+                        <h1><field name="name" placeholder="Document Number"/></h1>
+                        <label for="code_uid"/>
+                        <h2><field name="code_uid" readonly="1"/></h2>
+                    </div>
+
+                    <group>
+                        <group string="Issuance">
+                            <field name="picking_id"/>
+                            <field name="document_type_code"/>
+                            <field name="dfe_document_led_id" required="1"/>
+                            <field name="issue_date"/>
+                            <field name="issue_time"/>
+                            <field name="issue_mode"/>
+                            <field name="company_id" groups="base.group_multi_company"/>
+                        </group>
+                        <group string="Entities">
+                            <field name="partner_id" required="1"/>
+                            <field name="transporter_id" required="1"/>
+                            <field name="receiver_type_code" required="1"/>
+                            <field name="transport_document_type_code" required="1"/>
+                        </group>
+                    </group>
+					<group>
+						<field name="notes"/>
+					</group>
+					
+                    <notebook>
+						<!-- Na página "Lines" do formulário, atualizar o tree das line_ids: -->
+						<page string="Lines" name="lines">
+							<field name="line_ids">
+								<list editable="bottom">
+									<field name="sequence" widget="handle"/>
+									<field name="line_type_code"/>
+									<field name="product_id"/>
+									<field name="emitter_identification"/>
+									<field name="description"/>
+									<field name="quantity"/>
+									<field name="price_unit"/>
+									<field name="discount"/>
+									<field name="tax_ids" widget="many2many_tags"/>
+									<field name="dfe_reason_not_settlement_tax_id" string="Exempt Reason" required="dfe_reason_not_settlement_tax_mandatory == True" options="{'no_create': True,'no_create_edit': True}"/>
+									<field name="currency_id" column_invisible="1"/>
+									<field name="price_subtotal"/>
+									<field name="price_tax"/>
+									<field name="price_total"/>
+									<!-- Campos para XML (ocultos) -->
+									<field name="price" column_invisible="1"/>
+									<field name="price_extension" column_invisible="1"/>
+									<field name="net_total" column_invisible="1"/>
+									<field name="tax_type_code" column_invisible="1"/>
+									<field name="tax_percentage" column_invisible="1"/>
+								</list>
+							</field>
+						</page>
+                        <page string="Transport Route">
+                            <field name="route_ids" widget="one2many" mode="list,form" context="{'default_transport_document_id': id}">
+                                <list string="Transport Route" editable="bottom" default_order="sequence asc">
+                                    <field name="sequence" widget="handle"/>
+                                    <field name="location_type"/>
+                                    <field name="partner_id"/>
+                                    <field name="city"/>
+                                    <field name="street"/>
+                                    <field name="start_datetime"/>
+                                    <field name="end_datetime"/>
+                                    <field name="transport_mode_code"/>
+                                    <field name="vehicle_registration_code"/>
+                                </list>
+                                <form string="Transport Route Location">
+                                    <sheet>
+                                        <group>
+                                            <group string="Location">
+                                                <field name="sequence"/>
+                                                <field
+                                                    name="location_type"
+                                                    readonly="1"
+                                                />
+                                                <field name="partner_id"/>
+                                                <field name="address_name"/>
+                                            </group>
+                                            <group string="Transport">
+                                                <field name="transport_mode_code"/>
+                                                <field
+                                                    name="vehicle_registration_code"
+                                                />
+                                            </group>
+                                        </group>
+                                        <separator string="Address"/>
+                                        <group>
+                                            <group>
+                                                <field name="country_id"/>
+                                                <field name="state_id"/>
+                                                <field name="city"/>
+                                                <field name="region"/>
+                                                <field name="street"/>
+                                                <field name="street_detail"/>
+                                            </group>
+                                            <group>
+                                                <field name="building_name"/>
+                                                <field name="building_number"/>
+                                                <field name="building_floor"/>
+                                                <field name="postal_code"/>
+                                                <field name="address_detail"/>
+                                                <field name="address_code"/>
+                                            </group>
+                                        </group>
+                                        <separator string="Transport Duration"/>
+                                        <group>
+                                            <group>
+                                                <field name="start_datetime"/>
+                                            </group>
+                                            <group>
+                                                <field name="end_datetime"/>
+                                            </group>
+                                        </group>
+                                        <group>
+                                            <field name="notes"/>
+                                        </group>
+                                    </sheet>
+                                </form>
+                            </field>
+                        </page>						
+						<page id="efatura_documents"
+							  string="Efatura Documents"
+							  groups="account.group_account_invoice"
+							  invisible="efatura_document_ids == []">
+							<group col="4">
+								<field name="dfe_contingency_id_mandatory" invisible="1"/>
+								<field name="dfe_contingency_desc_mandatory" invisible="1"/>
+								<field name="code_uid" />
+								<field name="dfe_document_date" />
+								<field name="dfe_serie" readonly="1"/>
+								<field name="dfe_number" readonly="1"/>
+								<field name="repository_pe"/>
+								<field name="dfe_transmission_mode_id"/>
+								<field name="dfe_contingency_id" required="dfe_contingency_id_mandatory == True"/>
+								<field name="dfe_contingency_description" required="dfe_contingency_desc_mandatory == True"/>
+								<field name="dfe_reason_id"/>
+								<field name="is_old_document"/>
+								<field name="dfe_issue_reason"/>
+							</group>
+							<group>
+								<separator string="Efatura Requests" colspan="4"/>
+								<field name="efatura_requests_ids" options="{'no_open': '1'}" nolabel="1" colspan="4">
+									<list create="false" delete="false" edit="false" decoration-danger="state == 'failure'" decoration-success="state == 'success'">
+										<field name="type"/>
+										<field name="state"/>
+										<field name="dfe_event_type_id"/>
+										<field name="create_date" />
+										<field name="message_description"/>
+									</list>
+									<form create="false" delete="false" edit="false">
+										<sheet>
+											<field name="type"/>
+											<field name="state"/>
+											<field name="dfe_event_type_id"/>
+											<group>
+												<field name="message_description"/>
+											</group>
+											<group col="4">
+												<field name="message_source" />
+												<field name="message_type"/>
+												<field name="message_datetime"/>
+												<field name="message_code"/>
+												<field name="message_description"/>
+											</group>
+										</sheet>
+									</form>
+								</field>
+							</group>
+							<group>
+								<separator string="Efatura Document" colspan="4"/>
+								<field name="efatura_document_ids" nolabel="1" colspan="4">
+									<list create="false" delete="false" edit="false" decoration-danger="error">
+										<field name="name"/>
+										<field name="state"/>
+										<field name="error" invisible="1"/>
+										<button name="action_export_xml"
+												type="object"
+												class="oe_link oe_inline"
+												string="Download"
+												groups="account.group_account_invoice"
+												invisible="error == False"/>
+									</list>
+								</field>
+							</group>
+						</page>
+                    </notebook>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+
+    <!-- ===================== TREE VIEW ===================== -->
+    <record id="view_cv_transport_document_tree" model="ir.ui.view">
+        <field name="name">cv.transport.document.tree</field>
+        <field name="model">cv.transport.document</field>
+        <field name="arch" type="xml">
+            <list string="Transport Documents"
+                  decoration-success="state == 'accepted'"
+                  decoration-danger="state == 'rejected'"
+                  decoration-muted="state == 'draft'">
+                <field name="name"/>
+                <field name="code_uid"/>
+                <field name="picking_id" optional="show"/>
+                <field name="issue_date"/>
+                <field name="partner_id"/>
+                <field name="transporter_id" optional="hide"/>
+                <field name="issue_mode"/>
+                <field name="state" widget="badge"
+                       decoration-success="state == 'accepted'"
+                       decoration-warning="state == 'draft'"
+                       decoration-danger="state == 'rejected'"/>
+				<field name="dfe_issue_status" widget="badge" decoration-danger="dfe_issue_status == 'not_issued'" decoration-success="dfe_issue_status == 'issued'" />
+            </list>
+        </field>
+    </record>
+
+    <!-- ===================== SEARCH VIEW ===================== -->
+    <record id="view_cv_transport_document_search" model="ir.ui.view">
+        <field name="name">cv.transport.document.search</field>
+        <field name="model">cv.transport.document</field>
+        <field name="arch" type="xml">
+            <search string="Search Transport Documents">
+                <field name="name"/>
+                <field name="code_uid"/>
+                <field name="picking_id"/>
+                <field name="partner_id"/>
+                <field name="transporter_id"/>
+                <filter name="filter_draft" string="Draft"
+                        domain="[('state', '=', 'draft')]"/>
+                <filter name="filter_accepted" string="Accepted"
+                        domain="[('state', '=', 'accepted')]"/>
+                <filter name="filter_rejected" string="Rejected"
+                        domain="[('state', '=', 'rejected')]"/>
+                <separator/>
+				<group>
+                    <filter name="group_picking" string="Transfer"
+                            context="{'group_by': 'picking_id'}"/>
+                    <filter name="group_partner" string="Receiver"
+                            context="{'group_by': 'partner_id'}"/>
+                    <filter name="group_date" string="Issue Date"
+                            context="{'group_by': 'issue_date'}"/>
+                    <filter name="group_state" string="State"
+                            context="{'group_by': 'state'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <!-- ===================== ACTION & MENU ===================== -->
+    <record id="action_cv_transport_document" model="ir.actions.act_window">
+        <field name="name">Transport Documents</field>
+        <field name="res_model">cv.transport.document</field>
+        <field name="view_mode">list,form</field>
+        <field name="search_view_id" ref="view_cv_transport_document_search"/>
+        <field name="context">{'search_default_filter_draft': 1}</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">
+                Create your first Transport Document
+            </p>
+            <p>
+                Documents generated here will be sent to the DNRE in XML format
+                according to the official e-Fatura XSD of Cabo Verde.
+            </p>
+        </field>
+    </record>
+
+    <menuitem id="menu_cv_efatura_root"
+              name="Cabo Verde e-Fatura"
+              parent="stock.menu_stock_root"
+              sequence="100"/>
+
+    <menuitem id="menu_cv_transport_document"
+              name="Transport Documents"
+              parent="menu_cv_efatura_root"
+              action="action_cv_transport_document"
+              sequence="10"/>
+</odoo>

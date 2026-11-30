@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <record id="group_tms_manager" model="res.groups">
+            <field name="name">TMS Manager</field>
+            <!-- <field name="privilege_id" ref="module_category_tms"/> -->
+            <field name="user_ids" eval="[(4, ref('base.user_admin'))]"/>
+            <field name="implied_ids" eval="[(4, ref('base.group_user'))]"/>
+        </record>
+        <record id="group_tms_hotel" model="res.groups">
+            <field name="name">TMS Hotel</field>
+            <!-- <field name="privilege_id" ref="module_category_tms"/> -->
+            <field name="implied_ids" eval="[(4, ref('base.group_user'))]"/>
+        </record>
+
+		<record id="tms_room_comp_rule" model="ir.rule">
+			<field name="name" >TMS Rooms multi-company</field>
+			<field name="model_id" ref="model_tms_room"/>
+            <field name="groups"
+                   eval="[(4, ref('tms_core.group_tms_manager')), (4, ref('tms_core.group_tms_hotel'))]"/>
+			<field name="domain_force"> ['|', ('company_id', 'in', company_ids), ('company_id', '=', False)]</field>
+		</record>
+
+    </data>
+</odoo>

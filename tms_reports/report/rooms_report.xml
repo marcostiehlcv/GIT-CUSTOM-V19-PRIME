@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <template id="rooms_report">
+        <t t-call="web.html_container">
+            <t t-call="web.external_layout">
+                <div class="page">
+                    <div class="oe_structure"/>
+                    <h2>Rooms Report</h2>
+                    <br></br>
+                    Date from <b><t t-esc="form_data['date_from']"/></b> to <b><t t-esc="form_data['date_to']"/></b>
+                    <br></br><br></br>
+                    <h5>Total of bookings: <t t-esc="total_bookings"/></h5>
+                    <br></br>
+                    <h5>Bookings by Rooms</h5>
+                    <table class="table">
+                        <thead class="thead-dark">
+                            <tr>
+                                <th scope="col">Room</th>
+                                <th scope="col" style="width: 25%;">Total</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <t t-foreach="bookings_by_rooms_data" t-as="data">
+                                <tr>
+                                    <th scope="row"> <t t-esc="data['room']"/> </th>
+                                    <td><t t-esc="data['total']"/></td>
+                                </tr>
+                            </t>
+                        </tbody>
+                    </table>
+                    <br></br>
+                    <h5>Bookings by Room Typology</h5>
+                    <table class="table">
+                        <thead class="thead-dark">
+                            <tr>
+                                <th scope="col">Typology</th>
+                                <th scope="col" style="width: 25%;">Total</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <t t-foreach="bookings_by_room_typology_data" t-as="data">
+                                <tr>
+                                    <th scope="row"> <t t-esc="data['room_type']"/> </th>
+                                    <td><t t-esc="data['total']"/></td>
+                                </tr>
+                            </t>
+                        </tbody>
+                    </table>
+                    <p style="page-break-before:always;"> </p>
+                    <br></br>
+                    <h5>Bookings by Booking Conditions</h5>
+                    <table class="table">
+                        <thead class="thead-dark">
+                            <tr>
+                                <th scope="col">Booking Condition</th>
+                                <th scope="col" style="width: 25%;">Total</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <t t-foreach="bookings_by_conditions_data" t-as="data">
+                                <tr>
+                                    <th scope="row"> <t t-esc="data['booking_condition']"/> </th>
+                                    <td><t t-esc="data['total']"/></td>
+                                </tr>
+                            </t>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="footer">
+                    <br></br>
+                    <div class="row" style="font-size: 13px;">
+                        <div class="col-6" style="text-align: left;">
+                          Page <span class="page"/> of <span class="topage"/>
+                        </div>
+                        <div class="col-6" style="text-align: right;">
+                          Report extracted from Prime TMS at
+                        <span t-esc="time.strftime('%Y-%m-%d %H:%M:%S')"/>
+                        </div>
+                    </div>
+                </div>
+            </t>
+        </t>
+    </template>
+</odoo>

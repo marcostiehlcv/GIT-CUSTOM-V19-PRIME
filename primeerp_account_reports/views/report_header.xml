@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+		<template id="report_invoice_header_primeerp" inherit_id="web.external_layout_standard">
+			<div t-attf-class="header o_company_#{company.id}_layout" position="replace">
+				<div t-attf-class="header o_company_#{company.id}_layout" t-att-style="report_header_style">
+					<div class="o_clean_header">
+						<div class="row">
+							<div class="col-6">
+								<img t-if="company.logo" t-att-src="image_data_uri(company.logo)" alt="Logo" style="margin:0;padding:0;max-height: 60px;"/>
+							</div>
+							<div class="col-5 offset-1" name="company_address">
+								<div style="text-align:right;font-size:14px;">
+									<strong><div t-if="company.name"><span t-field="company.name"/></div></strong>
+									<div t-if="company.street"><span t-field="company.street"/></div>
+									<div t-if="company.city or company.country_id">
+										<span t-if="company.city"><span t-field="company.city"/></span>
+										<span t-if="company.city and company.country_id"> - </span>
+										<span t-if="company.country_id"><span t-field="company.country_id.name"/></span>
+									</div>
+									<div t-if="company.phone or company.email">
+										<span t-if="company.phone">Tel <span t-field="company.phone"/></span>
+										<span t-if="company.phone and company.email"> / </span>
+										<span t-if="company.email">Email <span t-field="company.email"/></span>
+									</div>
+									<div t-if="company.website"><span t-field="company.website"/></div>
+									<div t-if="company.nif or company.share_capital">
+										<span t-if="company.nif">Tax ID <span t-field="company.nif"/></span>
+										<span t-if="company.nif and company.share_capital"> / </span>
+										<span t-if="company.share_capital">Share Capital <span t-field="company.share_capital"/></span>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+			
+        </template>
+
+    </data>
+</odoo>

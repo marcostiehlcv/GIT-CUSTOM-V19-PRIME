@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+	<data>
+
+		<!-- Views for Partners Form View -->
+
+		<record model="ir.ui.view" id="res_partner_tms_core_form">
+			<field name="name">res.partner.tms.core.form</field>
+			<field name="model">res.partner</field>
+			<field name="inherit_id" ref="base.view_partner_form"/>
+			<field name="arch" type="xml">
+                <xpath expr="//notebook" position="before">
+                    <group>
+                        <group>
+							<field name="id_number"/>
+							<field name="gender"/>
+							<field name="birth_date"/>
+							<field name="age"/>
+							<field name="document_type"/>
+							<field name="partner_type"/>
+                        </group>
+                    </group>
+				</xpath>
+
+			</field>
+		</record>
+		
+	</data>
+</odoo>

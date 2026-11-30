@@ -1,0 +1,668 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* tms_reports
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0-20251222\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-08-24 16:02+0000\n"
+"PO-Revision-Date: 2026-08-24 16:02+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: tms_reports
+#: model_terms:ir.ui.view,arch_db:tms_reports.report_booking_folio_document
+msgid "&amp;nbsp;<span>on</span>&amp;nbsp;"
+msgstr ""
+
+#. module: tms_reports
+#: model:ir.actions.report,print_report_name:tms_reports.action_report_tms_booking
+msgid "('Booking')"
+msgstr ""
+
+#. module: tms_reports
+#: model:ir.actions.report,print_report_name:tms_reports.action_report_tms_booking_folio
+msgid "('Folio')"
+msgstr ""
+
+#. module: tms_reports
+#: model_terms:ir.ui.view,arch_db:tms_reports.guests_report
+msgid "21 to 35"
+msgstr "21 a 35"
+
+#. module: tms_reports
+#: model_terms:ir.ui.view,arch_db:tms_reports.guests_report
+msgid "36 to 50"
+msgstr "36 a 50"
+
+#. module: tms_reports
+#: model_terms:ir.ui.view,arch_db:tms_reports.guests_report
+msgid "51 to 65"
+msgstr "51 a 65"
+
+#. module: tms_reports
+#: model_terms:ir.ui.view,arch_db:tms_reports.bookings_report
+#: model_terms:ir.ui.view,arch_db:tms_reports.guests_report
+#: model_terms:ir.ui.view,arch_db:tms_reports.rooms_report
+#: model_terms:ir.ui.view,arch_db:tms_reports.tourist_tax
+msgid ""
+"<br/>\n"
+"                    Date from"
+msgstr "<br/> Data Início"
+
+#. module: tms_reports
+#: model:mail.template,body_html:tms_reports.tms_folio_email_template
+msgid ""
+"<div style=\"margin: 0px; padding: 0px;\">\n"
+"    <p style=\"margin: 0px; padding: 0px; font-size: 12px;\">\n"
+"        Hello,\n"
+"        <br/><br/>\n"
+"        Your booking <strong><t t-out=\"object.booking_id.reservation_no or ''\"/></strong> amounting in <strong><t t-out=\"object.get_total_amount_reports()\"/></strong>\n"
+"            has been confirmed.<br/>\n"
+"            Thank you for your trust!\n"
+"        <br/><br/>\n"
+"        Do not hesitate to contact us if you have any questions.\n"
+"        <br/><br/>\n"
+"    </p>\n"
+"</div>"
+msgstr ""
+
+#. module: tms_reports
+#: model_terms:ir.ui.view,arch_db:tms_reports.report_booking_folio_document
+msgid ""
+"<span groups=\"account.group_show_line_subtotals_tax_excluded\">Amount</span>\n"
+"\t\t\t\t\t\t\t\t\t<span groups=\"account.group_show_line_subtotals_tax_included\">Total Price</span>"
+msgstr ""
+"<span "
+"groups=\"account.group_show_line_subtotals_tax_excluded\">Montante</span> "
+"<span groups=\"account.group_show_line_subtotals_tax_included\">Preço "
+"Total</span>"
+
+#. module: tms_reports
+#: model_terms:ir.ui.view,arch_db:tms_reports.report_booking_folio_document
+msgid "<span>Disc.%</span>"
+msgstr "<span>Desc.%</span>"
+
+#. module: tms_reports
+#: model_terms:ir.ui.view,arch_db:tms_reports.report_booking_folio_document
+#: model_terms:ir.ui.view,arch_db:tms_reports.report_tms_booking_document
+msgid "<span>Printed on: </span>"
+msgstr "<span>Impresso em: </span>"
+
+#. module: tms_reports
+#: model_terms:ir.ui.view,arch_db:tms_reports.report_booking_folio_document
+msgid "<strong class=\"mr16\">Subtotal</strong>"
+msgstr ""
+
+#. module: tms_reports
+#: model_terms:ir.ui.view,arch_db:tms_reports.report_tms_booking_document
+msgid "<strong>Accommodations</strong>"
+msgstr "<strong>Acomomações</strong>"
+
+#. module: tms_reports
+#: model_terms:ir.ui.view,arch_db:tms_reports.report_tms_booking_document
+msgid "<strong>Booking Details</strong>"
+msgstr "<strong>Detalhes da Reserva</strong>"
+
+#. module: tms_reports
+#: model_terms:ir.ui.view,arch_db:tms_reports.report_booking_folio_document
+msgid "<strong>Comment:</strong>"
+msgstr "<strong>Observações:</strong>"
+
+#. module: tms_reports
+#: model_terms:ir.ui.view,arch_db:tms_reports.report_booking_folio_document
+msgid "<strong>Folio Details</strong>"
+msgstr "<strong>Detalhes do Fólio</strong>"
+
+#. module: tms_reports
+#: model_terms:ir.ui.view,arch_db:tms_reports.report_tms_booking_document
+msgid "<strong>Guest Details</strong>"
+msgstr "<strong>Detalhes do Hóspede</strong>"
+
+#. module: tms_reports
+#: model_terms:ir.ui.view,arch_db:tms_reports.report_tms_booking_document
+msgid "<strong>Origin: </strong>"
+msgstr "<strong>Origem: </strong>"
+
+#. module: tms_reports
+#: model_terms:ir.ui.view,arch_db:tms_reports.report_booking_folio_document
+msgid "<strong>Services</strong>"
+msgstr "<strong>Serviços</strong>"
+
+#. module: tms_reports
+#: model_terms:ir.ui.view,arch_db:tms_reports.report_booking_folio_document
+msgid "<strong>Subtotal</strong>"
+msgstr ""
+
+#. module: tms_reports
+#: model_terms:ir.ui.view,arch_db:tms_reports.report_tms_booking_document
+msgid "<strong>Total:</strong>"
+msgstr ""
+
+#. module: tms_reports
+#: model_terms:ir.ui.view,arch_db:tms_reports.report_booking_folio_document
+msgid "<strong>Total</strong>"
+msgstr ""
+
+#. module: tms_reports
+#: model_terms:ir.ui.view,arch_db:tms_reports.report_tms_booking_document
+msgid "Adults"
+msgstr "Adultos"
+
+#. module: tms_reports
+#: model_terms:ir.ui.view,arch_db:tms_reports.guests_report
+msgid "Age Group"
+msgstr "Faixa Etária"
+
+#. module: tms_reports
+#: model:ir.model,name:tms_reports.model_tms_rooms_report_wizard
+msgid "Age Group Report Wizard"
+msgstr ""
+
+#. module: tms_reports
+#: model_terms:ir.ui.view,arch_db:tms_reports.report_tms_booking_document
+msgid ""
+"Amount\n"
+"\t\t\t\t\t\t\t\t(CVE)"
+msgstr "Montante (CVE)"
+
+#. module: tms_reports
+#: model:ir.model,name:tms_reports.model_tms_booking
+msgid "Booking"
+msgstr "Reserva"
+
+#. module: tms_reports
+#: model_terms:ir.ui.view,arch_db:tms_reports.report_tms_booking_document
+msgid ""
+"Booking\n"
+"\t\t\t\t\t\t\t\tCondition"
+msgstr "Condição de Reserva"
+
+#. module: tms_reports
+#: model_terms:ir.ui.view,arch_db:tms_reports.rooms_report
+msgid "Booking Condition"
+msgstr "Condição de Reserva"
+
+#. module: tms_reports
+#: model:ir.model,name:tms_reports.model_tms_booking_folio
+msgid "Booking Folios"
+msgstr "Folios da Reserva"
+
+#. module: tms_reports
+#: model_terms:ir.ui.view,arch_db:tms_reports.report_booking_folio_document
+#: model_terms:ir.ui.view,arch_db:tms_reports.report_tms_booking_document
+msgid "Booking Number"
+msgstr "Nº Reserva"
+
+#. module: tms_reports
+#: model:ir.actions.report,name:tms_reports.action_report_tms_booking
+msgid "Booking Report"
+msgstr ""
+
+#. module: tms_reports
+#: model:mail.template,name:tms_reports.tms_folio_email_template
+msgid "Booking: Confirmation Email"
+msgstr ""
+
+#. module: tms_reports
+#: model:ir.actions.act_window,name:tms_reports.view_tms_bookings_report_wizard_action
+#: model:ir.ui.menu,name:tms_reports.menu_bookings_report_wizard
+#: model_terms:ir.ui.view,arch_db:tms_reports.bookings_report
+msgid "Bookings Report"
+msgstr "Relatório de Reservas"
+
+#. module: tms_reports
+#: model:ir.model,name:tms_reports.model_tms_bookings_report_wizard
+msgid "Bookings Report Wizard"
+msgstr ""
+
+#. module: tms_reports
+#: model_terms:ir.ui.view,arch_db:tms_reports.rooms_report
+msgid "Bookings by Booking Conditions"
+msgstr "Reservas por Condições de Reserva"
+
+#. module: tms_reports
+#: model_terms:ir.ui.view,arch_db:tms_reports.rooms_report
+msgid "Bookings by Room Typology"
+msgstr "Reservas por Tipologia de Quarto"
+
+#. module: tms_reports
+#: model:ir.actions.report,name:tms_reports.action_report_bookings
+#: model:ir.actions.report,name:tms_reports.action_report_rooms
+#: model_terms:ir.ui.view,arch_db:tms_reports.rooms_report
+msgid "Bookings by Rooms"
+msgstr "Reservas por Quartos"
+
+#. module: tms_reports
+#: model_terms:ir.ui.view,arch_db:tms_reports.tourist_tax
+msgid "Bookings:"
+msgstr "Reservas:"
+
+#. module: tms_reports
+#: model_terms:ir.ui.view,arch_db:tms_reports.view_tms_bookings_report_wizard
+#: model_terms:ir.ui.view,arch_db:tms_reports.view_tms_guests_report_wizard
+#: model_terms:ir.ui.view,arch_db:tms_reports.view_tms_rooms_report_wizard
+#: model_terms:ir.ui.view,arch_db:tms_reports.view_tms_tourist_tax_report_wizard
+msgid "Cancel"
+msgstr "Cancelar"
+
+#. module: tms_reports
+#: model_terms:ir.ui.view,arch_db:tms_reports.bookings_report
+#: model_terms:ir.ui.view,arch_db:tms_reports.report_booking_folio_document
+#: model_terms:ir.ui.view,arch_db:tms_reports.report_tms_booking_document
+#: model_terms:ir.ui.view,arch_db:tms_reports.tourist_tax
+msgid "Check-in"
+msgstr ""
+
+#. module: tms_reports
+#: model_terms:ir.ui.view,arch_db:tms_reports.bookings_report
+#: model_terms:ir.ui.view,arch_db:tms_reports.report_booking_folio_document
+#: model_terms:ir.ui.view,arch_db:tms_reports.report_tms_booking_document
+#: model_terms:ir.ui.view,arch_db:tms_reports.tourist_tax
+msgid "Check-out"
+msgstr ""
+
+#. module: tms_reports
+#: model_terms:ir.ui.view,arch_db:tms_reports.report_tms_booking_document
+msgid "Children"
+msgstr "Crianças"
+
+#. module: tms_reports
+#: model_terms:ir.ui.view,arch_db:tms_reports.bookings_report
+msgid "Conditions"
+msgstr "Condições"
+
+#. module: tms_reports
+#: model_terms:ir.ui.view,arch_db:tms_reports.view_tms_bookings_report_wizard
+#: model_terms:ir.ui.view,arch_db:tms_reports.view_tms_guests_report_wizard
+#: model_terms:ir.ui.view,arch_db:tms_reports.view_tms_rooms_report_wizard
+msgid "Config Planning"
+msgstr "Configurar Planning"
+
+#. module: tms_reports
+#: model_terms:ir.ui.view,arch_db:tms_reports.report_booking_folio_document
+msgid "Contact"
+msgstr "Contato"
+
+#. module: tms_reports
+#: model_terms:ir.ui.view,arch_db:tms_reports.guests_report
+msgid "Country"
+msgstr "País"
+
+#. module: tms_reports
+#: model_terms:ir.ui.view,arch_db:tms_reports.report_tms_booking_document
+msgid "Country of origin"
+msgstr "País de Origem"
+
+#. module: tms_reports
+#: model:ir.model.fields,field_description:tms_reports.field_tms_bookings_report_wizard__create_uid
+#: model:ir.model.fields,field_description:tms_reports.field_tms_guests_report_wizard__create_uid
+#: model:ir.model.fields,field_description:tms_reports.field_tms_rooms_report_wizard__create_uid
+#: model:ir.model.fields,field_description:tms_reports.field_tms_tourist_tax_report_wizard__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: tms_reports
+#: model:ir.model.fields,field_description:tms_reports.field_tms_bookings_report_wizard__create_date
+#: model:ir.model.fields,field_description:tms_reports.field_tms_guests_report_wizard__create_date
+#: model:ir.model.fields,field_description:tms_reports.field_tms_rooms_report_wizard__create_date
+#: model:ir.model.fields,field_description:tms_reports.field_tms_tourist_tax_report_wizard__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: tms_reports
+#: model_terms:ir.ui.view,arch_db:tms_reports.report_booking_folio_document
+msgid "Date Folio"
+msgstr "Data Fólio"
+
+#. module: tms_reports
+#: model:ir.model.fields,field_description:tms_reports.field_tms_bookings_report_wizard__date_from
+#: model:ir.model.fields,field_description:tms_reports.field_tms_guests_report_wizard__date_from
+#: model:ir.model.fields,field_description:tms_reports.field_tms_rooms_report_wizard__date_from
+#: model:ir.model.fields,field_description:tms_reports.field_tms_tourist_tax_report_wizard__date_from
+msgid "Date from"
+msgstr "Início"
+
+#. module: tms_reports
+#: model:ir.model.fields,field_description:tms_reports.field_tms_bookings_report_wizard__date_to
+#: model:ir.model.fields,field_description:tms_reports.field_tms_guests_report_wizard__date_to
+#: model:ir.model.fields,field_description:tms_reports.field_tms_rooms_report_wizard__date_to
+#: model:ir.model.fields,field_description:tms_reports.field_tms_tourist_tax_report_wizard__date_to
+msgid "Date to"
+msgstr "Fim"
+
+#. module: tms_reports
+#: model_terms:ir.ui.view,arch_db:tms_reports.report_booking_folio_document
+msgid "Description"
+msgstr "Descrição"
+
+#. module: tms_reports
+#: model:ir.model.fields,field_description:tms_reports.field_tms_booking__display_name
+#: model:ir.model.fields,field_description:tms_reports.field_tms_booking_folio__display_name
+#: model:ir.model.fields,field_description:tms_reports.field_tms_bookings_report_wizard__display_name
+#: model:ir.model.fields,field_description:tms_reports.field_tms_guests_report_wizard__display_name
+#: model:ir.model.fields,field_description:tms_reports.field_tms_rooms_report_wizard__display_name
+#: model:ir.model.fields,field_description:tms_reports.field_tms_tourist_tax_report_wizard__display_name
+msgid "Display Name"
+msgstr "Nome"
+
+#. module: tms_reports
+#: model_terms:ir.ui.view,arch_db:tms_reports.bookings_report
+msgid "Duration"
+msgstr "Duração"
+
+#. module: tms_reports
+#: model_terms:ir.ui.view,arch_db:tms_reports.report_tms_booking_document
+msgid "Email"
+msgstr ""
+
+#. module: tms_reports
+#: model_terms:ir.ui.view,arch_db:tms_reports.report_tms_booking_document
+msgid ""
+"Extra\n"
+"\t\t\t\t\t\t\t\tBed"
+msgstr "Cama Extra"
+
+#. module: tms_reports
+#: model_terms:ir.ui.view,arch_db:tms_reports.report_booking_folio_document
+msgid "Folio Number"
+msgstr "Nº Fólio"
+
+#. module: tms_reports
+#: model:ir.actions.report,name:tms_reports.action_report_tms_booking_folio
+msgid "Folio Report"
+msgstr "Relatório de Fólio"
+
+#. module: tms_reports
+#: model_terms:ir.ui.view,arch_db:tms_reports.tourist_tax
+msgid "Grand Total of Tourist Tax (CVE):"
+msgstr "Total de Taxa Turística (CVE):"
+
+#. module: tms_reports
+#: model_terms:ir.ui.view,arch_db:tms_reports.bookings_report
+#: model_terms:ir.ui.view,arch_db:tms_reports.tourist_tax
+msgid "Guests"
+msgstr "Hóspedes"
+
+#. module: tms_reports
+#: model:ir.actions.act_window,name:tms_reports.view_tms_guests_report_wizard_action
+#: model:ir.ui.menu,name:tms_reports.menu_guests_report_wizard
+#: model_terms:ir.ui.view,arch_db:tms_reports.guests_report
+msgid "Guests Report"
+msgstr "Relatório de Hóspedes"
+
+#. module: tms_reports
+#: model:ir.model,name:tms_reports.model_tms_guests_report_wizard
+msgid "Guests Report Wizard"
+msgstr ""
+
+#. module: tms_reports
+#: model:ir.actions.report,name:tms_reports.action_report_guests
+msgid "Guests Stats"
+msgstr ""
+
+#. module: tms_reports
+#: model_terms:ir.ui.view,arch_db:tms_reports.guests_report
+msgid "Guests by Age Group"
+msgstr "Hóspedes por Faixa Etária"
+
+#. module: tms_reports
+#: model_terms:ir.ui.view,arch_db:tms_reports.guests_report
+msgid "Guests by Country"
+msgstr "Hóspedes por País"
+
+#. module: tms_reports
+#: model:ir.model.fields,field_description:tms_reports.field_tms_booking__id
+#: model:ir.model.fields,field_description:tms_reports.field_tms_booking_folio__id
+#: model:ir.model.fields,field_description:tms_reports.field_tms_bookings_report_wizard__id
+#: model:ir.model.fields,field_description:tms_reports.field_tms_guests_report_wizard__id
+#: model:ir.model.fields,field_description:tms_reports.field_tms_rooms_report_wizard__id
+#: model:ir.model.fields,field_description:tms_reports.field_tms_tourist_tax_report_wizard__id
+msgid "ID"
+msgstr ""
+
+#. module: tms_reports
+#: model:ir.model.fields,field_description:tms_reports.field_tms_bookings_report_wizard__write_uid
+#: model:ir.model.fields,field_description:tms_reports.field_tms_guests_report_wizard__write_uid
+#: model:ir.model.fields,field_description:tms_reports.field_tms_rooms_report_wizard__write_uid
+#: model:ir.model.fields,field_description:tms_reports.field_tms_tourist_tax_report_wizard__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: tms_reports
+#: model:ir.model.fields,field_description:tms_reports.field_tms_bookings_report_wizard__write_date
+#: model:ir.model.fields,field_description:tms_reports.field_tms_guests_report_wizard__write_date
+#: model:ir.model.fields,field_description:tms_reports.field_tms_rooms_report_wizard__write_date
+#: model:ir.model.fields,field_description:tms_reports.field_tms_tourist_tax_report_wizard__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: tms_reports
+#: model_terms:ir.ui.view,arch_db:tms_reports.guests_report
+msgid "Less than 20"
+msgstr "Menos de 20"
+
+#. module: tms_reports
+#: model_terms:ir.ui.view,arch_db:tms_reports.guests_report
+msgid "More than 65"
+msgstr "Mais de 65"
+
+#. module: tms_reports
+#: model_terms:ir.ui.view,arch_db:tms_reports.report_tms_booking_document
+msgid "Name"
+msgstr "Nome"
+
+#. module: tms_reports
+#: model_terms:ir.ui.view,arch_db:tms_reports.report_booking_folio_document
+#: model_terms:ir.ui.view,arch_db:tms_reports.report_tms_booking_document
+msgid "Nights"
+msgstr "Noites"
+
+#. module: tms_reports
+#: model_terms:ir.ui.view,arch_db:tms_reports.report_tms_booking_document
+msgid "Notes"
+msgstr "Notas"
+
+#. module: tms_reports
+#: model_terms:ir.ui.view,arch_db:tms_reports.tourist_tax
+msgid ""
+"Page <span class=\"page\"/>\n"
+" of <span class=\"topage\"/>"
+msgstr "Página <span class=\"page\"/> de <span class=\"topage\"/>"
+
+#. module: tms_reports
+#: model_terms:ir.ui.view,arch_db:tms_reports.bookings_report
+#: model_terms:ir.ui.view,arch_db:tms_reports.guests_report
+#: model_terms:ir.ui.view,arch_db:tms_reports.rooms_report
+msgid "Page <span class=\"page\"/> of <span class=\"topage\"/>"
+msgstr "Página <span class=\"page\"/> de <span class=\"topage\"/>"
+
+#. module: tms_reports
+#: model_terms:ir.ui.view,arch_db:tms_reports.report_tms_booking_document
+msgid "Phone"
+msgstr "Telefone"
+
+#. module: tms_reports
+#: model_terms:ir.ui.view,arch_db:tms_reports.view_tms_bookings_report_wizard
+#: model_terms:ir.ui.view,arch_db:tms_reports.view_tms_guests_report_wizard
+#: model_terms:ir.ui.view,arch_db:tms_reports.view_tms_rooms_report_wizard
+#: model_terms:ir.ui.view,arch_db:tms_reports.view_tms_tourist_tax_report_wizard
+msgid "Print"
+msgstr "Imprimir"
+
+#. module: tms_reports
+#: model_terms:ir.ui.view,arch_db:tms_reports.view_tms_booking_reports_form
+msgid "Print Booking"
+msgstr "Imprimir Reserva"
+
+#. module: tms_reports
+#: model_terms:ir.ui.view,arch_db:tms_reports.view_tms_booking_folio_reports_form
+msgid "Print Folio"
+msgstr "Imprimir Fólio"
+
+#. module: tms_reports
+#: model:ir.model.fields,field_description:tms_reports.field_tms_bookings_report_wizard__property_id
+#: model:ir.model.fields,field_description:tms_reports.field_tms_guests_report_wizard__property_id
+#: model:ir.model.fields,field_description:tms_reports.field_tms_rooms_report_wizard__property_id
+#: model:ir.model.fields,field_description:tms_reports.field_tms_tourist_tax_report_wizard__property_id
+msgid "Property"
+msgstr "Empreendimento"
+
+#. module: tms_reports
+#: model_terms:ir.ui.view,arch_db:tms_reports.report_booking_folio_document
+msgid "Quantity"
+msgstr "Quantidade"
+
+#. module: tms_reports
+#: model_terms:ir.ui.view,arch_db:tms_reports.bookings_report
+#: model_terms:ir.ui.view,arch_db:tms_reports.guests_report
+#: model_terms:ir.ui.view,arch_db:tms_reports.rooms_report
+#: model_terms:ir.ui.view,arch_db:tms_reports.tourist_tax
+msgid "Report extracted from Prime TMS at"
+msgstr "Relatório extraído do Prime Hotel em"
+
+#. module: tms_reports
+#: model_terms:ir.ui.view,arch_db:tms_reports.tourist_tax
+msgid "Reservation No."
+msgstr "Nº de Reserva"
+
+#. module: tms_reports
+#: model_terms:ir.ui.view,arch_db:tms_reports.bookings_report
+#: model_terms:ir.ui.view,arch_db:tms_reports.report_booking_folio_document
+#: model_terms:ir.ui.view,arch_db:tms_reports.rooms_report
+msgid "Room"
+msgstr "Quarto"
+
+#. module: tms_reports
+#: model_terms:ir.ui.view,arch_db:tms_reports.report_tms_booking_document
+msgid "Rooms"
+msgstr "Quartos"
+
+#. module: tms_reports
+#: model:ir.actions.act_window,name:tms_reports.view_tms_rooms_report_wizard_action
+#: model:ir.ui.menu,name:tms_reports.menu_rooms_report_wizard
+#: model_terms:ir.ui.view,arch_db:tms_reports.rooms_report
+msgid "Rooms Report"
+msgstr "Relatório de Quartos"
+
+#. module: tms_reports
+#: model_terms:ir.ui.view,arch_db:tms_reports.view_tms_booking_folio_reports_form
+msgid "Send by Email"
+msgstr "Enviar por Email"
+
+#. module: tms_reports
+#: model_terms:ir.ui.view,arch_db:tms_reports.report_tms_booking_document
+msgid "State"
+msgstr "Estado"
+
+#. module: tms_reports
+#: model_terms:ir.ui.view,arch_db:tms_reports.report_tms_booking_document
+msgid "Status"
+msgstr "Estado"
+
+#. module: tms_reports
+#: model_terms:ir.ui.view,arch_db:tms_reports.report_tms_booking_document
+msgid "Subtotal:"
+msgstr ""
+
+#. module: tms_reports
+#: model:ir.ui.menu,name:tms_reports.menu_reports_wizard_root
+msgid "TMS Reports"
+msgstr "Relatórios TMS"
+
+#. module: tms_reports
+#: model_terms:ir.ui.view,arch_db:tms_reports.report_booking_folio_document
+#: model_terms:ir.ui.view,arch_db:tms_reports.report_tms_booking_document
+msgid "Tax ID"
+msgstr "NIF"
+
+#. module: tms_reports
+#: model_terms:ir.ui.view,arch_db:tms_reports.report_booking_folio_document
+msgid "Taxes"
+msgstr "Impostos"
+
+#. module: tms_reports
+#: model_terms:ir.ui.view,arch_db:tms_reports.guests_report
+#: model_terms:ir.ui.view,arch_db:tms_reports.rooms_report
+msgid "Total"
+msgstr ""
+
+#. module: tms_reports
+#: model_terms:ir.ui.view,arch_db:tms_reports.bookings_report
+#: model_terms:ir.ui.view,arch_db:tms_reports.rooms_report
+msgid "Total of bookings:"
+msgstr "Total de Reservas:"
+
+#. module: tms_reports
+#: model_terms:ir.ui.view,arch_db:tms_reports.guests_report
+#: model_terms:ir.ui.view,arch_db:tms_reports.tourist_tax
+msgid "Total of guests:"
+msgstr "Total de hóspedes:"
+
+#. module: tms_reports
+#: model:ir.actions.report,name:tms_reports.action_report_tourist_tax
+#: model_terms:ir.ui.view,arch_db:tms_reports.view_tms_tourist_tax_report_wizard
+msgid "Tourist Tax"
+msgstr ""
+
+#. module: tms_reports
+#: model_terms:ir.ui.view,arch_db:tms_reports.tourist_tax
+msgid "Tourist Tax (CVE)"
+msgstr "Taxa Turística (CVE)"
+
+#. module: tms_reports
+#: model:ir.actions.act_window,name:tms_reports.view_tms_tourist_tax_report_wizard_action
+#: model:ir.ui.menu,name:tms_reports.menu_tourist_tax_report_wizard
+#: model_terms:ir.ui.view,arch_db:tms_reports.tourist_tax
+msgid "Tourist Tax Report"
+msgstr "Relatório Taxa Turística"
+
+#. module: tms_reports
+#: model:ir.model,name:tms_reports.model_tms_tourist_tax_report_wizard
+msgid "Tourist Tax Report Wizard"
+msgstr ""
+
+#. module: tms_reports
+#: model_terms:ir.ui.view,arch_db:tms_reports.report_tms_booking_document
+msgid "Travel motive"
+msgstr "Motivo da Viagem"
+
+#. module: tms_reports
+#: model_terms:ir.ui.view,arch_db:tms_reports.report_tms_booking_document
+msgid "Type"
+msgstr "Tipo"
+
+#. module: tms_reports
+#: model_terms:ir.ui.view,arch_db:tms_reports.rooms_report
+msgid "Typology"
+msgstr "Tipologia"
+
+#. module: tms_reports
+#: model_terms:ir.ui.view,arch_db:tms_reports.report_tms_booking_document
+msgid ""
+"Un.\n"
+"\t\t\t\t\t\t\t\t(CVE)"
+msgstr ""
+
+#. module: tms_reports
+#: model_terms:ir.ui.view,arch_db:tms_reports.report_booking_folio_document
+msgid "Unit Price"
+msgstr "Preço Unitário"
+
+#. module: tms_reports
+#: model_terms:ir.ui.view,arch_db:tms_reports.bookings_report
+#: model_terms:ir.ui.view,arch_db:tms_reports.guests_report
+#: model_terms:ir.ui.view,arch_db:tms_reports.rooms_report
+#: model_terms:ir.ui.view,arch_db:tms_reports.tourist_tax
+msgid "to"
+msgstr "a"
+
+#. module: tms_reports
+#: model:mail.template,subject:tms_reports.tms_folio_email_template
+msgid "{{ object.company_id.name }} (Ref {{ object.name or 'n/a' }})"
+msgstr ""

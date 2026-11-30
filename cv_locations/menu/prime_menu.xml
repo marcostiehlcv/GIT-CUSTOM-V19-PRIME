@@ -1,0 +1,25 @@
+<odoo>
+	<data>
+			
+		<menuitem id="menu_cv_locations_main"
+			parent="contacts.res_partner_menu_config"
+			sequence="100"
+			name="CV Locations" groups="base.group_system"
+			/>		
+
+		<menuitem id="menu_cv_locations_sub"
+			parent="menu_cv_locations_main"
+			sequence="5"
+			name="Locations"
+			action="act_open_cv_location_view" groups="base.group_system"
+			/>		
+		<menuitem id="menu_cv_ine_locations_sub"
+			parent="menu_cv_locations_main"
+			sequence="10"
+			name="INE Locations"
+			action="act_open_cv_ine_location_view" groups="base.group_system"
+			/>
+
+
+	</data>
+</odoo>

@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <data>
+
+		<!-- AMENITIES VIEWS -->
+        <record id="view_tms_date_dimension_tree" model="ir.ui.view">
+            <field name="name">tms.date.dimension.tree</field>
+            <field name="model">tms.date.dimension</field>
+            <field name="priority" eval="8" />
+            <field name="arch" type="xml">
+                <list string="Date Dimensions">
+					<field name="full_day_description" />
+                    <field name="day_of_week" />
+                    <field name="calendar_month_pt" />
+                    <field name="calendar_year" />
+                </list>
+            </field>
+        </record>
+		
+        <record id="view_tms_date_dimension_form" model="ir.ui.view">
+            <field name="name">tms.date.dimension.form</field>
+            <field name="model">tms.date.dimension</field>
+            <field name="priority" eval="8" />
+            <field name="arch" type="xml">
+                <form string="Date Dimension">
+                    <sheet>
+						<group name="general_detail">
+							<field name="full_day_description" />
+							<field name="day_of_week" />
+							<field name="calendar_month_pt" />
+							<field name="calendar_year" />
+						</group>
+                    </sheet>
+                </form>
+            </field>
+        </record>
+		
+        <record id="view_tms_date_dimension_search" model="ir.ui.view">
+            <field name="name">tms.date.dimension.search</field>
+            <field name="model">tms.date.dimension</field>
+            <field name="priority" eval="8" />
+            <field name="arch" type="xml">
+                <search string="Date Dimensions">
+					<field name="full_day_description" />
+                    <field name="day_of_week" />
+                    <field name="calendar_month_pt" />
+                    <field name="calendar_year" />
+                </search>
+            </field>
+        </record>
+
+        <record model="ir.actions.act_window" id="act_open_tms_date_dimension_view">
+            <field name="name">Date Dimensions</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">tms.date.dimension</field>
+            <field name="view_mode">list,form</field>
+            <field name="search_view_id" ref="view_tms_date_dimension_search" />
+            <field name="domain">[]</field>
+            <field name="context">{}</field>
+			<field name="help" type="html">
+              <p class="o_view_nocontent_smiling_face">
+                Add a new date dimension.
+              </p>
+            </field>
+        </record>
+        <record model="ir.actions.act_window.view" id="act_open_tms_date_dimension_view_form">
+            <field name="act_window_id" ref="act_open_tms_date_dimension_view" />
+            <field name="sequence" eval="20" />
+            <field name="view_mode">form</field>
+            <field name="view_id" ref="view_tms_date_dimension_form" />
+        </record>
+        <record model="ir.actions.act_window.view" id="act_open_tms_date_dimension_view_tree">
+            <field name="act_window_id" ref="act_open_tms_date_dimension_view" />
+            <field name="sequence" eval="10" />
+            <field name="view_mode">list</field>
+            <field name="view_id" ref="view_tms_date_dimension_tree" />
+        </record>
+
+        <menuitem name="Date Dimensions" id="menu_tms_dashboard_date_dimension" parent="tms_core.menu_tms_prime_hotel_management_configuration"
+                  sequence="100" action="act_open_tms_date_dimension_view"/>
+
+    </data>
+</odoo>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+	<data>
+
+		<record id="account_trial_balance_report_form" model="ir.ui.view">
+			<field name="name">account.trial.balance.report.form</field>
+			<field name="model">account.trial.balance.report</field>
+			<field name="arch" type="xml">
+				<form string="Trial Balance Report">
+					<group col="4">
+						<field name="start_date"/>
+						<field name="end_date"/>
+						<field name="file_type"/>
+						<field name="opening_movements"/>
+						<field name="balance_type"/>
+						<field name="accounts_types"/>
+					</group>
+					<group colspan="4">
+						<field name="file" filename="name" readonly="1" invisible="name == False"/>
+						<field name="name" invisible="1"/>
+					</group>
+					<footer>
+						<button name="action_print_report" string="Print Report" type="object" class="oe_highlight"/>
+					</footer>
+				</form>
+			</field>
+		</record>
+
+		<record id="action_account_trial_balance_report_wizard" model="ir.actions.act_window">
+			<field name="name">Trial Balance Report</field>
+			<field name="res_model">account.trial.balance.report</field>
+			<field name="view_mode">form</field>
+			<field name="target">new</field>
+		</record>
+
+		<record id="trial_balance_report_xlsx" model="ir.actions.report">
+			<field name="name">Trial Balance Report</field>
+			<field name="model">account.trial.balance.report</field>
+			<field name="report_type">xlsx</field>
+			<field name="report_name">primeerp_account_reports.trial_balance_report_xlsx.xlsx</field>
+			<field name="report_file">primeerp_account_reports.trial_balance_report_xlsx.xlsx</field>
+			<field name="attachment_use" eval="False"/>
+		</record>
+
+	</data>
+</odoo>

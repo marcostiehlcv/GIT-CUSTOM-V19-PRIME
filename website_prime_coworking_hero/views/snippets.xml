@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="s_prime_cowork" name="Hero Coworking">
+        <section class="s_prime_cowork spc-l-frame spc-t-fade spc-kb" data-snippet="s_prime_cowork" data-name="Hero Coworking" data-interval="7">
+            <div class="spc-stage">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-lg-5 spc-copy">
+                            <p class="spc-eyebrow">Prime Coworking · Mindelo e Praia</p>
+                            <h1 class="spc-title">Onde ideias, pessoas e negócios se encontram.</h1>
+                            <p class="spc-lead">Espaços de trabalho partilhados para profissionais, startups e nómadas digitais.</p>
+                            <div class="spc-actions">
+                                <a href="#planos" class="btn btn-primary btn-lg">Ver planos</a>
+                                <a href="#espacos" class="btn btn-outline-secondary btn-lg spc-btn-ghost">Conhecer espaços</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="spc-media">
+                    <div class="spc-slide spc-active">
+                        <div class="spc-ph spc-ph-1"><img class="img img-fluid" src="/website_prime_coworking_hero/static/src/img/mindelo-1.jpg" alt="Prime Coworking Mindelo · sala principal" loading="eager" fetchpriority="high" decoding="async"/></div>
+                        <div class="spc-ph spc-ph-2"><img class="img img-fluid" src="/website_prime_coworking_hero/static/src/img/mindelo-2.jpg" alt="Prime Coworking Mindelo · detalhe" loading="eager" decoding="async"/></div>
+                        <div class="spc-ph spc-ph-3"><img class="img img-fluid" src="/website_prime_coworking_hero/static/src/img/mindelo-3.jpg" alt="Prime Coworking Mindelo · postos de trabalho" loading="eager" decoding="async"/></div>
+                    </div>
+                    <div class="spc-slide">
+                        <div class="spc-ph spc-ph-1"><img class="img img-fluid" src="/website_prime_coworking_hero/static/src/img/placeholder-espaco.svg" alt="Prime Coworking Praça Palmarejo" loading="eager" decoding="async"/></div>
+                        <div class="spc-ph spc-ph-2"><img class="img img-fluid" src="/website_prime_coworking_hero/static/src/img/placeholder-espaco.svg" alt="Prime Coworking Praça Palmarejo · detalhe" loading="eager" decoding="async"/></div>
+                        <div class="spc-ph spc-ph-3"><img class="img img-fluid" src="/website_prime_coworking_hero/static/src/img/placeholder-espaco.svg" alt="Prime Coworking Praça Palmarejo · detalhe" loading="eager" decoding="async"/></div>
+                    </div>
+                    <div class="spc-slide">
+                        <div class="spc-ph spc-ph-1"><img class="img img-fluid" src="/website_prime_coworking_hero/static/src/img/placeholder-espaco.svg" alt="Prime Coworking Palmarejo Baixo" loading="eager" decoding="async"/></div>
+                        <div class="spc-ph spc-ph-2"><img class="img img-fluid" src="/website_prime_coworking_hero/static/src/img/placeholder-espaco.svg" alt="Prime Coworking Palmarejo Baixo · detalhe" loading="eager" decoding="async"/></div>
+                        <div class="spc-ph spc-ph-3"><img class="img img-fluid" src="/website_prime_coworking_hero/static/src/img/placeholder-espaco.svg" alt="Prime Coworking Palmarejo Baixo · detalhe" loading="eager" decoding="async"/></div>
+                    </div>
+                    <div class="spc-ctrl" contenteditable="false">
+                        <button type="button" class="spc-nav spc-prev-btn" aria-label="Espaço anterior">←</button>
+                        <button type="button" class="spc-nav spc-next-btn" aria-label="Espaço seguinte">→</button>
+                        <span class="spc-count"><b class="spc-num">01</b> / <span class="spc-total">03</span></span>
+                    </div>
+                </div>
+            </div>
+            <div class="spc-seam">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-lg-6 spc-seam-left">
+                            <span class="spc-arrow" aria-hidden="true">↓</span>
+                        </div>
+                        <div class="col-lg-6 spc-tabs">
+                            <button type="button" class="spc-tab spc-active">
+                                <span class="spc-bar"><span class="spc-bar-fill"></span></span>
+                                <span class="spc-tab-name">Mindelo</span>
+                                <span class="spc-tab-sub">Centro histórico</span>
+                            </button>
+                            <button type="button" class="spc-tab">
+                                <span class="spc-bar"><span class="spc-bar-fill"></span></span>
+                                <span class="spc-tab-name">Praia</span>
+                                <span class="spc-tab-sub">Praça Palmarejo</span>
+                            </button>
+                            <button type="button" class="spc-tab">
+                                <span class="spc-bar"><span class="spc-bar-fill"></span></span>
+                                <span class="spc-tab-name">Praia</span>
+                                <span class="spc-tab-sub">Palmarejo Baixo</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </template>
+
+    <template id="prime_cowork_snippets" inherit_id="website.snippets" name="Hero Coworking · registo">
+        <xpath expr="//snippets[@id='snippet_structure']" position="inside">
+            <t t-snippet="website_prime_coworking_hero.s_prime_cowork" string="Hero Coworking" group="intro" t-thumbnail="/website_prime_coworking_hero/static/src/img/thumbnail.svg"/>
+        </xpath>
+    </template>
+</odoo>

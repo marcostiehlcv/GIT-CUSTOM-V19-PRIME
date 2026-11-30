@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <template id="gender_report">
+
+        <t t-call="web.basic_layout">
+            <div class="page">
+                <div class="oe_structure"/>
+                <div class="row">
+                    <div class="col-xs-8">
+                        <t t-esc="form_data['property_id'][1]"  />
+                        <t t-esc="form_data['date_from']"  />
+                        <t t-esc="form_data['date_to']"  />
+                    </div>
+                </div>
+            </div>
+        </t>
+    </template>
+
+</odoo>
